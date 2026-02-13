@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto</title>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
+    <style> body { display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;background: #e4e0e0; } </style>
+</head>
+
+<body>
+    <script>
+        // o que acontece aqui?
+        const larguraJogo = 1200;
+        const alturaJogo = 675;
+
+        // o que essa parte faz?
+        const config = {
+            type: Phaser.AUTO,
+            width: larguraJogo,
+            height: alturaJogo,
+            scene: {
+                preload: preload,
+                create: create,
+                update: update
+            }
+        };
+
+        let mapa;
+        let resultado;
+        let errado;
+        // o que acontece aqui?
+        const game = new Phaser.Game(config);
+
+        function preload() {
+            // Carrega as imagens
+            this.load.image("mapa", "assets/MAPA(1).png");
+            this.load.image("coreto", "assets/correto.png");
+            this.load.image("incorreto", "assets/incorreto.png");
+        }
+
+        function create() {
+            // Adiciona o mapa na tela
+            mapa = this.add.image(larguraJogo/2, alturaJogo/2, "mapa");
+
+            // Torna o mapa clicável
+            mapa.setInteractive();
+
+            // Imagem que aparecerá depois
+            resultado = this.add.image(larguraJogo/2, alturaJogo/2, "coreto");
+            resultado.setVisible(false); // começa invisível
+
+            errado = this.add.image(larguraJogo/2, alturaJogo/2, "incorreto");
+            errado.setVisible(false);
+
+            // Evento de clique
+            mapa.on("pointerdown", function(pointer) {
+
+            let x = pointer.x;
+            let y = pointer.y;
+
+            console.log("Clique em:", x, y);
+
+            // Ajuste da área (agora usando coordenadas do canvas)
+            if (x > 3*(larguraJogo/4) - 50 && x < 3*(larguraJogo/4) +50 && y > (alturaJogo/2) - 50 && y < (alturaJogo/2)+50) {
+                resultado.setVisible(true);
+
+            }
+            else{
+                errado.setVisible(true);
+            }
+
+        });
+        }
+
+        function update() {
+        }
+    </script>
+</body>
+</html>

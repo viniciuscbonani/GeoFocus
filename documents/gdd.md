@@ -9,7 +9,12 @@
 
 #### Nomes dos integrantes do grupo
 
-
+- Ana Clara Tenório Pelegrini
+- Augusto de Castro Cadena
+- Felipe Dreifus
+- Gabriel Gandia Gregory
+- Rafael Seiji Yto
+- Vinícius Corrêa Bonani
 
 ## Sumário
 
@@ -75,12 +80,14 @@
 *ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUM REQUISITO MUDAR EM SEU PROJETO*
 
 *Exemplo de tabela de requisitos*
-\# | Requisito  
+\# | Requisitos  
 --- | ---
-1 | O controle do personagem será realizado usando as teclas WASD para navegação pelas fases
-2 | O personagem perde uma vida toda vez que tocar em um inimigo ou em algum projétil inimigo
-3 | O jogo deve possuir uma tela de abertura para o jogador selecionar se quer jogar sozinho ou em dupla
-4 | ...
+1 | O jogo deve apresentar alto contraste, possibilidade de ajuste de cores e elementos gráficos ampliados para crianças com baixa visão. 
+2 | O jogo deve permitir navegação e seleção de elementos por meio de rastreamento ocular.
+3 | O jogo deve oferecer feedback auditivo imediato para cada interação realizada pelo usuário. 
+4 | O jogo deve apresentar conteúdos de Geografia de forma simplificada e interativa.
+5 | O jogo deve possuir menus com poucos elementos por tela, ícones grandes e navegação linear.
+6 | O jogo deve ter o nível adequado de dificuldade e complexidade para crianças do primeiro ano do ensino médio.
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
@@ -228,8 +235,23 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
+Durante a semana inicial de desenvolvimento, o foco principal do grupo concentrou-se no embasamento teórico e técnico do problema. Através de reuniões internas e do kickoff realizado com o parceiro de negócios, estabeleceu-se uma compreensão clara do escopo, permitindo a definição de papéis estratégicos para cada integrante, abrangendo desde o desenvolvimento de código e design de interfaces até a pesquisa acadêmica e a preparação do pitch para a Sprint Review. Ao final deste período de idealização, as pesquisas foram consolidadas para definir as mecânicas centrais, a temática e os requisitos funcionais do sistema.
 
-*Descreva e ilustre aqui o desenvolvimento da sua primeira versão do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+Na transição para a segunda semana, com o escopo devidamente delimitado, o plano de entregas foi operacionalizado via quadro Kanban. As atividades foram segmentadas em três pilares fundamentais: design, desenvolvimento e documentação. No âmbito do design, a estruturação do projeto priorizou a experiência do usuário e a acessibilidade. A escolha da paleta de cores, por exemplo, pautou-se na técnica VVAA (cores opostas no círculo cromático), visando o alto contraste para facilitar a navegação do público-alvo. Além disso, atendendo a requisitos específicos do parceiro, a interface foi projetada com botões de dimensões ampliadas e a implementação de uma funcionalidade de "lupa", que permite ao usuário aplicar zoom em qualquer ponto da tela para melhorar a visibilidade.
+
+Na etapa de desenvolvimento, a principal dificuldade foi a implementação da região clicável e interativa do mapa, bem como o aparecimento do feedback sobre o acerto ou erro da questão, ambos dentro da função “create”. Para isso, tivemos que aprofundar no conhecimento sobre o framework Phaser e a linguagem Javascript até chegar no seguinte resultado:
+
+Mapa:
+<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-12 201925.png">
+Correto:
+<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-12 202016.png">
+Incorreto:
+<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-12 202125.png">
+Código da função create:
+<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-11 150210.png">
+
+Na documentação, foi feito o preenchimento do GDD (Game Design Document) guiado a partir dos requisitos e pesquisa realizados na primeira semana, não foi encontrado nenhuma dificuldade no desenvolvimento dessa etapa.
+
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
