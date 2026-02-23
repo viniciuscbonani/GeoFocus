@@ -40,6 +40,7 @@
 # <a name="c1"></a>1. Introdução (sprints 1 a 4)
 
 ## 1.1. Plano Estratégico do Projeto
+AB
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
