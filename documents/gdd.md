@@ -103,7 +103,7 @@
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-*simulação, RPG, corrida, estratégia, esportes, ação, aventura etc.*  
+O jogo possui foco na exploração visual e espacial, promovendo a aprendizagem por meio da interação com mapas simplificados e atividades de associação. Trata-se de um título do gênero educacional/quiz, estruturado com base em perguntas e respostas, apresentando progressão por níveis e priorizando a fixação de conteúdos. É um jogo educacional acessível (serious game), com objetivo pedagógico claro, interface simplificada e interação realizada por meio de eyetracker.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
