@@ -1,6 +1,7 @@
 <img src="../assets/logointeli.png">
 
 
+
 # GDD - Game Design Document - Módulo 1 - Inteli
 
 **_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
@@ -51,7 +52,7 @@
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-*Posicione aqui a análise SWOT relacionada ao parceiro de projeto. Utilize a análise SWOT para fazer uma análise ambiental do parceiro no âmbito estratégico. Leve em consideração o contexto da indústria, concorrência e as características do ambiente interno (forças e fraquezas) e externo (oportunidades e ameaças) do parceiro.*
+<img src="../assets/analise_swot.png">
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
