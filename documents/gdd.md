@@ -52,17 +52,26 @@
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-<img src="../assets/analise_swot.png">
+<img src="assets\swot.png">
+
+Como forças, temos a credibilidade da grande empresa UNIFESP, uma renomada instituição pública de ensino superior e pesquisa que, como parceira, fornece feedbacks do projeto com frequência. 
+Além disso, a GEOFOCUS é o primeiro game de geografia pensado, desde sua concepção, para usuários de eyetracker. Por esse motivo, convém ressaltar também como força, os ícones e ferramentas 100% personalizados para o público-alvo. 
+
+Dentre nossas fraquezas, destacam-se a limitação orçamentária do projeto e a dependência da validação dos orientadores e do parceiro para a continuidade de sua execução
+
+No que diz repeito à fatores externos potencialmente favoráveis à GEOFOCUS, destaca-se o crescimento do ensino híbrido e remoto, incluindo o uso de tecnologias assistivas. Evidenciam-se, também, políticas públicas de inclusão e iniciativas institucionais voltadas à ampliação da acessibilidade, as quais se alinham diretamente aos objetivos do nosso game.
+
+Para finalizar, algumas ameaças externas que se destacam são a dificuldade de implementação do projeto em instituições que não priorizam a inclusão e a acessibilidade. Ademais, o risco de falta de financiamento público ou de descontinuidade de políticas públicas é elevado
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
-Missão
+Missão:
 A missão da GeoFocus é democratizar o acesso à educação em geografia por meio de tecnologia assistiva, oferecendo uma experiência educativa acessível, inclusiva e gamificada para pessoas com múltiplas deficiências que utilizam eye tracking.
 
-Visão
+Visão:
 Por meio da GeoFocus, busca-se tornar a educação verdadeiramente acessível, inclusiva e divertida, promovendo a inclusão de pessoas com diferentes deficiências através da implementação da solução no maior número possível de instituições de ensino.
 
-Valores
+Valores:
 A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidade. Por meio de uma abordagem centrada em cada etapa do aprendizado, desenvolve um game educativo concebido desde sua origem para atender às necessidades do público-alvo. A plataforma oferece recursos personalizados que favorecem a autonomia e a aprendizagem, garantindo que estudantes com deficiências tenham acesso real, digno e significativo a uma educação de qualidade e divertida.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
