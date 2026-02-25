@@ -52,9 +52,9 @@
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-<img src="assets\swot.png">
+<img src="../assets/analiseswot.png">
 
-Como forças, temos a credibilidade da grande empresa UNIFESP, uma renomada instituição pública de ensino superior e pesquisa que, como parceira, fornece feedbacks do projeto com frequência. 
+Como forças, temos a credibilidade da UNIFESP, uma renomada instituição pública de ensino superior e pesquisa que, como parceira, fornece feedbacks do projeto com frequência. 
 Além disso, a GEOFOCUS é o primeiro game de geografia pensado, desde sua concepção, para usuários de eyetracker. Por esse motivo, convém ressaltar também como força, os ícones e ferramentas 100% personalizados para o público-alvo. 
 
 Dentre nossas fraquezas, destacam-se a limitação orçamentária do projeto e a dependência da validação dos orientadores e do parceiro para a continuidade de sua execução
