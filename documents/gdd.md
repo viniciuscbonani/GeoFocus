@@ -56,7 +56,14 @@
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
-*Posicione aqui a Missão, Visão e Valores do seu projeto.*
+Missão
+A missão da GeoFocus é democratizar o acesso à educação em geografia por meio de tecnologia assistiva, oferecendo uma experiência educativa acessível, inclusiva e gamificada para pessoas com múltiplas deficiências que utilizam eye tracking.
+
+Visão
+Por meio da GeoFocus, busca-se tornar a educação verdadeiramente acessível, inclusiva e divertida, promovendo a inclusão de pessoas com diferentes deficiências através da implementação da solução no maior número possível de instituições de ensino.
+
+Valores
+A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidade. Por meio de uma abordagem centrada em cada etapa do aprendizado, desenvolve um game educativo concebido desde sua origem para atender às necessidades do público-alvo. A plataforma oferece recursos personalizados que favorecem a autonomia e a aprendizagem, garantindo que estudantes com deficiências tenham acesso real, digno e significativo a uma educação de qualidade e divertida.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
