@@ -48,7 +48,12 @@
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
-*Posicione aqui o modelo de 5 Forças de Porter para sustentar o contexto da indústria.*
+No que diz respeito à entrada de novos competidores, o projeto apresenta barreiras técnicas importantes, como a necessidade de conhecimento em acessibilidade, integração com tecnologia de eyetracker e desenvolvimento pedagógico alinhado ao currículo. Além disso, a validação com instituições como a Universidade Federal de São Paulo fortalece a proposta e aumenta a credibilidade da solução. Por outro lado, o desenvolvimento de jogos digitais é relativamente acessível, o que mantém a possibilidade de surgimento de novos competidores no mercado. Assim, a ameaça de novos entrantes é média.
+Em relação aos fornecedores, existe uma dependência de tecnologias específicas, especialmente dispositivos de eyetracker e softwares de desenvolvimento. Como o número de fornecedores desse tipo de tecnologia ainda é limitado, eles possuem um poder de negociação moderado. Contudo, a busca por parcerias institucionais e a compatibilidade com diferentes dispositivos podem reduzir essa dependência ao longo do tempo. Desse modo, o poder de barganha dos fornecedores é médio.
+Os principais clientes são escolas, universidades e instituições públicas, que geralmente possuem restrições orçamentárias e demandam evidências claras de eficácia pedagógica antes de adotar novas soluções. Como o número de compradores institucionais é relativamente limitado, seu poder de negociação tende a ser significativo, mesmo considerando que há poucas soluções especializadas disponíveis no mercado. Portanto, o poder de barganha dos clientes é médio a alto.
+Em relação aos produtos substitutos, existem alternativas como plataformas educacionais tradicionais, materiais adaptados em PDF e jogos educativos convencionais. Entretanto, essas soluções não integram de forma completa acessibilidade visual, uso de eyetracker e conteúdo curricular em formato lúdico, o que reduz sua capacidade de substituir diretamente a proposta. Consequentemente, a ameaça de produtos substitutos é média.
+Por fim, a rivalidade entre concorrentes é relativamente baixa, pois o nicho de jogos educacionais acessíveis com uso de eyetracker para o Ensino Médio ainda é pouco explorado. Embora existam concorrentes indiretos, como EdTechs e softwares de acessibilidade, há poucos players oferecendo uma proposta semelhante de forma integrada. Em síntese, a rivalidade entre concorrentes é baixa a média.
+
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
@@ -170,7 +175,16 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-*Descreva o ambiente do jogo, em que locais ele ocorre. Ilustre com imagens. Se houverem mapas, posicione-os aqui, descrevendo as áreas em acordo com o enredo. Se houverem fases, descreva-as também em acordo com o enredo (pode ser um jogo de uma fase só). Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
+-Mapa-Múndi Simplificado (Tela Principal)
+-Mapa com alto contraste e poucos elementos, permitindo navegação por eyetracker.
+-Continentes: América, África, Europa, Ásia, Oceania e Antártida, exploráveis com foco em climas e biomas.
+-Mapas Temáticos:Mapa de climas (equatorial, tropical, desértico, temperado e polar) e mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias).
+-Tela de Associação
+-Atividade para relacionar região, clima e bioma.
+-Mapa Político Simplificado:Divisão por países e continentes com visual acessível.
+-Mapas de Apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência.
+-Tela de Perguntas e Respostas
+-Alternativas grandes, bem espaçadas e com feedback imediato.
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
