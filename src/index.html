@@ -1,80 +1,126 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Projeto Quiz + Mapa</title>
+
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
-    <style> body { display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;background: #e4e0e0; } </style>
+
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Bowlby+One+SC&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #e7e2e2;
+            --blue: #1f3a93;
+            --white: #f5f5f5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            font-family: system-ui;
+        }
+
+        #app {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Container do Phaser (fica escondido até entrar no mapa) */
+        #game-container {
+            width: 1200px;
+            height: 675px;
+            margin: 0 auto;
+            display: none;
+        }
+
+        .screen {
+            width: 1200px;
+            height: 700px;
+            position: relative;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 120px;
+            gap: 40px;
+        }
+
+        .pill {
+            background: var(--blue);
+            color: #fff;
+            border: 0;
+            border-radius: 40px;
+            font-weight: 900;
+            cursor: pointer;
+        }
+
+        .play {
+            width: 500px;
+            height: 130px;
+            font-size: 80px;
+        }
+
+        .big {
+            width: 1000px;
+            height: 150px;
+            font-size: 90px;
+        }
+
+        .title {
+            text-align: center;
+            font-family: "Bowlby One SC";
+            color: var(--blue);
+            font-size: 80px;
+            margin-top: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px 100px;
+            padding: 60px;
+        }
+
+        .tile {
+            width: 250px;
+            height: 250px;
+            border-radius: 40px;
+            background: var(--blue);
+            color: #fff;
+            border: 0;
+            font-family: "Luckiest Guy";
+            font-size: 150px;
+            cursor: pointer;
+        }
+    </style>
 </head>
 
 <body>
-    <script>
-        // o que acontece aqui?
-        const larguraJogo = 1200;
-        const alturaJogo = 675;
+    <div id="app"></div>
+    <div id="game-container"></div>
 
-        // o que essa parte faz?
-        const config = {
-            type: Phaser.AUTO,
-            width: larguraJogo,
-            height: alturaJogo,
-            scene: {
-                preload: preload,
-                create: create,
-                update: update
-            }
-        };
+    <!-- 1) telas -->
+    <script src="scenes/welcome.js"></script>
+    <script src="scenes/fases.js"></script>
+    <script src="scenes/quiz.js"></script>
 
-        let mapa;
-        let resultado;
-        let errado;
-        // o que acontece aqui?
-        const game = new Phaser.Game(config);
+    <!-- 2) class do Phaser (Mapa) -->
+    <script src="scenes/mapa.js"></script>
 
-        function preload() {
-            // Carrega as imagens
-            this.load.image("mapa", "assets/MAPA(1).png");
-            this.load.image("coreto", "assets/correto.png");
-            this.load.image("incorreto", "assets/incorreto.png");
-        }
-
-        function create() {
-            // Adiciona o mapa na tela
-            mapa = this.add.image(larguraJogo/2, alturaJogo/2, "mapa");
-
-            // Torna o mapa clicável
-            mapa.setInteractive();
-
-            // Imagem que aparecerá depois
-            resultado = this.add.image(larguraJogo/2, alturaJogo/2, "coreto");
-            resultado.setVisible(false); // começa invisível
-
-            errado = this.add.image(larguraJogo/2, alturaJogo/2, "incorreto");
-            errado.setVisible(false);
-
-            // Evento de clique
-            mapa.on("pointerdown", function(pointer) {
-
-            let x = pointer.x;
-            let y = pointer.y;
-
-            console.log("Clique em:", x, y);
-
-            // Ajuste da área (agora usando coordenadas do canvas)
-            if (x > 3*(larguraJogo/4) - 50 && x < 3*(larguraJogo/4) +50 && y > (alturaJogo/2) - 50 && y < (alturaJogo/2)+50) {
-                resultado.setVisible(true);
-
-            }
-            else{
-                errado.setVisible(true);
-            }
-
-        });
-        }
-
-        function update() {
-        }
-    </script>
+    <!-- 3) controlador (sempre por último) -->
+    <script src="game.js"></script>
 </body>
+
 </html>
