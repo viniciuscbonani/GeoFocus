@@ -155,9 +155,7 @@ O jogo não possuirá enredo/história, o motivo disso, é o fato de que o game 
 
 ### 3.2.1. Controláveis
 
-*Descreva os personagens controláveis pelo jogador. Mencione nome, objetivos, características, habilidades, diferenciais etc. Utilize figuras (character art, sprite sheets etc.) para ilustrá-los. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
-
-*Caso não existam personagens (ex. jogo Tetris), mencione os motivos de não existirem e como o jogador pode interpretar tal fato.*
+No jogo, o jogador não controla um personagem devido a dificuldade de controlar o personagem, visto que ele utilizaria um Eye Tracker, além disso utilizamos uma paleta de cores diversas, para evitar um equívoco nas compreensões das cores
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
