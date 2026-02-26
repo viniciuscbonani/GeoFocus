@@ -133,7 +133,7 @@ A plataforma necessária é o desktop, e o jogo pode ser acessado em qualquer na
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-*1 jogador, 2 jogadores versus, 2 jogadores cooperação, multiplayer etc.*
+O jogo tem foco na jogabilidade single player, enfatizando o aprendizado de conteúdo pelo jogador ao decorrer das fases
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
