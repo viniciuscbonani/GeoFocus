@@ -151,9 +151,7 @@ O jogo possui foco na exploração visual e espacial, promovendo a aprendizagem 
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-*Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
-
-*Caso seu jogo não possua enredo/história (ex. jogo Tetris), mencione os motivos de não existir e como o jogador pode se contextualizar com o ambiente do jogo.*
+O jogo não possuirá enredo/história, o motivo disso, é o fato de que o game será educacional, com o objetivo de ensinar conteúdo do ensino médio para crianças com múltiplas deficiências (dando uma maior atenção a deficiências motoras e visuais). Com isso, o grupo chegou a conclusão de que histórias poderiam tirar o foco do aprendizado, além do modelo de jogo (quizzes) um gênero que não é facilmente adaptado a enredos complexos.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
