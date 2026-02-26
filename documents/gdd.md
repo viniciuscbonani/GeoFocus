@@ -129,9 +129,7 @@ O jogo possui foco na exploração visual e espacial, promovendo a aprendizagem 
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-*quanto ao dispositivo: desktop, smartphones, tablets, TV etc.*
-
-*quanto ao sistema: navegadores compatíveis*
+A plataforma necessária é o desktop, e o jogo pode ser acessado em qualquer navegador web como (google chrome, mozilla firefox e microsoft edge) onde não necessita de qualquer app ou extensão externa para ser utilizado, exigindo apenas acesso a internet.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
