@@ -117,7 +117,8 @@ A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidad
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
-*Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
+O público-alvo do jogo foi estabelecido com base na proposta do projeto, que foi fornecida pelo nosso parceiro para nós por meio de um documento digital de texto e uma conversa que tivemos com eles no final da primeira semana de trabalho. O nosso game educativo foi desenvolvido em ênfase para estudantes do ensino médio escolar adolescentes que possuem deficiências sensoriais, mas principalmente as visuais, usuárias de eye tracker.
+Nós implementamos múltiplos elementos do jogo considerando a adaptação de interfaces de usuário comuns para o nosso público-alvo. A nossa decisão de fazer os textos e botões do jogo de tamanho grande, e uma paleta de cores com alto contraste visual não foi por acaso - elas ajudam o usuário conseguir identificar e compreender de forma facilitada o que aparece na sua tela ao olhar para ela, diferente do caso com telas “visualmente poluídas”, que geram a fadiga e dificuldade ao enxergar. O nosso aplicativo possuirá matérias escolares do primeiro ano do ensino médio sobre geografia.
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
 
