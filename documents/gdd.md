@@ -142,7 +142,9 @@ O jogo tem foco na jogabilidade single player, enfatizando o aprendizado de cont
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
-*Liste e descreva títulos semelhantes e jogos que inspiram e são usados como referência do projeto*
+O nosso jogo, por ter sido desenvolvido e pensado como um quiz, teve elementos para as nossas fases do game inspirados de sites e aplicativos como o “Kahoot” e o “Perguntados” - dois jogos de perguntas e trivia para o jogador tentar responder com base em seu conhecimento. 
+Para a nossa “fase do mapa”, utilizamos como referência o “seterra.com” - um site com quizzes focados em geografia do planeta terra, no qual é apresentado o mapa-múndi e, dependendo o quiz, o nome de um país, estado, cidade, entre outros, para o jogador ter o objetivo de clicar no mapa o território correspondente para ter o seu acerto.
+
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
