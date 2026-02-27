@@ -27,10 +27,10 @@ class quiz extends Phaser.Scene {
             let y = pointer.y;
 
             if (
-                x > 3 * (larguraJogo / 4) - 50 &&
-                x < 3 * (larguraJogo / 4) + 50 &&
-                y > (alturaJogo / 2) - 50 &&
-                y < (alturaJogo / 2) + 50
+                x > larguraJogo * 0.55 &&
+                x < larguraJogo * 0.95 &&
+                y > alturaJogo * 0.55 &&
+                y < alturaJogo * 0.90
             ) {
                 this.resultado.setVisible(true);
                 this.errado.setVisible(false);
