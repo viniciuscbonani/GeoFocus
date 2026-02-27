@@ -44,7 +44,11 @@
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
-*Posicione aqui o texto que explica o contexto da indústria/mercado do qual o parceiro de projeto faz parte. Contextualize o segmento de atuação do parceiro (pode ser indústria, comércio ou serviço). Caracterize as atividades executadas pelo negócio do parceiro e a abrangência de suas atividades (âmbito internacional, nacional ou regional).*
+O projeto está inserido na interseção entre educação digital inclusiva, tecnologia assistiva, indústria de hardware adaptativo e o mercado de serious games. Segundo a Organização Mundial da Saúde (OMS) e a Organização das Nações Unidas (ONU), mais de 1 bilhão de pessoas vivem com algum tipo de deficiência, e a demanda por recursos educacionais acessíveis cresce com o avanço da inclusão escolar. No Brasil, dados do IBGE mostram aumento da matrícula de estudantes com deficiência na rede regular, impulsionando a necessidade de soluções digitais acessíveis.
+
+O mercado global de tecnologia assistiva — incluindo dispositivos como eye trackers, sensores de movimento e interfaces adaptativas — movimenta bilhões de dólares e cresce impulsionado por políticas públicas e inovação em hardware. Empresas como Tobii e Microsoft (com recursos de acessibilidade no Windows e Xbox Adaptive Controller) atuam nesse segmento, assim como desenvolvedores de software educacional inclusivo. Paralelamente, o setor de jogos educacionais expande-se com a gamificação e o design universal como tendências centrais.
+
+Relatórios do Banco Mundial indicam que a inclusão digital é fator estratégico para desenvolvimento econômico. Na literatura acadêmica, autores como Tony Booth (Index for Inclusion) e pesquisas publicadas em periódicos sobre Educação Especial reforçam a necessidade de ambientes educacionais acessíveis desde a concepção (design universal). Assim, há convergência entre políticas públicas, inovação tecnológica e demanda social crescente, configurando um mercado competitivo e em expansão para jogos educacionais acessíveis voltados a crianças com deficiência visual e motora.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
