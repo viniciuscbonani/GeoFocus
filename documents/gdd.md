@@ -197,11 +197,26 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.4. Concept Art (sprint 2)
 
-*Inclua imagens de Concept Art do jogo que ainda não foram demonstradas em outras seções deste documento. Para cada imagem, coloque legendas, como no exemplo abaixo.*
+Essa foto é as nossas primeiras ideias da interface do jogo desenvolvidas na primeira sprint:
 
-<img src="../assets/concept1.jpg">
+<img src="../assets/interface.png">
 
-Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
+Essa imagem é a ideia para o logo do nosso aplicativo:
+
+<img src="../assets/logo_concept.png">
+
+Essa imagem é as ideias e conceitos iniciais de elementos para o nosso jogo:
+
+<img src="../assets/conceitos_de_elementos.png">
+
+Essas duas imagens são conceitos para um "modo claro" e um "modo escuro" para, respectivamente, a tela de seleção de fase e da atividade do mapa do jogo:
+
+<img src="../assets/modo_claro_e_modo_escuro.png">
+<img src="../assets/modo_claro_e_modo_escuro_mapa.png">
+
+Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verdadeira e com daltonismo (protanopia, deuteranopia e tritanopia), respectivamente:
+
+<img src="../assets/paleta_de_cores.png">
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
