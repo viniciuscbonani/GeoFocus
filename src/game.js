@@ -51,7 +51,8 @@ window.startquiz = () => {
             width: larguraJogo,
             height: alturaJogo,
             parent: "game-container",
-            scene: window.quiz
+            scene: window.quiz,
+            debug: true
         };
 
         game = new Phaser.Game(config);

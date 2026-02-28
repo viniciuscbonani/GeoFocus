@@ -124,7 +124,7 @@ Nós implementamos múltiplos elementos do jogo considerando a adaptação de in
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-*Descreva o que o jogador deve cumprir para avançar ou concluir o jogo*
+O objetivo central do jogador é progredir através de uma trilha de aprendizagem de geografia, superando desafios que testam tanto o reconhecimento espacial quanto o conhecimento teórico. Para avançar no jogo, o usuário deve completar ciclos de atividades compostos por minijogos de localização em mapas e sequências de quizzes educativos. Dessa forma, o avanço ocorre de maneira linear, ou seja, ao dominar o conteúdo de uma região ou tema específico, novas etapas são desbloqueadas, apresentando uma curva de dificuldade ascendente que introduz conceitos mais complexos ou exige maior precisão nas respostas. Assim, a conclusão do jogo é atingida quando o jogador percorre todos os módulos previstos na grade pedagógica, finalizando o último conjunto de fases.
 
 ## 2.2. Características do Jogo (sprint 2)
 
