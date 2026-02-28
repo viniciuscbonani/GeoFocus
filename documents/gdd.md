@@ -108,11 +108,11 @@ A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidad
 *Exemplo de tabela de requisitos*
 \# | Requisitos  
 --- | ---
-1 | O jogo deve apresentar alto contraste, possibilidade de ajuste de cores e elementos gráficos ampliados para crianças com baixa visão. 
-2 | O jogo deve permitir navegação e seleção de elementos por meio de rastreamento ocular.
-3 | O jogo deve oferecer feedback auditivo imediato para cada interação realizada pelo usuário. 
+1 | O jogo deve apresentar alto contraste, possibilidade de ajuste de cores e elementos gráficos ampliados e simplificados para crianças com baixa visão. 
+2 | O jogo deve ser totalmente operável via cursor/mouse, permitindo a integração com softwares de rastreamento ocular(Eye-tracking).
+3 | O jogo deve oferecer feedback auditivo imediato para cada interação realizada pelo usuário, com opção de silenciamento nas configurações. 
 4 | O jogo deve apresentar conteúdos de Geografia de forma simplificada e interativa.
-5 | O jogo deve possuir menus com poucos elementos por tela, ícones grandes e navegação linear.
+5 | O jogo deve possuir menus apresentando no máximo 4 elementos interativos por tela, ícones grandes e navegação linear.
 6 | O jogo deve ter o nível adequado de dificuldade e complexidade para crianças do primeiro ano do ensino médio.
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
