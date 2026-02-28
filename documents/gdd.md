@@ -314,7 +314,38 @@ Na documentação, foi feito o preenchimento do GDD (Game Design Document) guiad
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
-*Descreva e ilustre aqui o desenvolvimento da versão básica do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+<img src="../assets/cod1.png">
+<img src="../assets/cod2.png">
+<img src="../assets/cod3.png">
+
+
+
+
+Entrega:
+
+Cenas: Foram criadas classes distintas para o Mapa e o quiz, permitindo a separação de responsabilidades e carregamento específico de assets para cada etapa.
+
+Lógica de Interação: Em vez de botões individuais, utilizou-se a detecção de clique em áreas específicas da imagem interativa (setInteractive). A validação do acerto é feita via cálculos de coordenadas:
+
+No Mapa, a zona de acerto é definida por uma área centralizada no eixo Y e deslocada no eixo X: 
+
+No Quiz, utilizou-se proporções decimais para definir o hitbox no canto inferior direito.
+
+Sistema de Feedback: Implementação de camadas de visibilidade (setVisible) para exibir instantaneamente as imagens de "correto" ou "incorreto" sobrepostas à cena, reforçando o retorno visual para o usuário.
+
+Dificuldades Encontradas:
+
+Mapeamento de Coordenadas: O ajuste manual das áreas de clique (hitboxes) para que coincidam perfeitamente com os elementos visuais das imagens de fundo, especialmente ao lidar com diferentes escalas de tela.
+
+Gestão de Assets: A necessidade de organizar nomes de arquivos e caminhos no preload para evitar erros de carregamento (como o typo identificado em "coreto.png" no código).
+
+Próximos Passos
+
+Transição de Cenas: Implementar a lógica para avançar entre as fases.
+
+Integração de Acessibilidade: Adicionar a função de lupa descrita no diagrama, para aumento do nível de personalização e acessibilidade.
+
+Refatoração: Corrigir os nomes dos arquivos e centralizar os atributos de escala para facilitar ajustes futuros.
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
