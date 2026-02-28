@@ -257,7 +257,19 @@ Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verda
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-*Posicione aqui seu "storyboard de programação" - o diagrama de cenas do jogo. Indique, por exemplo, como o jogo começa, quais opções o jogador tem, como ele avança nas fases, quais as condições de 'game over', como o jogo reinicia. Seu diagrama deve representar as classes, atributos e métodos usados no jogo.*
+<img src="../assets/diagrama-de-fases.png">
+
+Menu Principal: A tela inicial apresenta botões interativos para jogar, que leva à seleção de fases, resultados, para visualização do desempenho, e configurações, onde se encontram os ajustes do jogo, além das opções de lupa para acessibilidade visual e controle de som.
+
+Menu de Seleção de Fases: Composto por botões grandes para maior acessibilidade, apresenta as fases numeradas e a opção de lupa. Ao selecionar uma fase, o jogador é direcionado para a respectiva etapa do jogo.
+
+Fase do Mapa: Nesta cena, o jogador interage com um mapa, respondendo às perguntas ao selecionar a região correspondente, com a opção de lupa para ampliar o mapa e seus elementos quando necessário.
+
+Fase do Quiz: Nessa cena, o jogador responde às perguntas clicando no botão da resposta. A acessibilidade aqui está nas 4 possíveis respostas com textos pequenos e de alto contraste.
+
+Cena "Incorreto": A cena é um feedback visual e opcionalmente sonoro para indicar o erro de uma questão.  A cena tem um grande elemento visual na tela, para deixar explícito ao jogador o erro em um grande tamanho, evidenciando ainda mais a acessibilidade
+
+Cena "Correto":A cena é um feedback visual e opcionalmente sonoro para indicar o acerto de uma questão. A cena tem um grande elemento deixando evidente o acerto do jogador, para a facil visualização do jogador, visando a maior acessibilidade do jogo
 
 ## 3.6. Regras do jogo (sprint 3)
 
