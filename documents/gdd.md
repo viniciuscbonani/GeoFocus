@@ -124,32 +124,34 @@ A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidad
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
 O público-alvo do jogo foi estabelecido com base na proposta do projeto, que foi fornecida pelo nosso parceiro para nós por meio de um documento digital de texto e uma conversa que tivemos com eles no final da primeira semana de trabalho. O nosso game educativo foi desenvolvido em ênfase para estudantes do ensino médio escolar adolescentes que possuem deficiências sensoriais, mas principalmente as visuais, usuárias de eye tracker.
+
 Nós implementamos múltiplos elementos do jogo considerando a adaptação de interfaces de usuário comuns para o nosso público-alvo. A nossa decisão de fazer os textos e botões do jogo de tamanho grande, e uma paleta de cores com alto contraste visual não foi por acaso - elas ajudam o usuário conseguir identificar e compreender de forma facilitada o que aparece na sua tela ao olhar para ela, diferente do caso com telas “visualmente poluídas”, que geram a fadiga e dificuldade ao enxergar. O nosso aplicativo possuirá matérias escolares do primeiro ano do ensino médio sobre geografia.
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-O objetivo central do jogador é progredir através de uma trilha de aprendizagem de geografia, superando desafios que testam tanto o reconhecimento espacial quanto o conhecimento teórico. Para avançar no jogo, o usuário deve completar ciclos de atividades compostos por minijogos de localização em mapas e sequências de quizzes educativos. Dessa forma, o avanço ocorre de maneira linear, ou seja, ao dominar o conteúdo de uma região ou tema específico, novas etapas são desbloqueadas, apresentando uma curva de dificuldade ascendente que introduz conceitos mais complexos ou exige maior precisão nas respostas. Assim, a conclusão do jogo é atingida quando o jogador percorre todos os módulos previstos na grade pedagógica, finalizando o último conjunto de fases.
+O objetivo central do jogador é progredir através de uma trilha de aprendizagem de Geografia, superando desafios que testam tanto o reconhecimento espacial quanto o conhecimento teórico. Para avançar no jogo, o usuário deve completar ciclos de atividades compostos por minijogos de localização em mapas e sequências de quizzes educativos. Dessa forma, o avanço ocorre de maneira linear, ou seja, ao dominar o conteúdo de uma região ou tema específico, novas etapas são desbloqueadas, apresentando uma curva de dificuldade ascendente que introduz conceitos mais complexos ou exige maior precisão nas respostas. Assim, a conclusão do jogo é atingida quando o jogador percorre todos os módulos previstos na grade pedagógica, finalizando o último conjunto de fases.
 
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-O jogo possui foco na exploração visual e espacial, promovendo a aprendizagem por meio da interação com mapas simplificados e atividades de associação. Trata-se de um título do gênero educacional/quiz, estruturado com base em perguntas e respostas, apresentando progressão por níveis e priorizando a fixação de conteúdos. É um jogo educacional acessível (serious game), com objetivo pedagógico claro, interface simplificada e interação realizada por meio de eyetracker.
+O jogo possui foco na exploração visual e espacial, promovendo a aprendizagem por meio da interação com mapas simplificados e atividades de associação. Trata-se de um título do gênero educacional/quiz, estruturado com base em perguntas e respostas, apresentando progressão por níveis e priorizando a fixação de conteúdos. É um jogo educacional acessível (*serious game*), com objetivo pedagógico claro, interface simplificada e interação realizada por meio de eye tracker.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-A plataforma necessária é o desktop, e o jogo pode ser acessado em qualquer navegador web como (google chrome, mozilla firefox e microsoft edge) onde não necessita de qualquer app ou extensão externa para ser utilizado, exigindo apenas acesso a internet.
+A plataforma necessária é o desktop, e o jogo pode ser acessado em qualquer navegador web como *Google Chrome*, mozilla *Firefox* e *Microsoft Edge* onde não necessita de qualquer app ou extensão externa para ser utilizado, exigindo apenas acesso a internet.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-O jogo tem foco na jogabilidade single player, enfatizando o aprendizado de conteúdo pelo jogador ao decorrer das fases
+O jogo tem foco na jogabilidade single player, enfatizando o aprendizado de conteúdo pelo jogador ao decorrer das fases.
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
-O nosso jogo, por ter sido desenvolvido e pensado como um quiz, teve elementos para as nossas fases do game inspirados de sites e aplicativos como o “Kahoot” e o “Perguntados” - dois jogos de perguntas e trivia para o jogador tentar responder com base em seu conhecimento. 
-Para a nossa “fase do mapa”, utilizamos como referência o “seterra.com” - um site com quizzes focados em geografia do planeta terra, no qual é apresentado o mapa-múndi e, dependendo o quiz, o nome de um país, estado, cidade, entre outros, para o jogador ter o objetivo de clicar no mapa o território correspondente para ter o seu acerto.
+O nosso jogo, por ter sido desenvolvido e pensado como um quiz, teve elementos para as nossas fases do game inspirados de sites e aplicativos como *Kahoot* e *Perguntados* - dois jogos de perguntas e trivia para o jogador tentar responder com base em seu conhecimento.
+
+Para a nossa “fase do mapa”, utilizamos como referência o *seterra.com* - um site com quizzes focados em geografia do planeta terra, no qual é apresentado o mapa-múndi e, dependendo o quiz, o nome de um país, estado, cidade, entre outros, para o jogador ter o objetivo de clicar no mapa o território correspondente para ter o seu acerto.
 
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
