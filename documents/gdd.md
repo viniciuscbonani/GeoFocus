@@ -311,7 +311,8 @@ Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verda
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
-Durante a semana inicial de desenvolvimento, o foco principal do grupo concentrou-se no embasamento teórico e técnico do problema. Através de reuniões internas e do kickoff realizado com o parceiro de negócios, estabeleceu-se uma compreensão clara do escopo, permitindo a definição de papéis estratégicos para cada integrante, abrangendo desde o desenvolvimento de código e design de interfaces até a pesquisa acadêmica e a preparação do pitch para a Sprint Review. Ao final deste período de idealização, as pesquisas foram consolidadas para definir as mecânicas centrais, a temática e os requisitos funcionais do sistema.
+
+Durante a semana inicial de desenvolvimento, o foco principal do grupo concentrou-se no embasamento teórico e técnico do problema. Através de reuniões internas e do *kickoff* realizado com o parceiro de negócios, estabeleceu-se uma compreensão clara do escopo, permitindo a definição de papéis estratégicos para cada integrante, abrangendo desde o desenvolvimento de código e design de interfaces até a pesquisa acadêmica e a preparação do pitch para a *Sprint Review*. Ao final deste período de idealização, as pesquisas foram consolidadas para definir as mecânicas centrais, a temática e os requisitos funcionais do sistema.
 
 Na transição para a segunda semana, com o escopo devidamente delimitado, o plano de entregas foi operacionalizado via quadro Kanban. As atividades foram segmentadas em três pilares fundamentais: design, desenvolvimento e documentação. No âmbito do design, a estruturação do projeto priorizou a experiência do usuário e a acessibilidade. A escolha da paleta de cores, por exemplo, pautou-se na técnica VVAA (cores opostas no círculo cromático), visando o alto contraste para facilitar a navegação do público-alvo. Além disso, atendendo a requisitos específicos do parceiro, a interface foi projetada com botões de dimensões ampliadas e a implementação de uma funcionalidade de "lupa", que permite ao usuário aplicar zoom em qualquer ponto da tela para melhorar a visibilidade.
 
@@ -326,7 +327,7 @@ Incorreto:
 Código da função create:
 <img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-11 150210.png">
 
-Na documentação, foi feito o preenchimento do GDD (Game Design Document) guiado a partir dos requisitos e pesquisa realizados na primeira semana, não foi encontrado nenhuma dificuldade no desenvolvimento dessa etapa.
+Na documentação, foi feito o preenchimento do GDD (*Game Design Document*) guiado a partir dos requisitos e pesquisas realizadas na primeira semana. Não foi encontrado nenhuma dificuldade no desenvolvimento dessa etapa.
 
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
@@ -338,31 +339,31 @@ Na documentação, foi feito o preenchimento do GDD (Game Design Document) guiad
 
 
 
-Entrega:
+**Entrega:**
 
-Cenas: Foram criadas classes distintas para o Mapa e o quiz, permitindo a separação de responsabilidades e carregamento específico de assets para cada etapa.
+**Cenas:** Foram criadas clases distintas para o Mapa e o quiz, permitindo a separação de responsabilidades e carregamento específico de assets para cada etapa.
 
-Lógica de Interação: Em vez de botões individuais, utilizou-se a detecção de clique em áreas específicas da imagem interativa (setInteractive). A validação do acerto é feita via cálculos de coordenadas:
+**Lógica de interação:** Em vez de botões individuais, utilizou-se a detecção de clique em áreas específicas da imagem interativa (*setInteractive*). A validação do acerto é feita via cálculos de coordenadas:
 
 No Mapa, a zona de acerto é definida por uma área centralizada no eixo Y e deslocada no eixo X: 
 
 No Quiz, utilizou-se proporções decimais para definir o hitbox no canto inferior direito.
 
-Sistema de Feedback: Implementação de camadas de visibilidade (setVisible) para exibir instantaneamente as imagens de "correto" ou "incorreto" sobrepostas à cena, reforçando o retorno visual para o usuário.
+**Sistema de *feedback*:** Implementação de camadas de visibilidade (*setVisible*) para exibir instantaneamente as imagens de "correto" ou "incorreto" sobrepostas à cena, reforçando o retorno visual para o usuário.
 
 Dificuldades Encontradas:
 
-Mapeamento de Coordenadas: O ajuste manual das áreas de clique (hitboxes) para que coincidam perfeitamente com os elementos visuais das imagens de fundo, especialmente ao lidar com diferentes escalas de tela.
+**Mapeamento de coordenadas:** O ajuste manual das áreas de clique (*hitboxes*) para que coincidam perfeitamente com os elementos visuais das imagens de fundo, especialmente ao lidar com diferentes escalas de tela.
 
-Gestão de Assets: A necessidade de organizar nomes de arquivos e caminhos no preload para evitar erros de carregamento (como o typo identificado em "coreto.png" no código).
+**Gestão de assets:** A necessidade de organizar nomes de arquivos e caminhos no *preload* para evitar erros de carregamento (como o typo identificado em "coreto.png" no código).
 
-Próximos Passos
+**Próximos passos:**
 
-Transição de Cenas: Implementar a lógica para avançar entre as fases.
+**Transição de cenas:** Implementar a lógica para avançar entre as fases.
 
-Integração de Acessibilidade: Adicionar a função de lupa descrita no diagrama, para aumento do nível de personalização e acessibilidade.
+**Integração de acessibilidade:** Adicionar a função de lupa descrita no diagrama, para aumento do nível de personalização e acessibilidade.
 
-Refatoração: Corrigir os nomes dos arquivos e centralizar os atributos de escala para facilitar ajustes futuros.
+**Refatoração:** Corrigir os nomes dos arquivos e centralizar os atributos de escala para facilitar ajustes futuros.
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
