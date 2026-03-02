@@ -164,13 +164,13 @@ Para a nossa “fase do mapa”, utilizamos como referência o *seterra.com* - u
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-O jogo não possuirá enredo/história, o motivo disso, é o fato de que o game será educacional, com o objetivo de ensinar conteúdo do ensino médio para crianças com múltiplas deficiências (dando uma maior atenção a deficiências motoras e visuais). Com isso, o grupo chegou a conclusão de que histórias poderiam tirar o foco do aprendizado, além do modelo de jogo (quizzes) um gênero que não é facilmente adaptado a enredos complexos.
+O jogo não possuirá enredo/história. O motivo disso é o fato de que o game será educacional, com o objetivo de ensinar conteúdo do Ensino Médio para crianças com múltiplas deficiências (dando uma maior atenção a deficiências motoras e visuais). Com isso, o grupo chegou a conclusão de que histórias poderiam tirar o foco do aprendizado, além do modelo de jogo (quizzes) um gênero que não é facilmente adaptado a enredos complexos.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
 
-No jogo, o jogador não controla um personagem devido a dificuldade de controlar o personagem, visto que ele utilizaria um Eye Tracker, além disso utilizamos uma paleta de cores diversas, para evitar um equívoco nas compreensões das cores
+No jogo, o jogador não controla um personagem, devido a dificuldade de controlá-lo, visto que ele utilizaria um eye tracker, além disso utilizamos uma paleta de cores diversas, para evitar um equívoco nas compreensões das cores.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
@@ -184,15 +184,24 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
--Mapa-Múndi Simplificado (Tela Principal)
--Mapa com alto contraste e poucos elementos, permitindo navegação por eyetracker.
--Continentes: América, África, Europa, Ásia, Oceania e Antártida, exploráveis com foco em climas e biomas.
--Mapas Temáticos:Mapa de climas (equatorial, tropical, desértico, temperado e polar) e mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias).
--Tela de Associação
--Atividade para relacionar região, clima e bioma.
--Mapa Político Simplificado:Divisão por países e continentes com visual acessível.
--Mapas de Apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência.
--Tela de Perguntas e Respostas
+-Mapa-Múndi simplificado;
+
+-Mapas com alto contraste e poucos elementos, permitindo navegação por eyetracker;
+
+-Continentes: Américas, África, Europa, Ásia, Oceania e Antártida, exploráveis com foco em climas e biomas;
+
+-Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar) e mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias);
+
+-Tela de associação;
+
+-Atividade para relacionar região, clima e bioma;
+
+-Mapa político simplificado: Divisão por países e continentes com visual acessível;
+
+-Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência;
+
+-Tela de perguntas e respostas;
+
 -Alternativas grandes, bem espaçadas e com feedback imediato.
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
@@ -267,17 +276,17 @@ Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verda
 
 <img src="../assets/diagrama-de-fases.png">
 
-Menu Principal: A tela inicial apresenta botões interativos para jogar, que leva à seleção de fases, resultados, para visualização do desempenho, e configurações, onde se encontram os ajustes do jogo, além das opções de lupa para acessibilidade visual e controle de som.
+**Menu principal:** A tela inicial apresenta botões interativos para jogar, que leva à seleção de fases, resultados, para visualização do desempenho, e configurações, onde se encontram os ajustes do jogo, além das opções de lupa para acessibilidade visual e controle de som;
 
-Menu de Seleção de Fases: Composto por botões grandes para maior acessibilidade, apresenta as fases numeradas e a opção de lupa. Ao selecionar uma fase, o jogador é direcionado para a respectiva etapa do jogo.
+**Menu de seleção de fases:** Composto por botões grandes para maior acessibilidade, apresenta as fases numeradas e a opção de lupa. Ao selecionar uma fase, o jogador é direcionado para a respectiva etapa do jogo;
 
-Fase do Mapa: Nesta cena, o jogador interage com um mapa, respondendo às perguntas ao selecionar a região correspondente, com a opção de lupa para ampliar o mapa e seus elementos quando necessário.
+**Fase do mapa:** Nesta cena, o jogador interage com um mapa, respondendo às perguntas ao selecionar a região correspondente, com a opção de lupa para ampliar o mapa e seus elementos quando necessário;
 
-Fase do Quiz: Nessa cena, o jogador responde às perguntas clicando no botão da resposta. A acessibilidade aqui está nas 4 possíveis respostas com textos pequenos e de alto contraste.
+**Fase do quiz:** Nessa cena, o jogador responde às perguntas clicando no botão da resposta. A acessibilidade aqui está nas 4 possíveis respostas com textos pequenos e de alto contraste;
 
-Cena "Incorreto": A cena é um feedback visual e opcionalmente sonoro para indicar o erro de uma questão.  A cena tem um grande elemento visual na tela, para deixar explícito ao jogador o erro em um grande tamanho, evidenciando ainda mais a acessibilidade
+**Cena "incorreto":** A cena é um feedback visual e opcionalmente sonoro para indicar o erro de uma questão. A cena tem um grande elemento visual na tela, para deixar explícito ao jogador o erro em um grande tamanho, evidenciando ainda mais a acessibilidade;
 
-Cena "Correto":A cena é um feedback visual e opcionalmente sonoro para indicar o acerto de uma questão. A cena tem um grande elemento deixando evidente o acerto do jogador, para a facil visualização do jogador, visando a maior acessibilidade do jogo
+**Cena "correto":** A cena é um feedback visual e opcionalmente sonoro para indicar o acerto de uma questão. A cena tem um grande elemento deixando evidente o acerto do jogador, para a fácil visualização do jogador, visando a maior acessibilidade do jogo.
 
 ## 3.6. Regras do jogo (sprint 3)
 
