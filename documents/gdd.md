@@ -383,14 +383,13 @@ Dificuldades Encontradas:
 
 *Descreva nesta seção os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. Utilize tabelas para facilitar a organização.*
 
-*Exemplo de tabela*
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
 1 | Entrar no link | o jogo deve iniciar na tela de início |  Após clicar no link o jogo deve iniciar na tela inicial
 2 | Clique no botão jogar | o jogo deve mudar de tela após o click no jogar | Ele deve ir para uma tela de fases de 1 a 6
 3 | Estar na tela de fases |  O jogador deve clicar em algum botão de fase | Após o clique o jogador deve ser redirecionado a tela de sua designada fase
-4 | Na fase 1 | O jogador tem uma pergunta e um mapa, onde ele deve responder a pergunta olhando para a região correta utilizando o Eye Tracker | O jogador receberá um feedback positivo ou negativo sobre sua resposta
-5 | Após o feedback |  O jogador tem um botão de voltar ou ir para próxima fase na tela | O jogador após clicar no voltar, deve ser levado para a tela de escolha de fases, ou clicar em próximo e ir para próxima fase
+4 | Na fase 1 | O jogador tem uma pergunta e um mapa, onde ele deve responder a pergunta olhando para a região correta utilizando o eye tracker | O jogador receberá um *feedback* positivo ou negativo sobre sua resposta
+5 | Após o *feedback* |  O jogador tem um botão de voltar ou ir para próxima fase na tela | O jogador após clicar no voltar, deve ser levado para a tela de escolha de fases, ou clicar em próximo e ir para próxima fase
 6 | Na tela de fases | O jogador dele clicar na fase 2 | O jogador deve ser redirecionado para a fase 2
 7 | Na fase 2 | O jogador terá que responder a uma pergunta de um quiz | O jogador irá receber um feedback positivo ou negativo após a resposta
 8 | Após feedback da fase 2 | Ele receberá 2 opções, sendo elas voltar e continuar | Ele poderá clicar em ambas sendo ou redirecionado a escolha de fases ou a novos desafios
