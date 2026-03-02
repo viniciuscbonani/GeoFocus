@@ -45,15 +45,21 @@
 ### 1.1.1. Contexto da indústria (sprint 2)
 
 O projeto está inserido na interseção entre educação digital inclusiva, tecnologia assistiva, indústria de hardware adaptativo e o mercado de serious games. Segundo a Organização Mundial da Saúde (OMS) e a Organização das Nações Unidas (ONU), mais de 1 bilhão de pessoas vivem com algum tipo de deficiência, e a demanda por recursos educacionais acessíveis cresce com o avanço da inclusão escolar. No Brasil, dados do IBGE mostram aumento da matrícula de estudantes com deficiência na rede regular, impulsionando a necessidade de soluções digitais acessíveis.
+
 O mercado global de tecnologia assistiva — incluindo dispositivos como eye trackers, sensores de movimento e interfaces adaptativas — movimenta bilhões de dólares e cresce impulsionado por políticas públicas e inovação em hardware. Empresas como *Tobii* e *Microsoft* (com recursos de acessibilidade no *Windows* e *Xbox Adaptive Controller*) atuam nesse segmento, assim como desenvolvedores de software educacional inclusivo. Paralelamente, o setor de jogos educacionais expande-se com a gamificação e o design universal como tendências centrais.
+
 Relatórios do Banco Mundial indicam que a inclusão digital é fator estratégico para desenvolvimento econômico. Na literatura acadêmica, autores como Tony Booth (*Index for Inclusion*) e pesquisas publicadas em periódicos sobre Educação Especial reforçam a necessidade de ambientes educacionais acessíveis desde a concepção (design universal). Assim, há convergência entre políticas públicas, inovação tecnológica e demanda social crescente, configurando um mercado competitivo e em expansão para jogos educacionais acessíveis voltados a crianças com deficiência visual e motora.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
 No que diz respeito à entrada de novos competidores, o projeto apresenta barreiras técnicas importantes, como a necessidade de conhecimento em acessibilidade, integração com tecnologia de eye tracker e desenvolvimento pedagógico alinhado ao currículo. Além disso, a validação com instituições como a Universidade Federal de São Paulo fortalece a proposta e aumenta a credibilidade da solução. Por outro lado, o desenvolvimento de jogos digitais é relativamente acessível, o que mantém a possibilidade de surgimento de novos competidores no mercado. Assim, a ameaça de novos entrantes é **média**.
+
 Em relação aos fornecedores, existe uma dependência de tecnologias específicas, especialmente dispositivos de eye tracker e softwares de desenvolvimento. Como o número de fornecedores desse tipo de tecnologia ainda é limitado, eles possuem um poder de negociação moderado. Contudo, a busca por parcerias institucionais e a compatibilidade com diferentes dispositivos podem reduzir essa dependência ao longo do tempo. Desse modo, o poder de barganha dos fornecedores é **médio**.
+
 Os principais clientes são escolas, universidades e instituições públicas, que geralmente possuem restrições orçamentárias e demandam evidências claras de eficácia pedagógica antes de adotar novas soluções. Como o número de compradores institucionais é relativamente limitado, seu poder de negociação tende a ser significativo, mesmo considerando que há poucas soluções especializadas disponíveis no mercado. Portanto, o poder de barganha dos clientes é **médio a alto**.
+
 Em relação aos produtos substitutos, existem alternativas como plataformas educacionais tradicionais, materiais adaptados em PDF e jogos educativos convencionais. Entretanto, essas soluções não integram de forma completa acessibilidade visual, uso de eye tracker e conteúdo curricular em formato lúdico, o que reduz sua capacidade de substituir diretamente a proposta. Consequentemente, a ameaça de produtos substitutos é **média**.
+
 Por fim, a rivalidade entre concorrentes é relativamente baixa, pois o nicho de jogos educacionais acessíveis com uso de eye tracker para o Ensino Médio ainda é pouco explorado. Embora existam concorrentes indiretos, como EdTechs e softwares de acessibilidade, há poucos players oferecendo uma proposta semelhante de forma integrada. Em síntese, a rivalidade entre concorrentes é **baixa a média**.
 
 
@@ -63,9 +69,12 @@ Por fim, a rivalidade entre concorrentes é relativamente baixa, pois o nicho de
 <img src="../assets/analiseswot.png">
 
 Como forças, temos a credibilidade da UNIFESP, uma renomada instituição pública de ensino superior e pesquisa que, como parceira, fornece feedbacks do projeto com frequência.
+
 Além disso, a GeoFocus é o primeiro game de geografia pensado, desde sua concepção, para usuários de eye tracker. Por esse motivo, convém ressaltar também como força, os ícones e ferramentas 100% personalizados para o público-alvo.
 Dentre nossas fraquezas, destacam-se a limitação orçamentária do projeto e a dependência da validação dos orientadores e do parceiro para a continuidade de sua execução.
+
 No que diz respeito à fatores externos potencialmente favoráveis à GeoFocus, destaca-se o crescimento do ensino híbrido e remoto, incluindo o uso de tecnologias assistivas. Evidenciam-se, também, políticas públicas de inclusão e iniciativas institucionais voltadas à ampliação da acessibilidade, as quais se alinham diretamente aos objetivos do nosso *game*.
+
 Para finalizar, algumas ameaças externas que se destacam são a dificuldade de implementação do projeto em instituições que não priorizam a inclusão e a acessibilidade. Ademais, o risco de falta de financiamento público ou de descontinuidade de políticas públicas é elevado.
 
 
