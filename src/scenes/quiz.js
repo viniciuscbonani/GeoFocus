@@ -62,3 +62,5 @@ class quiz extends Phaser.Scene {
 }
 
 window.quiz = quiz;
+
+// c
