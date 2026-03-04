@@ -32,6 +32,10 @@ class MenuFases extends Phaser.Scene {
             this.scene.start('Mapa');
         })
 
+        this.bt2.on('pointerdown', ()=>{
+            this.scene.start('Quiz');
+        })
+
         this.btVoltar.on('pointerdown', () => {
             this.scene.start('MenuMaterias')
         })

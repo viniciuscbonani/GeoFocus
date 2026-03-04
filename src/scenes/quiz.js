@@ -1,6 +1,6 @@
-class quiz extends Phaser.Scene {
+class Quiz extends Phaser.Scene {
     constructor() {
-        super("quiz");
+        super("Quiz");
     }
 
     preload(){
