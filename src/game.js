@@ -108,6 +108,3 @@ window.go = (screen) => {
 window.addEventListener("DOMContentLoaded", () => {
     window.go("welcome");
 });
-
-//a
-//b

@@ -1,6 +1,6 @@
-class MenuFases2 extends Phaser.Scene {
+class MenuMaterias extends Phaser.Scene {
     constructor () {
-        super("MenuFases2");
+        super("MenuMaterias");
     }
 
     preload(){
