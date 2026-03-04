@@ -7,6 +7,7 @@ class Mapa extends Phaser.Scene {
         this.load.image("mapa", "assets/Mapanovo.jpg");
         this.load.image("coreto", "assets/correto.png");
         this.load.image("incorreto", "assets/incorreto.png");
+        this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
     }
 
     create() {
@@ -40,23 +41,13 @@ class Mapa extends Phaser.Scene {
             }
         });
 
-        // Botão voltar (Phaser)
-        const voltarBtn = this.add.text(20, 600, "← VOLTAR", {
-            fontSize: "28px",
-            backgroundColor: "#000",
-            padding: { left: 10, right: 10, top: 8, bottom: 8 }
-        });
+        this.btVoltar = this.add.image(larguraJogo/10, alturaJogo/10, 'btvoltar').setScale(0.2).setInteractive();
+        this.btVoltar.on('pointerdown', () => {
+            this.scene.start('MenuFases')
+        })
 
-        voltarBtn.setInteractive();
-        voltarBtn.on("pointerdown", () => {
-            this.scene.stop("Mapa");
-            window.stopMapa();
-            window.go("fases");
-        });
+
     }
 }
-
-// GARANTE que a classe exista globalmente
-window.Mapa = Mapa;
 
 update();
