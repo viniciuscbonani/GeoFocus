@@ -26,7 +26,7 @@ class MenuMaterias extends Phaser.Scene {
         this.bt5 = this.add.image(3*largura/6, (2*altura/3) + 90, 'ind').setScale(0.4).setInteractive();
         this.bt6 = this.add.image(5*largura/6, (2*altura/3) + 90, 'urb').setScale(0.4).setInteractive();
 
-        this.btVoltar = this.add.image(largura/10, altura/10, 'btvoltar').setScale(0.2).setInteractive();
+        this.btVoltar = this.add.image(largura/10, altura/10, 'btvoltar').setScale(0.3).setInteractive();
 
         this.bt1.on('pointerdown', ()=>{
             this.scene.start('MenuFases');

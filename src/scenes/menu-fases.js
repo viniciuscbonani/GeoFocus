@@ -19,7 +19,7 @@ class MenuFases extends Phaser.Scene {
 
         this.add.text(largura/2, altura/10, "GEOGRAFIA", {fontSize: '64px', fill: "#1f3a93", fontWeight: 'bold'}).setOrigin(0.5);
 
-        this.btVoltar = this.add.image(largura/10, altura/10, 'btvoltar').setScale(0.2).setInteractive();
+        this.btVoltar = this.add.image(largura/10, altura/10, 'btvoltar').setScale(0.3).setInteractive();
 
         this.bt1 = this.add.image(largura/6, altura/3, 'bot1').setScale(0.8).setInteractive();
         this.bt2 = this.add.image(3*largura/6, altura/3, 'bot2').setScale(0.8).setInteractive();
