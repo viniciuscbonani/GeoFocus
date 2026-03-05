@@ -4,17 +4,15 @@ class Quiz extends Phaser.Scene {
     }
 
     preload(){
-        this.load.image("quiz", "assets/quiz.png");
         this.load.image("coreto", "assets/correto.png");
         this.load.image("incorreto", "assets/incorreto.png");
+        this.load.script('webfont', 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js');
+        this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
     }
 
     create(){
         const larguraJogo = this.scale.width;
         const alturaJogo = this.scale.height;
-
-        this.quiz = this.add.image(larguraJogo / 2, alturaJogo / 2, "quiz").setScale(0.64, 0.65);
-        this.quiz.setInteractive();
 
         this.resultado = this.add.image(larguraJogo / 2, alturaJogo / 2, "coreto");
         this.resultado.setVisible(false);
@@ -22,45 +20,94 @@ class Quiz extends Phaser.Scene {
         this.errado = this.add.image(larguraJogo / 2, alturaJogo / 2, "incorreto");
         this.errado.setVisible(false);
 
-        this.quiz.on("pointerdown", (pointer) => {
-            let x = pointer.x;
-            let y = pointer.y;
+        let bgquiz = this.add.graphics();
+        bgquiz.fillStyle(0x283b94, 1);
+        bgquiz.fillRoundedRect(175, 435, 650, 130, 30);
+        
+        bgquiz.setInteractive(
+            new Phaser.Geom.Rectangle(175, 435, 650, 130),
+            Phaser.Geom.Rectangle.Contains
+        )
 
-            if (
-                x > larguraJogo * 0.55 &&
-                x < larguraJogo * 0.95 &&
-                y > alturaJogo * 0.55 &&
-                y < alturaJogo * 0.90
-            ) {
-                this.resultado.setVisible(true);
-                this.errado.setVisible(false);
-            } else {
-                this.errado.setVisible(true);
-                this.resultado.setVisible(false);
-            }
-                
+        let bgquiz2 = this.add.graphics();
+        bgquiz2.fillStyle(0x283b94, 1);
+        bgquiz2.fillRoundedRect(1045, 435, 750, 130, 30);
+        bgquiz2.setInteractive(new Phaser.Geom.Rectangle(1045, 435, 750, 130), Phaser.Geom.Rectangle.Contains);
+
+        let bgquiz3 = this.add.graphics();
+        bgquiz3.fillStyle(0x283b94, 1);
+        bgquiz3.fillRoundedRect(175, 710, 650, 180, 30);
+        bgquiz3.setInteractive(new Phaser.Geom.Rectangle(175, 710, 650, 180), Phaser.Geom.Rectangle.Contains);
+
+        let bgquiz4 = this.add.graphics();
+        bgquiz4.fillStyle(0x283b94, 1);
+        bgquiz4.fillRoundedRect(1020, 710, 800, 180, 30);
+        bgquiz4.setInteractive(new Phaser.Geom.Rectangle(1020, 710, 800, 180), Phaser.Geom.Rectangle.Contains);
+
+    const quizTextStyle = {
+        fontFamily: 'Montserrat', // Nome exato definido no @font-face
+        fontSize: '66px',
+        fontStyle: 'bold',
+        color: '#ffffff',
+        stroke: '#000000',
+        strokeThickness: 2,
+        fontWeight: '600',
+        align: 'center',
+        padding: { left: 40, right: 40, top: 30, bottom: 30 }
+    };
+
+    const quizTextStyle2 = {
+        fontFamily: 'Montserrat', // Nome exato definido no @font-face
+        fontSize: '66px',
+        fontStyle: 'bold',
+        color: '#283b94',
+        stroke: '#000000',
+        strokeThickness: 2,
+        fontWeight: '600',
+        align: 'center',
+        padding: { left: 40, right: 40, top: 30, bottom: 30 }
+    };
+
+        let answer1 = this.add.text(500, 500, 'ISRAEL E CHINA', quizTextStyle).setOrigin(0.5).setInteractive();
+
+        let answer2 = this.add.text(1420, 500, 'TURQUIA E GRÉCIA', quizTextStyle).setOrigin(0.5).setInteractive();
+
+        let answer3 = this.add.text(500, 800, 'REINO UNIDO E\n FRANÇA', quizTextStyle).setOrigin(0.5).setInteractive();
+
+        let answer4 = this.add.text(1420, 800, 'ESTADOS UNIDOS E\n UNIÃO SOVIÉTICA', quizTextStyle).setOrigin(0.5).setInteractive();
+
+        let pergunta = this.add.text(950, 200, 'QUAIS ERAM OS DOIS PAÍSES MAIS \n ENVOLVIDOS NA GUERRA FRIA?', quizTextStyle2).setOrigin(0.5);
+
+        let respostas = [bgquiz, bgquiz2, bgquiz3, bgquiz4, answer1, answer2, answer3, answer4];
+
+        answer1.on('pointerdown', () => {
+            respostas.forEach(obj => obj.destroy());
+            this.add.image(960, 540, 'incorreto');
         });
 
-
-
-                // Botão voltar (Phaser)
-        const voltarBtn = this.add.text(20, 200, "← VOLTAR", {
-            fontSize: "28px",
-            backgroundColor: "#000",
-            padding: { left: 10, right: 10, top: 8, bottom: 8 }
+        answer2.on('pointerdown', () => {
+            respostas.forEach(obj => obj.destroy());
+            this.add.image(960, 540, 'incorreto');
         });
 
-        voltarBtn.setInteractive();
-        voltarBtn.on("pointerdown", () => {
-            this.scene.stop("quiz");
-            window.stopMapa();
-            window.go("fases");
+        answer3.on('pointerdown', () => {
+            respostas.forEach(obj => obj.destroy());
+            this.add.image(960, 540, 'incorreto');
         });
+
+        answer4.on('pointerdown', () => {
+            respostas.forEach(obj => obj.destroy());
+            this.add.image(960, 540, 'coreto');
+        });
+
+        this.btVoltar = this.add.image(larguraJogo/10, alturaJogo/10, 'btvoltar').setScale(0.3).setInteractive();
+
+         this.btVoltar.on('pointerdown', () => {
+            this.scene.start('MenuMaterias')
+        })
     }
 
     update(){}
 }
 
-window.quiz = quiz;
-
-// c
+window.quiz = Quiz;
