@@ -9,6 +9,7 @@
     <script src="scenes/mapa.js"></script>
     <script src="scenes/menu-materias.js"></script>
     <script src="scenes/quiz.js"></script>
+    <script src="scenes/welcome.js"></script> 
     <!--<script src="src/scenes/welcome.js"></script><-->
 
     <style>
@@ -37,11 +38,11 @@
                 autoCenter: Phaser.Scale.CENTER_BOTH // Centraliza vertical e horizontalmente
             },
 
-            scene: [MenuMaterias, MenuFases, Mapa, Quiz]
+            scene: [WelcomeScene, MenuMaterias, MenuFases, Mapa, Quiz]
         };
 
         var game = new Phaser.Game(config);
-        game.scene.start('MenuMaterias');
+        game.scene.start('WelcomeScene');
 
     </script>
     
