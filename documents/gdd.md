@@ -170,7 +170,7 @@ O jogo não possuirá enredo/história. O motivo disso é o fato de que o game s
 
 ### 3.2.1. Controláveis
 
-No jogo, o jogador não controla um personagem, devido a dificuldade de controlá-lo, visto que ele utilizaria um eye tracker, além disso utilizamos uma paleta de cores diversas, para evitar um equívoco nas compreensões das cores.
+Como analisado na seção 3.2.1, nosso jogo não conta com personagens, uma vez que a proposta de jogo educativo e voltado para usuários de eye tracker se estabelece mais adequadamente em games com modelos de quiz, por exemplo. Entretanto, a inclusão e acessibilidade dentro do nosso projeto está presente desde sua concepção, a partir da proposta do parceiro. O jogo inteiro, incluindo o design e funcionamento prático, é pensado e desenvolvido para usuários com múltiplas deficiências, nosso público alvo, que atualmente não possuem nenhum game ou plataforma educativa que, não só trabalhe com acessibilidade, como também faça isso adequadamente e realmente utilizável pelo usuário proposto.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
