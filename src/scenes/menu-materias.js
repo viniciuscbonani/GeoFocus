@@ -53,7 +53,7 @@ class MenuMaterias extends Phaser.Scene {
         })
 
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuMaterias')
+            this.scene.start('WelcomeScene')
         })
 
         
