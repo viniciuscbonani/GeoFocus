@@ -9,6 +9,6 @@ class CenaCerrado extends BaseMapa {
 // Fase da Amazônia (Exemplo)
 class CenaAmazonia extends BaseMapa {
     constructor() {
-        super("CenaAmazonia", "QUAL ÁREA \nREPRESENTA A\nAMAZÔNIA?", { min: 14, max: 20 }, "mapaBrasil", "assets/mapas/mapa-brasil.png", "CenaExemplo");
+        super("CenaAmazonia", "QUAL ÁREA \nREPRESENTA A\nAMAZÔNIA?", { min: 35, max: 40 }, "mapaBrasil", "assets/mapas/mapa-brasil.png", "CenaExemplo");
     }
 }

@@ -14,7 +14,7 @@ class BaseMapa extends Phaser.Scene {
 
         // Assets que se repetem sempre
         this.load.image("correto", "assets/correto-novo.png");
-        this.load.image("incorreto", "assets/incorreto.png");
+        this.load.image("incorreto", "assets/incorreto-novo.png");
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
         this.load.image('btnext', 'assets/botoes/bt-next.png')
     }
@@ -43,9 +43,9 @@ class BaseMapa extends Phaser.Scene {
 
          // Feedback visual
         this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.3);
-        this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false);
+        this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.3);
 
-        this.btNext = this.add.image(9*L/10, 9*A/10, 'btnext').setScale(0.3).setVisible(false);
+        this.btNext = this.add.image(9*L/10, 9*A/10, 'btnext').setScale(0.9).setVisible(false);
 
         this.mapa.on("pointerdown", (pointer) => {
             if (!this.mapa.enable) return;
@@ -59,13 +59,13 @@ class BaseMapa extends Phaser.Scene {
             if (cor && cor.g > this.alvoCor.min && cor.g < this.alvoCor.max) {
                 this.mapa.enable = false;
                 this.correto.setVisible(true);
-                console.log("Acertou!");
+                this.btNext.setVisible(true).setInteractive()
             } else {
                 this.errado.setVisible(true);
                 this.time.delayedCall(1500, () => this.errado.setVisible(false));
             }
 
-            this.btNext.setVisible(true).setInteractive()
+            
         });
 
         this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
