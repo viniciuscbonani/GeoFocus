@@ -239,14 +239,11 @@ Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verda
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
-*Descreva a trilha sonora do jogo, indicando quais músicas serão utilizadas no mundo e nas fases. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
-
-*Exemplo de tabela*
 \# | titulo | ocorrência | autoria
 --- | --- | --- | ---
-1 | tema de abertura | tela de início | própria
-2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | ... 
+1 | feedback de resposta incorreta | tela de feedback| Freesound: Herói Pixel de Sangue
+2 | feedback de resposta correta | tela de feedback | Freesound: bwg2020
+3 | leitura de textos | todas as telas | própria do phaser
 
 ## 3.4. Inventário e Bestiário (sprint 3)
 
