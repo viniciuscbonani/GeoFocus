@@ -11,10 +11,13 @@ class BaseQuiz extends Phaser.Scene {
     }
 
     preload(){
-        this.load.image("correto", "assets/correto.png")
+        this.load.image("correto", "assets/correto-novo.png")
         this.load.image("incorreto", "assets/incorreto.png")
         this.load.script('webfont', 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js')
-        this.load.image('btvoltar', 'assets/botoes/btvoltar.png');}
+        this.load.image('btvoltar', 'assets/botoes/btvoltar.png')
+        this.load.image('btnext', 'assets/botoes/bt-next.png')
+        
+    }
 
     create(){
 
@@ -42,6 +45,7 @@ class BaseQuiz extends Phaser.Scene {
         padding: { left: 40, right: 40, top: 30, bottom: 30 }
     };
 
+
         // PERGUNTA
         this.add.text(
             960,
@@ -60,57 +64,60 @@ class BaseQuiz extends Phaser.Scene {
 
         let objetos = []
 
-        for(let i=0;i<4;i++){
+    for(let i=0;i<4;i++){
 
-            let bg = this.add.graphics()
+        let bg = this.add.graphics()
 
-            bg.fillStyle(0x283b94,1)
+        bg.fillStyle(0x283b94,1)
 
-            bg.fillRoundedRect(
+        bg.fillRoundedRect(
+            pos[i][0] - this.tamanhos[i][0]/2,
+            pos[i][1] - this.tamanhos[i][1]/2,
+            this.tamanhos[i][0],
+            this.tamanhos[i][1],
+            30
+        )
+
+        bg.setInteractive(
+            new Phaser.Geom.Rectangle(
                 pos[i][0] - this.tamanhos[i][0]/2,
                 pos[i][1] - this.tamanhos[i][1]/2,
                 this.tamanhos[i][0],
-                this.tamanhos[i][1],
-                30
-            )
+                this.tamanhos[i][1]
+            ),
+            Phaser.Geom.Rectangle.Contains
+        )
 
-            bg.setInteractive(
-                new Phaser.Geom.Rectangle(
-                    pos[i][0] - this.tamanhos[i][0]/2,
-                    pos[i][1] - this.tamanhos[i][1]/2,
-                    this.tamanhos[i][0],
-                    this.tamanhos[i][1]
-                ),
-                Phaser.Geom.Rectangle.Contains
-            )
+        let txt = this.add.text(
+            pos[i][0],
+            pos[i][1],
+            this.respostasTexto[i],
+            {
+                ...quizTextStyle,
+                wordWrap: { width: this.tamanhos[i][0] - 60 },
+                fixedWidth: this.tamanhos[i][0] - 60,
+                align: 'center'
 
-            let txt = this.add.text(
-                pos[i][0],
-                pos[i][1],
-                this.respostasTexto[i],
-                {
-                    ...quizTextStyle,
-                    wordWrap: { width: this.tamanhos[i][0] - 60 },
-                    fixedWidth: this.tamanhos[i][0] - 60,
-                    align: 'center'
+            }
+        ).setOrigin(0.5)
 
-                }
-            ).setOrigin(0.5)
+        objetos.push(bg)
+        objetos.push(txt)
 
-            objetos.push(bg)
-            objetos.push(txt)
+    bg.on('pointerdown', () => this.verificarResposta(i, objetos))
+    txt.setInteractive().on('pointerdown', () => this.verificarResposta(i, objetos))
 
-            bg.on('pointerdown', () => this.verificarResposta(i, objetos))
-            txt.setInteractive().on('pointerdown', () => this.verificarResposta(i, objetos))
-        }
+    this.btVoltar = this.add.image(120, 100, 'btvoltar')
+         .setScale(0.3)
+         .setInteractive()
 
-        this.btVoltar = this.add.image(this.scale.width/10, this.scale.height/10, 'btvoltar').setScale(0.3).setInteractive()
-        this.btVoltar.on('pointerdown', () => {
+    this.btVoltar.on('pointerdown', () => {
         this.scene.start('MenuFases')
-        })
-    }
+})
+}
+}
 
-   verificarResposta(indice, objetos){
+verificarResposta(indice, objetos){
 
     this.input.enabled = false
 
@@ -128,6 +135,5 @@ class BaseQuiz extends Phaser.Scene {
             .setDisplaySize(largura, altura)
 
     }
-
-   }
+}
 }
