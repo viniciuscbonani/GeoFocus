@@ -104,6 +104,10 @@ class BaseQuiz extends Phaser.Scene {
             txt.setInteractive().on('pointerdown', () => this.verificarResposta(i, objetos))
         }
 
+        this.btVoltar = this.add.image(this.scale.width/10, this.scale.height/10, 'btvoltar').setScale(0.3).setInteractive()
+        this.btVoltar.on('pointerdown', () => {
+        this.scene.start('MenuFases')
+        })
     }
 
    verificarResposta(indice, objetos){
