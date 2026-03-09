@@ -9,6 +9,12 @@ class CenaCerrado extends BaseMapa {
 // Fase da Amazônia (Exemplo)
 class CenaAmazonia extends BaseMapa {
     constructor() {
-        super("CenaAmazonia", "QUAL ÁREA \nREPRESENTA A\nAMAZÔNIA?", { min: 14, max: 20 }, "mapaBrasil", "assets/mapas/mapa-brasil.png", "CenaExemplo");
+        super("CenaAmazonia", "QUAL ÁREA \nREPRESENTA A\nAMAZÔNIA?", { min: 14, max: 20 }, "mapaBrasil", "assets/mapas/mapa-brasil.png", "CenaRegioes");
+    }
+}
+
+class CenaRegioes extends BaseMapa {
+    constructor() {
+        super("CenaRegioes", "EM QUAL \nREGIÃO DO\nBRASIL SE \nCONCENTRA A \nMAIOR \nPRODUÇÃO DE \nBOVINOS DO \nPAÍS?", { min: 71, max: 74 }, "mapaRegioes", "assets/mapas/br-regioes.png", "CenaRegioes");
     }
 }
