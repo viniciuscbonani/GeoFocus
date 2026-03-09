@@ -29,7 +29,7 @@ class MenuFases extends Phaser.Scene {
         this.bt6 = this.add.image(5*largura/6, (2*altura/3) + 40, 'bot6').setScale(0.8).setInteractive();
 
         this.bt1.on('pointerdown', ()=>{
-            this.scene.start('Mapa');
+            this.scene.start('CenaCerrado');
         })
 
         this.bt2.on('pointerdown', ()=>{
