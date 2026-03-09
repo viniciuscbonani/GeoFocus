@@ -4,15 +4,37 @@ class Quiz extends Phaser.Scene {
     }
 
     preload(){
-        this.load.image("coreto", "assets/correto.png");
+        this.load.image("correto", "assets/correto.png");
         this.load.image("incorreto", "assets/incorreto.png");
         this.load.script('webfont', 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js');
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
+
+        // áudios
+        this.load.audio("somCorreto", "assets/audio/correto.wav");
+        this.load.audio("somErro", "assets/audio/incorreto.wav");
     }
+
+
+    // Função de áudio para ler textos em voz alta
+    lerTexto(texto){
+
+    let fala = new SpeechSynthesisUtterance(texto);
+    fala.lang = "pt-BR";
+    fala.rate = 1;
+    fala.pitch = 1;
+    speechSynthesis.speak(fala);
+
+}
+
 
     create(){
         const larguraJogo = this.scale.width;
         const alturaJogo = this.scale.height;
+
+        //cria os sons
+        this.somCorreto = this.sound.add("somCorreto");
+        this.somErro = this.sound.add("somErro");
+
 
         this.resultado = this.add.image(larguraJogo / 2, alturaJogo / 2, "coreto");
         this.resultado.setVisible(false);
@@ -77,27 +99,32 @@ class Quiz extends Phaser.Scene {
         let answer4 = this.add.text(1420, 800, 'ESTADOS UNIDOS E\n UNIÃO SOVIÉTICA', quizTextStyle).setOrigin(0.5).setInteractive();
 
         let pergunta = this.add.text(950, 200, 'QUAIS ERAM OS DOIS PAÍSES MAIS \n ENVOLVIDOS NA GUERRA FRIA?', quizTextStyle2).setOrigin(0.5);
+        this.lerTexto("Quais eram os dois países mais envolvidos na Guerra Fria?");
 
         let respostas = [bgquiz, bgquiz2, bgquiz3, bgquiz4, answer1, answer2, answer3, answer4];
 
         answer1.on('pointerdown', () => {
             respostas.forEach(obj => obj.destroy());
+            this.somErro.play();
             this.add.image(960, 540, 'incorreto');
         });
 
         answer2.on('pointerdown', () => {
             respostas.forEach(obj => obj.destroy());
+            this.somErro.play();
             this.add.image(960, 540, 'incorreto');
         });
 
         answer3.on('pointerdown', () => {
             respostas.forEach(obj => obj.destroy());
+            this.somErro.play();
             this.add.image(960, 540, 'incorreto');
         });
 
         answer4.on('pointerdown', () => {
             respostas.forEach(obj => obj.destroy());
-            this.add.image(960, 540, 'coreto');
+            this.somCorreto.play();
+            this.add.image(960, 540, 'correto');
         });
 
         this.btVoltar = this.add.image(larguraJogo/10, alturaJogo/10, 'btvoltar').setScale(0.3).setInteractive();
