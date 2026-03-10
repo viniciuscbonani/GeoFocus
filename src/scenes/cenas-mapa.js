@@ -19,9 +19,3 @@ class CenaRegioes extends BaseMapa {
         super("CenaRegioes", "EM QUAL \nREGIÃO DO \nBRASIL SE \nCONCENTRA A \nMAIOR \nPRODUÇÃO DE\n BOVINOS DO \nPAÍS?", { min: 46, max: 50 }, "mapaRegioes", "assets/mapas/br-regioes.png", "CenaExemplo");
     }
 }
-
-class CenaRegioes extends BaseMapa {
-    constructor() {
-        super("CenaRegioes", "EM QUAL \nREGIÃO DO\nBRASIL SE \nCONCENTRA A \nMAIOR \nPRODUÇÃO DE \nBOVINOS DO \nPAÍS?", { min: 71, max: 74 }, "mapaRegioes", "assets/mapas/br-regioes.png", "CenaRegioes");
-    }
-}
