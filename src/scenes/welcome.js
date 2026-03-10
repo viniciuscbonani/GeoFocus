@@ -25,7 +25,7 @@ class WelcomeScene extends Phaser.Scene {
             .setScale(1.0); //Reduz pela metade o tamanho do botão
 
         botaoJogar.on("pointerdown", () => { 
-            this.scene.start('MenuMaterias'); //Ao clicar em "jogar", é direcionado para o menu de fases
+            this.scene.start('MenuMaterias1'); //Ao clicar em "jogar", é direcionado para o menu de fases
         });
 
         // Botão resultados
