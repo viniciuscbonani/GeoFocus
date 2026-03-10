@@ -12,7 +12,7 @@ class BaseQuiz extends Phaser.Scene {
 
     preload(){
         this.load.image("correto", "assets/correto-novo.png")
-        this.load.image("incorreto", "assets/incorreto.png")
+        this.load.image("incorreto", "assets/incorreto-novo.png")
         this.load.script('webfont', 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js')
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png')
         this.load.image('btnext', 'assets/botoes/bt-next.png')
@@ -110,6 +110,7 @@ class BaseQuiz extends Phaser.Scene {
     this.btVoltar = this.add.image(120, 100, 'btvoltar')
          .setScale(0.3)
          .setInteractive()
+         .setDepth(10)
 
     this.btVoltar.on('pointerdown', () => {
         this.scene.start('MenuFases')
@@ -119,7 +120,6 @@ class BaseQuiz extends Phaser.Scene {
 
 verificarResposta(indice, objetos){
 
-    this.input.enabled = false
 
     const largura = this.scale.width
     const altura = this.scale.height
@@ -128,6 +128,17 @@ verificarResposta(indice, objetos){
 
         this.add.image(largura/2, altura/2, "correto")
             .setDisplaySize(largura, altura)
+
+              // BOTÃO NEXT
+        this.btNext = this.add.image(largura - 150, altura - 100, 'btnext')
+            .setScale(0.35)
+            .setInteractive()
+            .setDepth(20)
+
+        this.btNext.on('pointerdown', () => {
+            this.scene.start(this.proximaFase)
+        })
+
 
     }else{
 
