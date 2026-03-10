@@ -19,8 +19,9 @@ class Quiz1 extends BaseQuiz {
                 [650,130],
                 [750,130],
                 [650,180],
-                [800,180]
-            ]
+                [800,180],
+            ],
+            "Quiz2"
         );
     }
 }
@@ -35,20 +36,21 @@ class Quiz2 extends BaseQuiz {
             "SANÇÕES ECONÔMICAS\n SÃO:",
 
             [
-                "MEDIDAS PUNITIVAS",
-                "ACORDOS COMERCIAIS",
                 "TRATADOS CULTURAIS",
+                "ACORDOS COMERCIAIS",
+                "MEDIDAS PUNITIVAS",
                 "AJUDA\nHUMANITÁRIA"
             ],
 
-            1,
+            2,
 
             [
-                [650,130],
-                [650,130],
-                [650,180],
+                [600,180],
+                [600,180],
+                [500,180],
                 [650,180]
-            ]
+            ],
+            "Quiz3"
         );
     }
 }
@@ -69,15 +71,16 @@ class Quiz3 extends BaseQuiz {
                 "MENOS\nEROSÃO"
             ],
 
-            2,
+            1,
 
             [
-                [700,220],
-                [600,220],
-                [700,220],
-                [500,220]
-            ]
-        )
+                [700,200],
+                [600,200],
+                [700,200],
+                [500,200]
+            ],
+            "Quiz4"
+        );
     }
 }
 
@@ -91,21 +94,22 @@ class Quiz4 extends BaseQuiz {
             "A BIODIVERSIDADE É\nIMPORTANTE PORQUE:",
 
             [
-                "MANTÉM EQUILÍBRIO\nECOLÓGICO",
-                "REDUZ PRODUÇÃO",
                 "AUMENTA POLUIÇÃO",
-                "DIMINUI\nRECURSOS"
+                "REDUZ PRODUÇÃO",
+                "DIMINUI\nRECURSOS",
+                "MANTÉM EQUILÍBRIO\nECOLÓGICO"
     
             ],
 
-            1,
+            3,
 
             [
                 [500,220],
                 [750,170],
                 [500,220],
-                [500,220]
-            ]
+                [500,240]
+            ],
+            "Quiz5"
         )
     }
 }
@@ -120,21 +124,22 @@ class Quiz5 extends BaseQuiz {
             "MUDANÇAS CLIMÁTICAS\nINTENSIFICAM:",
 
             [
-                "EVENTOS CLIMÁTICOS\nEXTREMOS",
+                "TEMPERATURAS\nCONSTANTES",
                 "ESTABILIDADE\nTÉRMICA",
                 "CHUVAS REGULARES",
-                "TEMPERATURAS\nCONSTANTES"
+                "EVENTOS CLIMÁTICOS\nEXTREMOS"
 
             ],
 
-            1,
+            3,
 
             [
-                [600,220],
+                [650,220],
                 [600,220],
                 [600,170],
                 [650,220]
-            ]
+            ],
+            "Quiz6"
         )
     }
 }
@@ -149,21 +154,22 @@ class Quiz6 extends BaseQuiz {
             "MULTIPOLARIDADE INDICA:",
 
             [
-                "UM ÚNICO PAÍS\nDOMINANTE",
                 "VÁRIOS CENTROS DE\nPODER MUNDIAL",
+                "UM ÚNICO PAÍS\nDOMINANTE",
                 "AUSÊNCIA DE\nPODER",
                 "DOMÍNIO\nREGIONAL"
 
             ],
 
-            2,
+            0,
 
             [
+                [700,220],
                 [650,220],
-                [800,220],
                 [500,220],
                 [500,220]
-            ]
+            ],
+            "MenuFases"
         )
     }
 }
