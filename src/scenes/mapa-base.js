@@ -17,9 +17,17 @@ class BaseMapa extends Phaser.Scene {
         this.load.image("incorreto", "assets/incorreto-novo.png");
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
         this.load.image('btnext', 'assets/botoes/bt-next.png')
+
+        //Carrega os áudios
+        this.load.audio("somCorreto", "assets/audio/correto.wav")
+        this.load.audio("somErro", "assets/audio/incorreto.wav")
     }
 
     create() {
+
+        this.somCorreto = this.sound.add("somCorreto")
+        this.somErro = this.sound.add("somErro")
+
         const L = this.scale.width; // Largura da tela
         const A = this.scale.height; // Altura da tela
 
@@ -61,10 +69,12 @@ class BaseMapa extends Phaser.Scene {
 
             // Se a cor.g existe e está entre o min e o máx... 
             if (cor && cor.g > this.alvoCor.min && cor.g < this.alvoCor.max) {
+                 this.somCorreto.play()
                 this.mapa.enable = false; // Desativa o mapa
                 this.correto.setVisible(true);
                 this.btNext.setVisible(true).setInteractive() // Botão de próxima fase fica clicável
             } else {
+                 this.somErro.play()
                 this.errado.setVisible(true);
                 this.time.delayedCall(1500, () => this.errado.setVisible(false)); // Tempo para o feedback de incorreto mostrar na tela
             }

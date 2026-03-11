@@ -16,10 +16,19 @@ class BaseQuiz extends Phaser.Scene {
         this.load.script('webfont', 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js')
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png')
         this.load.image('btnext', 'assets/botoes/bt-next.png')
+
+        //Carrega os áudios
+        this.load.audio("somCorreto", "assets/audio/correto.wav")
+        this.load.audio("somErro", "assets/audio/incorreto.wav")
+
         
     }
 
     create(){
+
+        this.somCorreto = this.sound.add("somCorreto")
+        this.somErro = this.sound.add("somErro")
+
 
         const quizTextStyle = {
             fontFamily: 'Montserrat', // Nome exato definido no @font-face
@@ -126,12 +135,14 @@ verificarResposta(indice, objetos){
 
     if(indice === this.respostaCorreta){
 
+         this.somCorreto.play()
+
         this.add.image(largura/2, altura/2, "correto")
             .setDisplaySize(largura, altura)
 
               // BOTÃO NEXT
         this.btNext = this.add.image(largura - 150, altura - 100, 'btnext')
-            .setScale(0.35)
+            .setScale(0.90)
             .setInteractive()
             .setDepth(20)
 
@@ -141,6 +152,8 @@ verificarResposta(indice, objetos){
 
 
     }else{
+
+        this.somErro.play()
 
         this.add.image(largura/2, altura/2, "incorreto")
             .setDisplaySize(largura, altura)

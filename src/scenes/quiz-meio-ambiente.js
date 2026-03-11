@@ -1,8 +1,8 @@
-class Quiz1 extends BaseQuiz {
+class QuizMeioAmbiente1 extends BaseQuiz {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
-            "Quiz1",
+            "QuizMeioAmbiente1",
 
             "QUAIS ERAM OS DOIS PAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
 
@@ -21,17 +21,17 @@ class Quiz1 extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "Quiz2"
+            "QuizMeioAmbiente2"
         );
     }
 }
 
 
-class Quiz2 extends BaseQuiz {
+class QuizMeioAmbiente2 extends BaseQuiz {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "Quiz2",
+            "QuizMeioAmbiente2",
 
             "SANÇÕES ECONÔMICAS\n SÃO:",
 
@@ -50,17 +50,17 @@ class Quiz2 extends BaseQuiz {
                 [500,180],
                 [650,180]
             ],
-            "Quiz3"
+            "QuizMeioAmbiente3"
         );
     }
 }
 
 
-class Quiz3 extends BaseQuiz {
+class QuizMeioAmbiente3 extends BaseQuiz {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "Quiz3",
+            "QuizMeioAmbiente3",
 
             "A MONOCULTURA PODE\nCAUSAR:",
 
@@ -79,17 +79,17 @@ class Quiz3 extends BaseQuiz {
                 [700,200],
                 [500,200]
             ],
-            "Quiz4"
+            "QuizMeioAmbiente4"
         );
     }
 }
 
 
-class Quiz4 extends BaseQuiz {
+class QuizMeioAmbiente4 extends BaseQuiz {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "Quiz4",
+            "QuizMeioAmbiente4",
 
             "A BIODIVERSIDADE É\nIMPORTANTE PORQUE:",
 
@@ -109,17 +109,17 @@ class Quiz4 extends BaseQuiz {
                 [500,220],
                 [500,240]
             ],
-            "Quiz5"
+            "QuizMeioAmbiente5"
         )
     }
 }
 
 
-class Quiz5 extends BaseQuiz {
+class QuizMeioAmbiente5 extends BaseQuiz {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "Quiz5",
+            "QuizMeioAmbiente5",
 
             "MUDANÇAS CLIMÁTICAS\nINTENSIFICAM:",
 
@@ -139,17 +139,17 @@ class Quiz5 extends BaseQuiz {
                 [600,170],
                 [650,220]
             ],
-            "Quiz6"
+            "QuizMeioAmbiente6"
         )
     }
 }
 
 
-class Quiz6 extends BaseQuiz {
+class QuizMeioAmbiente6 extends BaseQuiz {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "Quiz6",
+            "QuizMeioAmbiente6",
 
             "MULTIPOLARIDADE INDICA:",
 
