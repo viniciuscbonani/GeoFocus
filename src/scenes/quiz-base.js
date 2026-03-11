@@ -131,7 +131,7 @@ verificarResposta(indice, objetos){
 
               // BOTÃO NEXT
         this.btNext = this.add.image(largura - 150, altura - 100, 'btnext')
-            .setScale(0.35)
+            .setScale(0.90)
             .setInteractive()
             .setDepth(20)
 
