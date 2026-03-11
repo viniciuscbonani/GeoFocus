@@ -39,8 +39,8 @@ class WelcomeScene extends Phaser.Scene {
 
 
         //Botão lupa
-        const botaolupa = this.add.image(9*largura/10, altura/10, "lupa") //
-          .setScale(0.3); //Reduz o tamanho do botão
+        /*const botaolupa = this.add.image(9*largura/10, altura/10, "lupa") //
+          .setScale(0.3); //Reduz o tamanho do botão*/
     
     }
 }
