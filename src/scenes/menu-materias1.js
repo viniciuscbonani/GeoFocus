@@ -8,6 +8,7 @@ class MenuMaterias1 extends Phaser.Scene {
         this.load.image('bot-geofisica', 'assets/botoes/bt-geofisica.png');
         this.load.image('bot-espaco-urbano', 'assets/botoes/bt-espaco-urbano.png');
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
+        this.load.image('btnext', 'assets/botoes/bt-next.png')
     }
 
     create(){
@@ -33,6 +34,8 @@ class MenuMaterias1 extends Phaser.Scene {
             padding: { left: 40, right: 40, top: 30, bottom: 30 }}
 
         this.add.text (largura/6, 1.5*altura/2, 'GEOPOLÍTICA', this.styleText).setOrigin(0.5);
+        this.add.text (3*largura/6, 1.5*altura/2, 'ESPAÇO\nURBANO', this.styleText).setOrigin(0.5);
+        this.add.text (5*largura/6, 1.5*altura/2, 'GEOFÍSICA', this.styleText).setOrigin(0.5);
 
         this.bt1.on('pointerdown', ()=>{
             this.scene.start('MenuFases');
@@ -47,10 +50,16 @@ class MenuMaterias1 extends Phaser.Scene {
         })
 
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuMaterias1')
+            this.scene.start('WelcomeScene')
         })
 
-        
+        this.btNext = this.add.image(9*largura/10, 9*altura/10, 'btnext').setScale(0.9).setInteractive();
+        //this.btAnt = this.add.image(1*largura/10, 9*altura/10, 'btnext').setScale(0.9).setFlip(true, false);
+
+        this.btNext.on('pointerdown', () => {
+            console.log("a")
+            this.scene.start("MenuMaterias2")
+        })
 
     }
 

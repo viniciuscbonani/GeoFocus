@@ -15,6 +15,7 @@
     <script src="scenes/quiz-base.js"></script>
     <script src="scenes/quiz1.js"></script>
     <script src="scenes/menu-materias1.js"></script>
+    <script src="scenes/menu-materias2.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
     <div style="font-family: Montserrat; position:absolute; left:-1000px;">
     preload
@@ -46,7 +47,7 @@
                 autoCenter: Phaser.Scale.CENTER_BOTH // Centraliza vertical e horizontalmente
             },
 
-            scene: [WelcomeScene, MenuMaterias1, MenuFases, Mapa, Quiz, CenaCerrado, CenaAmazonia, Quiz1, Quiz2, Quiz3, Quiz4, Quiz5, Quiz6, CenaRegioes]
+            scene: [WelcomeScene, MenuMaterias1, MenuMaterias2, MenuFases, Mapa, Quiz, CenaCerrado, CenaAmazonia, Quiz1, Quiz2, Quiz3, Quiz4, Quiz5, Quiz6, CenaRegioes]
         };
 
         var game = new Phaser.Game(config);
