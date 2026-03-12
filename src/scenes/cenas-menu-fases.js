@@ -12,7 +12,7 @@ class MenuEspacoUrbano extends BaseMenuFases{
 
 class MenuGeoFisica extends BaseMenuFases{
     constructor(){
-        super("menuGeoFisica", "GEOFÍSICA")
+        super("menuGeoFisica", "GEOFÍSICA", "QuizGeoFisica1", "QuizGeoFisica4")
     }
 }
 
