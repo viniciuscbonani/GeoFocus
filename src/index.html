@@ -6,9 +6,7 @@
     <title>GeoFocus</title> <!--Inteli Embraer Amigos-->
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.23.0/dist/phaser.js"></script>
     <script src="scenes/menu-fases.js"></script>
-    <script src="scenes/mapa.js"></script>
     <script src="scenes/menu-materias.js"></script>
-    <script src="scenes/quiz.js"></script>
     <script src="scenes/welcome.js"></script>
     <script src="scenes/mapa-base.js"></script>
     <script src="scenes/cenas-mapa.js"></script>
@@ -18,8 +16,9 @@
     <script src="scenes/menu-materias2.js"></script>
     <script src="scenes/quiz-industria.js"></script>
     <script src="scenes/quiz-meio-ambiente.js"></script>
-    <script src="scenes/menu-fases-base.js"></script>
-    <script src="scenes/cenas-menu-fases.js"></script>
+    <script src="scenes/quiz-geofisica.js"></script>
+    <script src="scenes/quiz-espaco-urbano.js"></script>
+    <script src="scenes/quiz-agricultura.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
     <div style="font-family: Montserrat; position:absolute; left:-1000px;">
     preload
@@ -54,8 +53,6 @@
             scene: [WelcomeScene,
                 MenuMaterias1,
                 MenuMaterias2,
-                Mapa,
-                Quiz,
                 CenaCerrado,
                 CenaAmazonia,
                 QuizGeopolitica1,
@@ -77,13 +74,25 @@
                 QuizMeioAmbiente4,
                 QuizMeioAmbiente5,
                 QuizMeioAmbiente6,
-                MenuGeopolitica,
-                MenuEspacoUrbano,
-                MenuGeoFisica,
-                MenuAgricultura,
-                MenuIndustria,
-                MenuMeioAmbiente
-        ]
+                QuizGeoFisica1,
+                QuizGeoFisica2,
+                QuizGeoFisica3,
+                QuizGeoFisica4,
+                QuizGeoFisica5,
+                QuizGeoFisica6,
+                QuizEspacoUrbano1,
+                QuizEspacoUrbano2,
+                QuizEspacoUrbano3,
+                QuizEspacoUrbano4,
+                QuizEspacoUrbano5,
+                QuizEspacoUrbano6,
+                QuizAgricultura1,
+                QuizAgricultura2,
+                QuizAgricultura3,
+                QuizAgricultura4,
+                QuizAgricultura5,
+                QuizAgricultura6,
+                MenuFases]
         };
 
         var game = new Phaser.Game(config);
