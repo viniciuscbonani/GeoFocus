@@ -407,9 +407,18 @@ Dificuldades Encontradas:
 
 Durante a Sprint 3 foi desenvolvida uma versão intermediária do jogo Geo Focus, focada principalmente na implementação das mecânicas principais das atividades e na expansão do conteúdo visual do jogo. Nessa etapa, a equipe trabalhou na estrutura do sistema de quiz e na criação de novos mapas que serão utilizados nas fases interativas do jogo.
 Uma das principais entregas desta sprint foi a implementação da estrutura base do quiz. Foi desenvolvido o sistema que apresenta perguntas ao jogador, exibe as alternativas de resposta e verifica automaticamente se a resposta selecionada está correta ou incorreta. Esse sistema também permite apresentar feedback visual imediato após cada tentativa. Caso o jogador selecione uma alternativa incorreta, a pergunta permanece ativa até que a resposta correta seja escolhida, garantindo que o conteúdo seja compreendido antes da progressão.
+<img src="../assets/exemplos-quiz.png">
+
 Além disso, foram produzidos novos mapas e elementos visuais, que serão utilizados nas fases relacionadas à geografia física e às atividades de associação espacial. Esses mapas foram desenvolvidos com foco em clareza visual, utilizando formas simplificadas e contraste adequado para facilitar a identificação das regiões geográficas e dos elementos interativos.
+<img src="../assets/exemplos-mapas.png">
+
 Também foi trabalhada a organização das telas do jogo, garantindo a integração entre os menus de conteúdo, a seleção de fases e a execução das atividades. Essa estrutura permite que o jogador navegue entre os diferentes temas do jogo e acesse as fases correspondentes de maneira organizada.
+<img src="../assets/materias-1.png">
+<img src="../assets/materias-2.png">
+
 Durante o desenvolvimento desta versão intermediária, algumas dificuldades foram encontradas, principalmente relacionadas à implementação da lógica de funcionamento do quiz e à organização das perguntas dentro da estrutura do jogo. Também foi necessário ajustar os mapas e elementos visuais para garantir que as áreas selecionáveis fossem claras e bem posicionadas na interface.
+<img src="../assets/pastas-codigo.png">
+
 Como próximos passos do projeto, a equipe pretende ampliar o número de perguntas disponíveis no sistema de quiz, adicionar novos mapas temáticos e finalizar a integração completa entre as telas do jogo. Também serão realizados ajustes na interface e na lógica de interação para garantir uma experiência mais fluida e consistente para o jogador.
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
