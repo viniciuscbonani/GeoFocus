@@ -32,6 +32,19 @@ class BaseQuiz extends Phaser.Scene {
         this.somCorreto = this.sound.add("somCorreto")
         this.somErro = this.sound.add("somErro")
 
+        const larguraDaTela = this.scale.width;
+        const alturaDaTela = this.scale.height;
+
+        this.Correto = this.add.image(larguraDaTela/2, alturaDaTela/2, "correto")
+            .setDisplaySize(larguraDaTela, alturaDaTela)
+            .setDepth(30)
+            .setVisible(false);
+
+        this.incorreto = this.add.image(larguraDaTela/2, alturaDaTela/2, "incorreto")
+            .setDisplaySize(larguraDaTela, alturaDaTela)
+            .setDepth(30)
+            .setVisible(false);
+
         // Configurações de estilo para as perguntas e respostas
         const quizTextStyle = {
             fontFamily: 'Montserrat', // Nome exato definido no @font-face
@@ -145,14 +158,14 @@ verificarResposta(indice, objetos){
 
          this.somCorreto.play()
 
-        this.add.image(largura/2, altura/2, "correto")
-            .setDisplaySize(largura, altura)
+        this.Correto.setVisible(true)
 
               // BOTÃO NEXT
         this.btNext = this.add.image(largura - 150, altura - 100, 'btnext')
             .setScale(0.90)
             .setInteractive()
-            .setDepth(20)
+            .setDepth(30)
+
 
         this.btNext.on('pointerdown', () => {
             this.scene.start(this.proximaFase)
@@ -164,13 +177,9 @@ verificarResposta(indice, objetos){
         this.somErro.play()
 
         // adicionando a imagem do feedback que a pessoa errou, e configurando para após 5 segundos voltar para o menu de fases
-        this.add.image(largura/2, altura/2, "incorreto")
-            .setDisplaySize(largura, altura)
-
-        this.time.delayedCall(5000, () => {
-            this.scene.start('MenuFases')
-        })
+        this.incorreto.setVisible(true)
+        this.time.delayedCall(1500, () => this.incorreto.setVisible(false)); 
+        }
 
     }
-}
 }
