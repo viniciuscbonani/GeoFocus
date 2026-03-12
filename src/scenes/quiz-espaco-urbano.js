@@ -4,20 +4,20 @@ class QuizEspacoUrbano1 extends BaseQuiz {
         super(
             "QuizEspacoUrbano1",
 
-            "QUAIS ERAM OS DOIS PAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
+            "MOBILIDADE SUSTENTÁVEL\n PRIORIZA:",
 
             [
-                "ISRAEL E CHINA",
-                "TURQUIA E GRÉCIA",
-                "REINO UNIDO E\nFRANÇA",
-                "ESTADOS UNIDOS E\nUNIÃO SOVIÉTICA"
+                "TRANSPORTE\n COLETIVO E MEIOS\n NÃO POLUENTES",
+                "VEÍCULOS\n INDIVIDUAIS",
+                "COMBUSTÍVEIS\n FOSSEÍS",
+                "EXPANSÃO\n RODOVIÁRIA"
             ],
 
-            3,
+            0,
 
             [
-                [650,130],
-                [750,130],
+                [800,220],
+                [750,150],
                 [650,180],
                 [800,180],
             ],

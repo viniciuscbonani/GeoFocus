@@ -6,7 +6,7 @@ class MenuGeopolitica extends BaseMenuFases{
 
 class MenuEspacoUrbano extends BaseMenuFases{
     constructor(){
-        super("menuEspacoUrbano", "ESPAÇO URBANO")
+        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1")
     }
 }
 
