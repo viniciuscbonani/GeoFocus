@@ -60,7 +60,7 @@ class QuizGeopolitica3 extends BaseQuiz {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "Quiz3",
+            "QuizGeopolitica3",
 
             "A MONOCULTURA PODE\nCAUSAR:",
 
