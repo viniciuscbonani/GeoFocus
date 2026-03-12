@@ -143,7 +143,7 @@ class BaseQuiz extends Phaser.Scene {
          .setDepth(10)
 
     this.btVoltar.on('pointerdown', () => {
-        this.scene.start('MenuFases')
+        this.scene.start('MenuMaterias1')
 })
 }
 }

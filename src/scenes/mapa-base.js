@@ -1,5 +1,5 @@
 class BaseMapa extends Phaser.Scene {
-    constructor(chaveCena, perguntaTexto, alvoCor, chaveMapa, caminhoArquivo, proximaFase) {
+    constructor(chaveCena, perguntaTexto, alvoCor, chaveMapa, caminhoArquivo, proximaFase, menuFases) {
         super(chaveCena);
         this.perguntaTexto = perguntaTexto; // Texto da pergunta
         this.alvoCor = alvoCor; // Código g (rgb) da cor alvo
@@ -78,14 +78,12 @@ class BaseMapa extends Phaser.Scene {
                 this.errado.setVisible(true);
                 this.time.delayedCall(1500, () => this.errado.setVisible(false)); // Tempo para o feedback de incorreto mostrar na tela
             }
-
-            
         });
 
         // Botão de Voltar ao menu
         this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuFases')
+            this.scene.start('MenuFases1')
         })
 
         // Botão de próxima fase

@@ -1,6 +1,6 @@
 class MenuGeopolitica extends BaseMenuFases{
     constructor(){
-        super("menuGeopolitica", "GEOPOLÍTICA")
+        super("menuGeopolitica", "GEOPOLÍTICA", "QuizGeopolitica1", "QuizGeopolitica2", "QuizGeopolitica3", 1)
     }
 }
 
