@@ -5,8 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GeoFocus</title> <!--Inteli Embraer Amigos-->
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.23.0/dist/phaser.js"></script>
-    <script src="scenes/menu-fases.js"></script>
-    <script src="scenes/menu-materias.js"></script>
     <script src="scenes/welcome.js"></script>
     <script src="scenes/mapa-base.js"></script>
     <script src="scenes/cenas-mapa.js"></script>
@@ -19,6 +17,8 @@
     <script src="scenes/quiz-geofisica.js"></script>
     <script src="scenes/quiz-espaco-urbano.js"></script>
     <script src="scenes/quiz-agricultura.js"></script>
+    <script src="scenes/menu-fases-base.js"></script>
+    <script src="scenes/cenas-menu-fases.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
     <div style="font-family: Montserrat; position:absolute; left:-1000px;">
     preload
@@ -92,7 +92,13 @@
                 QuizAgricultura4,
                 QuizAgricultura5,
                 QuizAgricultura6,
-                MenuFases]
+                MenuGeopolitica,
+                MenuEspacoUrbano,
+                MenuGeoFisica,
+                MenuAgricultura,
+                MenuIndustria,
+                MenuMeioAmbiente
+            ]
         };
 
         var game = new Phaser.Game(config);
