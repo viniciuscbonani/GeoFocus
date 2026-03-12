@@ -4,21 +4,21 @@ class QuizGeoFisica1 extends BaseQuiz {
         super(
             "QuizGeoFisica1",
 
-            "QUAIS ERAM OS DOIS PAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
+            "CLIMA EQUATORIAL APRESENTA:",
 
             [
-                "ISRAEL E CHINA",
-                "TURQUIA E GRÉCIA",
-                "REINO UNIDO E\nFRANÇA",
-                "ESTADOS UNIDOS E\nUNIÃO SOVIÉTICA"
+                "CHUVAS ESCASSAS",
+                "ALTA UMIDADE E TEMPERATURAS",
+                "INVERNOS LONGOS E SECOS",
+                "GRANDE AMPLITUDE TÉRMICA"
             ],
 
-            3,
+            1,
 
             [
-                [650,130],
-                [750,130],
-                [650,180],
+                [650,150],
+                [750,150],
+                [750,180],
                 [800,180],
             ],
             "QuizGeoFisica2"
@@ -33,22 +33,22 @@ class QuizGeoFisica2 extends BaseQuiz {
         super(
             "QuizGeoFisica2",
 
-            "SANÇÕES ECONÔMICAS\n SÃO:",
+            "DESERTOS SÃO COMUNS EM ÁREAS DE:",
 
             [
-                "TRATADOS CULTURAIS",
-                "ACORDOS COMERCIAIS",
-                "MEDIDAS PUNITIVAS",
-                "AJUDA\nHUMANITÁRIA"
+                "BAIXA PRESSÃO EQUATORIAL",
+                "ALTA PRESSÃO SUBTROPICAL",
+                "CLIMA POLAR",
+                "FLORESTA DENSA"
             ],
 
-            2,
+            1,
 
             [
-                [600,180],
-                [600,180],
-                [500,180],
-                [650,180]
+                [700,180],
+                [700,180],
+                [700,180],
+                [700,180]
             ],
             "QuizGeoFisica3"
         );
@@ -62,22 +62,22 @@ class QuizGeoFisica3 extends BaseQuiz {
         super(
             "QuizGeoFisica3",
 
-            "A MONOCULTURA PODE\nCAUSAR:",
+            "CORRENTES MARÍTIMAS FRIAS PODEM:",
 
             [
-                "DIVERSIFICAÇÃO\nAGRÍCOLA",
-                "DESGASTE DO\nSOLO",
-                "MAIOR\nBIODIVERSIDADE",
-                "MENOS\nEROSÃO"
+                "AUMENTAR EVAPORAÇÃO",
+                "ELEVAR TEMPERATURAS",
+                "REDUZIR ÍNDICES DE CHUVA NO LITORAL",
+                "FORMAR CICLONES"
             ],
 
-            1,
+            2,
 
             [
-                [700,200],
-                [600,200],
-                [700,200],
-                [500,200]
+                [700,180],
+                [700,180],
+                [800,180],
+                [600,180]
             ],
             "QuizGeoFisica4"
         );
@@ -91,23 +91,23 @@ class QuizGeoFisica4 extends BaseQuiz {
         super(
             "QuizGeoFisica4",
 
-            "A BIODIVERSIDADE É\nIMPORTANTE PORQUE:",
+            "A FORMAÇÃO DOS BIOMAS\n DEPENDE PRINCIPALMENTE DE:",
 
             [
-                "AUMENTA POLUIÇÃO",
-                "REDUZ PRODUÇÃO",
-                "DIMINUI\nRECURSOS",
-                "MANTÉM EQUILÍBRIO\nECOLÓGICO"
+                "CARACTERÍSTICAS DO SOLO E CLIMA",
+                "POPULAÇÃO URBANA",
+                "PRODUÇÃO INDUSTRIAL",
+                "ATIVIDADE TURÍSTICA"
     
             ],
 
-            3,
+            0,
 
             [
-                [500,220],
-                [750,170],
-                [500,220],
-                [500,240]
+                [800,180],
+                [700,180],
+                [700,180],
+                [700,180]
             ],
             "QuizGeoFisica5"
         )
@@ -121,23 +121,23 @@ class QuizGeoFisica5 extends BaseQuiz {
         super(
             "QuizGeoFisica5",
 
-            "MUDANÇAS CLIMÁTICAS\nINTENSIFICAM:",
+            "CHUVAS OROGRÁFICAS OCORREM QUANDO:",
 
             [
-                "TEMPERATURAS\nCONSTANTES",
-                "ESTABILIDADE\nTÉRMICA",
-                "CHUVAS REGULARES",
-                "EVENTOS CLIMÁTICOS\nEXTREMOS"
+                "O AR SOBE AO ENCONTRAR RELEVO ELEVADO",
+                "O AR DESCE NAS MONTANHAS",
+                "HÁ TERREMOTOS",
+                "O SOLO É ÁRIDO"
 
             ],
 
-            3,
+            0,
 
             [
-                [650,220],
-                [600,220],
-                [600,170],
-                [650,220]
+                [800,220],
+                [700,220],
+                [700,170],
+                [700,220]
             ],
             "QuizGeoFisica6"
         )

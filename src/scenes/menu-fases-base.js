@@ -10,17 +10,9 @@ class BaseMenuFases extends Phaser.Scene {
     }
 
     preload() {
-        if (this.nPagina === 1) {
-            this.load.image('bot1', 'assets/botoes/bot-1.png');
-            this.load.image('bot2', 'assets/botoes/bot-2.png');
-            this.load.image('bot3', 'assets/botoes/bot-3.png');
-        }
-        else if (this.nPagina === 2) {
-            this.load.image('bot4', 'assets/botoes/bot-1.png');
-            this.load.image('bot5', 'assets/botoes/bot-2.png');
-            this.load.image('bot6', 'assets/botoes/bot-3.png');
-        }
-        this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
+        this.load.image('bot1', 'assets/botoes/bot-1.png');
+        this.load.image('bot2', 'assets/botoes/bot-2.png');
+        this.load.image('bot3', 'assets/botoes/bot-3.png');
     }
 
     create() {
@@ -46,9 +38,6 @@ class BaseMenuFases extends Phaser.Scene {
         this.bt1 = this.add.image(largura / 6, altura / 2, 'bot1').setScale(0.8).setInteractive();
         this.bt2 = this.add.image(3 * largura / 6, altura / 2, 'bot2').setScale(0.8).setInteractive();
         this.bt3 = this.add.image(5 * largura / 6, altura / 2, 'bot3').setScale(0.8).setInteractive();
-        //this.bt4 = this.add.image(largura / 6, (2 * altura / 3) + 40, 'bot4').setScale(0.8).setInteractive();
-        //this.bt5 = this.add.image(3 * largura / 6, (2 * altura / 3) + 40, 'bot5').setScale(0.8).setInteractive();
-        //this.bt6 = this.add.image(5 * largura / 6, (2 * altura / 3) + 40, 'bot6').setScale(0.8).setInteractive();
 
         this.bt1.on('pointerdown', () => {
             this.scene.start(this.caminhoBt1);
@@ -63,13 +52,13 @@ class BaseMenuFases extends Phaser.Scene {
         })
 
         this.btVoltar.on('pointerdown', () => {
-            if (this.chaveCena === "menuGeoFisica" || this.chaveCena === "menuEspacoUrbano" || this.chaveCena === "menuGeopolitica"){
+            if (this.chaveCena === "menuGeoFisica" || this.chaveCena === "menuEspacoUrbano" || this.chaveCena === "menuGeopolitica") {
                 this.scene.start("MenuMaterias1")
             }
-            else{
+            else {
                 this.scene.start("MenuMaterias2")
             }
-            })
+        })
     }
 
     update() {
