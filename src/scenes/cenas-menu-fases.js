@@ -24,7 +24,7 @@ class MenuAgricultura extends BaseMenuFases{
 
 class MenuIndustria extends BaseMenuFases{
     constructor(){
-        super("menuIndustria", "INDÚSTRIA")
+        super("menuIndustria", "INDÚSTRIA", "QuizIndustria1")
     }
 }
 

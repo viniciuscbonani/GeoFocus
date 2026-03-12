@@ -4,20 +4,20 @@ class QuizIndustria1 extends BaseQuiz {
         super(
             "QuizIndustria1",
 
-            "QUAIS ERAM OS DOIS PAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
+            "A DESCONCENTRAÇÃO\nINDUSTRIAL OCORRE QUANDO:",
 
             [
-                "ISRAEL E CHINA",
-                "TURQUIA E GRÉCIA",
-                "REINO UNIDO E\nFRANÇA",
-                "ESTADOS UNIDOS E\nUNIÃO SOVIÉTICA"
+                "A PRODUÇÃO DIMINUI",
+                "FÁBRICAS MIGRAM\nPARA NOVAS \nREGIÕES",
+                " INDÚSTRIAS\nFECHAM",
+                "O CONSUMO\n CAI"
             ],
 
-            3,
+            2,
 
             [
-                [650,130],
-                [750,130],
+                [650,150],
+                [800,220],
                 [650,180],
                 [800,180],
             ],
