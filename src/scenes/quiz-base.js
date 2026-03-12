@@ -1,3 +1,4 @@
+// setando a classe Quiz Base para as outras cenas de quiz herdarem
 class BaseQuiz extends Phaser.Scene {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
@@ -10,6 +11,7 @@ class BaseQuiz extends Phaser.Scene {
         this.tamanhos = tamanhos
     }
 
+    // carrega os assets necessários para a base do quiz
     preload(){
         this.load.image("correto", "assets/correto-novo.png")
         this.load.image("incorreto", "assets/incorreto-novo.png")
@@ -26,10 +28,11 @@ class BaseQuiz extends Phaser.Scene {
 
     create(){
 
+        // adicionando o som das respostas
         this.somCorreto = this.sound.add("somCorreto")
         this.somErro = this.sound.add("somErro")
 
-
+        // Configurações de estilo para as perguntas e respostas
         const quizTextStyle = {
             fontFamily: 'Montserrat', // Nome exato definido no @font-face
             fontSize: '60px',
@@ -41,7 +44,7 @@ class BaseQuiz extends Phaser.Scene {
             align: 'center',
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         }
-
+        // configurando o estilo da pergunta 
         const quizTextStyle2 = {
             fontFamily: 'Montserrat', // Nome exato definido no @font-face
             fontSize: '66px',
@@ -70,7 +73,8 @@ class BaseQuiz extends Phaser.Scene {
             [500,800],
             [1420,800]
         ]
-
+        
+        // configurando o retangulo azul atrás da resposta em branco
         let objetos = []
 
     for(let i=0;i<4;i++){
@@ -78,7 +82,8 @@ class BaseQuiz extends Phaser.Scene {
         let bg = this.add.graphics()
 
         bg.fillStyle(0x283b94,1)
-
+        
+        // deixando a ponta dele redonda
         bg.fillRoundedRect(
             pos[i][0] - this.tamanhos[i][0]/2,
             pos[i][1] - this.tamanhos[i][1]/2,
@@ -86,7 +91,8 @@ class BaseQuiz extends Phaser.Scene {
             this.tamanhos[i][1],
             30
         )
-
+        
+        // deixando ele interativo e selecionando a largura e altura dele
         bg.setInteractive(
             new Phaser.Geom.Rectangle(
                 pos[i][0] - this.tamanhos[i][0]/2,
@@ -96,7 +102,7 @@ class BaseQuiz extends Phaser.Scene {
             ),
             Phaser.Geom.Rectangle.Contains
         )
-
+        // configurando o texto da resposta, deixando ele centralizado e com quebra de linha
         let txt = this.add.text(
             pos[i][0],
             pos[i][1],
@@ -112,10 +118,12 @@ class BaseQuiz extends Phaser.Scene {
 
         objetos.push(bg)
         objetos.push(txt)
-
+    
+    // fazendo com que tanto o retangulo quanto o texto sejam clicáveis e chamem a função de verificar resposta passando o índice da resposta e os objetos para serem desativados depois
     bg.on('pointerdown', () => this.verificarResposta(i, objetos))
     txt.setInteractive().on('pointerdown', () => this.verificarResposta(i, objetos))
-
+     
+    // configurando ação do botão voltar
     this.btVoltar = this.add.image(120, 100, 'btvoltar')
          .setScale(0.3)
          .setInteractive()
@@ -126,7 +134,7 @@ class BaseQuiz extends Phaser.Scene {
 })
 }
 }
-
+//criando variavel verificar resposta
 verificarResposta(indice, objetos){
 
 
@@ -152,11 +160,16 @@ verificarResposta(indice, objetos){
 
 
     }else{
-
+        // fazendo o som de erro tocar 
         this.somErro.play()
 
+        // adicionando a imagem do feedback que a pessoa errou, e configurando para após 5 segundos voltar para o menu de fases
         this.add.image(largura/2, altura/2, "incorreto")
             .setDisplaySize(largura, altura)
+
+        this.time.delayedCall(5000, () => {
+            this.scene.start('MenuFases')
+        })
 
     }
 }
