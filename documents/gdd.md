@@ -217,26 +217,35 @@ No jogo Geo Focus, não há movimentação de personagens dentro de um ambiente
 
 ### 3.3.4. Concept Art (sprint 2)
 
-Essa foto é as nossas primeiras ideias da interface do jogo desenvolvidas na primeira sprint:
+As concept arts do nosso projeto englobam não só rascunhos de lousa e ideias iniciais de telas antes mesmo de definirmos um tema principal, como também detalhes que fornecem mais acessibilidade ao nosso jogo, como as HUDs, ou os primeiros rascunhos de mapa desenvolvidos baseado nos contrastes entre cores e etc. Todas essas versões foram pensadas antes da versão final, ou seja, ainda melhoramos todas, implementando mais detalhes e adequando-as cada vez mais ao projeto.
+Seguem as fotos e descrições:
 
-<img src="../assets/interface.png">
+A primeira imagem apresenta as ideias iniciais para elementos gráficos como os cursores do jogo, ideias para o funcionamento da ferramenta lupa, e setas que havíamos considerado para facilitar a navegação pelos mapas.
+<img src="../assets/concept-elementos.png">
 
-Essa imagem é a ideia para o logo do nosso aplicativo:
+A segunda imagem é o nosso conceito inicial para o menu de seleção de fases. Sendo uma das primeiras telas criadas, pensamos cuidadosamente na fonte escolhida (Lovelo), destacando os números que representam as fases, no espaçamento entre eles, e nas cores utilizadas. É possível também reconhecer na imagem a ferramenta “lupa” e o botão de voltar. Essa concept também inclui a nossa ideia de como seria a aparência do “modo escuro”.
+<img src="../assets/concept-fases.png">
 
-<img src="../assets/logo_concept.png">
+A imagem abaixo é a nossa primeira representação visual de como a função “lupa” seria aplicada na tela do jogo. Decidimos implementar essa função pela necessidade de garantir acessibilidade no jogo, uma vez que é impossível medir a necessidade de cada usuário e criar um jogo específico para cada um. Nesse sentido, a mecânica ajuda a aumentar ou diminuir o tamanho dos elementos na tela, personalizando ainda mais o jogo e enriquecendo a experiência do jogador.
+<img src="../assets/concept-lupa.png">
 
-Essa imagem é as ideias e conceitos iniciais de elementos para o nosso jogo:
+Esse é um rascunho da “tela de seleção de matérias”, criada por nós como um mecanismo para viabilizar a separação das questões, que antes nos pareciam muito soltas no jogo, sem um objetivo bem definido. Assim, as questões são separadas por conteúdos, permitindo um melhor direcionamento do aprendizado pelo usuário.
+<img src="../assets/concept-rascunho-materias.png">
+<img src="../assets/concept-materias.png">
 
-<img src="../assets/conceitos_de_elementos.png">
+A imagem abaixo representa uma ideia criada a partir de uma recomendação feita pelas parceiras. Devido a dificuldade que cerca a utilização do eye tracker, surgiu um problema no projeto quando estávamos desenvolvendo o primeiro diagrama de cenas, já que a partir da seleção de uma alternativa de resposta, o usuário era obrigado a partir para a próxima questão, mesmo que a seleção tivesse sido feita acidentalmente. Por esse motivo, pensamos em uma tela que exija a confirmação da resposta, dando uma segunda chance para que o usuário possa ter certeza ou não de sua escolha.
+<img src="../assets/concept-rascunho-confirmacao.png">
 
-Essas duas imagens são conceitos para um "modo claro" e um "modo escuro" para, respectivamente, a tela de seleção de fase e da atividade do mapa do jogo:
+Na próxima imagem, é representado a ideia inicial que cerca nosso terceiro mini-game, que acompanhará os mapas com seleção de cores e os quizzes. A ideia é baseada em conteúdos específicos que ligam um mapa, com diferentes características de determinadas regiões. Como no exemplo da imagem, os ícones de massas de ar são “arrastados” até a região que lhe pertence.
+<img src="../assets/concept-rascunho-massasdear.png">
 
-<img src="../assets/modo_claro_e_modo_escuro.png">
-<img src="../assets/modo_claro_e_modo_escuro_mapa.png">
+Assim como a tela de confirmação, as telas de feedback de “correto” e “incorreto” foram pensadas para fornecer ao usuário uma devolutiva clara sobre seu desempenho, devido principalmente às dificuldades que cercam os usuários, essa precisava ser grande e objetiva, assim como as imagens apresentam. É possível reconhecer também o botão “adiante”, que representa o direcionamento para uma próxima questão. 
+<img src="../assets/concept-correto.png">
+<img src="../assets/concept-incorreto.png">
 
-Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verdadeira e com daltonismo (protanopia, deuteranopia e tritanopia), respectivamente:
+Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, característica evidenciada pelas parceiras como positiva segundo os usuários. A competição ou a busca por “prêmios” e resultados visíveis foi apontada como divertida e intrigante, por esse motivo, decidimos utilizar o feedback com estrelas que correspondem ao desempenho em cada questão ou fase dentro da matéria. Sendo a imagem apresentada um primeiro rascunho da tela de finalização de uma matéria, ganhando duas estrelas, o que seria suficiente para avançar.
+<img src="../assets/concept-resultados.png">
 
-<img src="../assets/paleta_de_cores.png">
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
