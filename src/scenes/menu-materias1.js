@@ -1,8 +1,21 @@
+/**
+ * @class MenuMaterias1
+ * @extends Phaser.Scene
+ * @description Cena do menu de matérias página 1, exibindo opções para Geopolítica, Espaço Urbano e Geofísica.
+ */
 class MenuMaterias1 extends Phaser.Scene {
+    /**
+     * @constructor
+     * @description Inicializa a cena MenuMaterias1 com a chave da cena.
+     */
     constructor () {
         super("MenuMaterias1");
     }
 
+    /**
+     * @method preload
+     * @description Carrega as imagens dos botões e outros assets necessários.
+     */
     preload(){
         this.load.image('bot-geopolitica', 'assets/botoes/bt-geopolitica.png');
         this.load.image('bot-geofisica', 'assets/botoes/bt-geofisica.png');
@@ -11,6 +24,10 @@ class MenuMaterias1 extends Phaser.Scene {
         this.load.image('btnext', 'assets/botoes/bt-next.png')
     }
 
+    /**
+     * @method create
+     * @description Cria os elementos do menu, incluindo botões interativos, textos e lógica de navegação.
+     */
     create(){
         const largura = this.sys.game.config.width;
         const altura = this.sys.game.config.height;
@@ -64,6 +81,10 @@ class MenuMaterias1 extends Phaser.Scene {
 
     }
 
+    /**
+     * @method update
+     * @description Método de atualização da cena (atualmente vazio).
+     */
     update(){
         
     }

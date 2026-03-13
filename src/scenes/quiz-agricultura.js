@@ -1,5 +1,14 @@
+/**
+ * @class QuizAgricultura1
+ * @extends BaseQuiz
+ * @description Cena do quiz de Agricultura, pergunta 1: Quais eram os dois países mais envolvidos na Guerra Fria?
+ */
 class QuizAgricultura1 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 1 de Agricultura com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
             "QuizAgricultura1",
@@ -26,9 +35,17 @@ class QuizAgricultura1 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizAgricultura2
+ * @extends BaseQuiz
+ * @description Cena do quiz de Agricultura, pergunta 2: Sanções econômicas são...
+ */
 class QuizAgricultura2 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 2 de Agricultura com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizAgricultura2",
@@ -55,9 +72,17 @@ class QuizAgricultura2 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizAgricultura3
+ * @extends BaseQuiz
+ * @description Cena do quiz de Agricultura, pergunta 3: A monocultura pode causar...
+ */
 class QuizAgricultura3 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Agricultura com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizAgricultura3",
@@ -84,9 +109,17 @@ class QuizAgricultura3 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizAgricultura4
+ * @extends BaseQuiz
+ * @description Cena do quiz de Agricultura, pergunta 4: A biodiversidade é importante porque...
+ */
 class QuizAgricultura4 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 4 de Agricultura com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizAgricultura4",
@@ -114,9 +147,17 @@ class QuizAgricultura4 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizAgricultura5
+ * @extends BaseQuiz
+ * @description Cena do quiz de Agricultura, pergunta 5: Mudanças climáticas intensificam...
+ */
 class QuizAgricultura5 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 5 de Agricultura com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizAgricultura5",
@@ -144,9 +185,17 @@ class QuizAgricultura5 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizAgricultura6
+ * @extends BaseQuiz
+ * @description Cena do quiz de Agricultura, pergunta 6: Multipolaridade indica...
+ */
 class QuizAgricultura6 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 6 de Agricultura com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizAgricultura6",

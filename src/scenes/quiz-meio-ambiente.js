@@ -1,5 +1,14 @@
+/**
+ * @class QuizMeioAmbiente1
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 1: Quais eram os dois países mais envolvidos na Guerra Fria?
+ */
 class QuizMeioAmbiente1 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 1 de Meio Ambiente com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
             "QuizMeioAmbiente1",
@@ -26,9 +35,17 @@ class QuizMeioAmbiente1 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizMeioAmbiente2
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 2: Sanções econômicas são...
+ */
 class QuizMeioAmbiente2 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 2 de Meio Ambiente com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizMeioAmbiente2",
@@ -55,9 +72,17 @@ class QuizMeioAmbiente2 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizMeioAmbiente3
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 3: A monocultura pode causar...
+ */
 class QuizMeioAmbiente3 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Meio Ambiente com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizMeioAmbiente3",
@@ -84,9 +109,17 @@ class QuizMeioAmbiente3 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizMeioAmbiente4
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 4: A biodiversidade é importante porque...
+ */
 class QuizMeioAmbiente4 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 4 de Meio Ambiente com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizMeioAmbiente4",
@@ -114,9 +147,17 @@ class QuizMeioAmbiente4 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizMeioAmbiente5
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 5: Mudanças climáticas intensificam...
+ */
 class QuizMeioAmbiente5 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 5 de Meio Ambiente com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizMeioAmbiente5",
@@ -144,9 +185,17 @@ class QuizMeioAmbiente5 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizMeioAmbiente6
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 6: Multipolaridade indica...
+ */
 class QuizMeioAmbiente6 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 6 de Meio Ambiente com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizMeioAmbiente6",

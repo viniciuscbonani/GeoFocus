@@ -1,4 +1,19 @@
+/**
+ * @class BaseMenuFases
+ * @extends Phaser.Scene
+ * @description Classe base para menus de seleção de fases, exibindo título e botões para diferentes quizzes.
+ */
 class BaseMenuFases extends Phaser.Scene {
+    /**
+     * @constructor
+     * @param {string} chaveCena - A chave única da cena no Phaser.
+     * @param {string} tipoMenu - O título do menu a ser exibido.
+     * @param {string} caminhoBt1 - Chave da cena para o botão 1.
+     * @param {string} caminhoBt2 - Chave da cena para o botão 2.
+     * @param {string} caminhoBt3 - Chave da cena para o botão 3.
+     * @param {number} [nPagina] - Número da página (opcional).
+     * @description Inicializa o menu base de fases com parâmetros específicos.
+     */
     constructor(chaveCena, tipoMenu, caminhoBt1, caminhoBt2, caminhoBt3, nPagina) {
         super(chaveCena);
         this.chaveCena = chaveCena
@@ -9,12 +24,20 @@ class BaseMenuFases extends Phaser.Scene {
         this.nPagina = nPagina;
     }
 
+    /**
+     * @method preload
+     * @description Carrega as imagens dos botões.
+     */
     preload() {
         this.load.image('bot1', 'assets/botoes/bot-1.png');
         this.load.image('bot2', 'assets/botoes/bot-2.png');
         this.load.image('bot3', 'assets/botoes/bot-3.png');
     }
 
+    /**
+     * @method create
+     * @description Cria os elementos do menu, incluindo texto do título, botões interativos e lógica de navegação.
+     */
     create() {
         const largura = this.cameras.main.width;
         const altura = this.cameras.main.height;
@@ -61,6 +84,10 @@ class BaseMenuFases extends Phaser.Scene {
         })
     }
 
+    /**
+     * @method update
+     * @description Método de atualização da cena (atualmente vazio).
+     */
     update() {
 
     }

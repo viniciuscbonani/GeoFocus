@@ -1,11 +1,29 @@
+/**
+ * @class EmDesenvolvimento
+ * @extends Phaser.Scene
+ * @description Cena placeholder para funcionalidades em desenvolvimento, exibindo uma mensagem e botão de voltar.
+ */
 class EmDesenvolvimento extends Phaser.Scene {
+    /**
+     * @constructor
+     * @description Inicializa a cena EmDesenvolvimento com a chave da cena.
+     */
     constructor() {
         super("EmDesenvolvimento")
     }
 
+    /**
+     * @method preload
+     * @description Carrega os assets necessários para a cena, como imagens de botões.
+     */
     preload() {
         this.load.image("btvoltar", 'assets/botoes/btvoltar.png')
     }
+
+    /**
+     * @method create
+     * @description Cria os elementos visuais da cena, incluindo texto e botão de voltar.
+     */
     create() {
         const largura = this.cameras.main.width;
         const altura = this.cameras.main.height;

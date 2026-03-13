@@ -1,6 +1,21 @@
 // setando a classe Quiz Base para as outras cenas de quiz herdarem
+/**
+ * @class BaseQuiz
+ * @extends Phaser.Scene
+ * @description Classe base para cenas de quiz, gerenciando perguntas, respostas múltipla escolha e feedback.
+ */
 class BaseQuiz extends Phaser.Scene {
 
+    /**
+     * @constructor
+     * @param {string} chaveCena - A chave única da cena no Phaser.
+     * @param {string} perguntaTexto - O texto da pergunta a ser exibida.
+     * @param {string[]} respostasTexto - Array com os textos das quatro opções de resposta.
+     * @param {number} respostaCorreta - Índice da resposta correta (0-3).
+     * @param {number[][]} tamanhos - Array de arrays com largura e altura para cada botão de resposta.
+     * @param {string} proximaFase - Chave da próxima cena após acerto.
+     * @description Inicializa a cena base do quiz com os parâmetros necessários.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(chaveCena)
 
@@ -11,6 +26,10 @@ class BaseQuiz extends Phaser.Scene {
         this.tamanhos = tamanhos
     }
 
+    /**
+     * @method preload
+     * @description Carrega os assets necessários, incluindo imagens de feedback, fontes e áudios.
+     */
     // carrega os assets necessários para a base do quiz
     preload(){
         this.load.image("correto", "assets/correto-novo.png")
@@ -26,6 +45,10 @@ class BaseQuiz extends Phaser.Scene {
         
     }
 
+    /**
+     * @method create
+     * @description Cria os elementos da cena, incluindo pergunta, botões de resposta interativos e feedback.
+     */
     create(){
 
         // adicionando o som das respostas
@@ -147,8 +170,15 @@ class BaseQuiz extends Phaser.Scene {
 })
 }
 }
-//criando variavel verificar resposta
-verificarResposta(indice, objetos){
+
+    /**
+     * @method verificarResposta
+     * @param {number} indice - Índice da resposta selecionada (0-3).
+     * @param {Phaser.GameObjects.GameObject[]} objetos - Array de objetos gráficos a serem desativados após resposta.
+     * @description Verifica se a resposta selecionada é correta, fornece feedback visual e sonoro, e avança para a próxima fase se correto.
+     */
+    //criando variavel verificar resposta
+    verificarResposta(indice, objetos){
 
 
     const largura = this.scale.width

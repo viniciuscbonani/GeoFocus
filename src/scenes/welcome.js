@@ -1,8 +1,21 @@
+/**
+ * @class WelcomeScene
+ * @extends Phaser.Scene
+ * @description Cena inicial do jogo, exibindo botões para jogar e configurações.
+ */
 class WelcomeScene extends Phaser.Scene {
+    /**
+     * @constructor
+     * @description Inicializa a cena WelcomeScene com a chave da cena.
+     */
     constructor() {
         super({ key: "WelcomeScene" });
     }
 
+    /**
+     * @method preload
+     * @description Carrega as imagens dos botões e outros assets necessários.
+     */
     //Carrega as imagens necessárias
     preload() {
         this.load.image("jogar", "assets/jogar.png");
@@ -12,6 +25,10 @@ class WelcomeScene extends Phaser.Scene {
         this.load.image("voltar", "assets/botoes/btvoltar.png");
     }
 
+    /**
+     * @method create
+     * @description Cria os elementos da cena, incluindo botões interativos para navegação.
+     */
     //Adiciona as imagens
     create() {
 
