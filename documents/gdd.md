@@ -166,18 +166,21 @@ Para a nossa “fase do mapa”, utilizamos como referência o *seterra.com* - u
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-O jogo não possuirá enredo/história. O motivo disso é o fato de que o game será educacional, com o objetivo de ensinar conteúdo do Ensino Médio para crianças com múltiplas deficiências (dando uma maior atenção a deficiências motoras e visuais). Com isso, o grupo chegou a conclusão de que histórias poderiam tirar o foco do aprendizado, além do modelo de jogo (quizzes) um gênero que não é facilmente adaptado a enredos complexos.
-Sob esse viés, optamos por alternativas como a criação aprofundada de diferentes mini-games, utilizando diferentes mapas que podem fornecer a resposta de maneiras distintas e criativas. 
-Além disso, por meio da função "resultados" conseguimos fornecer um feedback do aproveitamento no jogo, que no nosso caso, acaba medindo também o aprendizado do usuário. 
-Escolhemos construir esse feedback por meio de uma recompensa com estrelas, não só para cada conteúdo dentro de geografia, mas também para cada fase dentro desses conteúdos. O mecanismo pede um mínimo de 2 estrelas para avançar de fase, mas oferece também a oportunidade de refazer o jogo para alcançar o máximo de 3 estrelas.
+O GeoFocus não possuirá um enredo ou história linear. Esta decisão de design fundamenta-se no caráter estritamente educacional do projeto, que visa o ensino de conteúdos de Geografia do Ensino Médio para crianças com múltiplas deficiências, com foco em limitações motoras e visuais.
+
+A opção pela ausência de uma narrativa complexa visa, principalmente, a redução da carga cognitiva extrínseca (Sweller, 1988). Como o público-alvo possui desafios sensoriais e motores acentuados, a introdução de elementos narrativos, diálogos extensos ou arcos dramáticos poderia atuar como um elemento processual distrator da tarefa principal (o aprendizado geográfico). No contexto de usuários que utilizam tecnologias de assistência como o eye-tracking, qualquer informação que não contribua diretamente para a construção de esquemas mentais sobre o conteúdo pode ser considerada um ruído que dificulta a compreensão e acelera a fadiga.
+
+Dessa forma, o design privilegia a clareza funcional e o feedback imediato. A estrutura de quizzes adotada favorece um modelo de gamificação direta e objetiva, que garante que o esforço cognitivo do estudante seja direcionado integralmente ao material didático, evitando elementos "cosméticos" ou narrativos desnecessários que poderiam prejudicar a acessibilidade cognitiva do jogo.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
 
-O jogo GeoFocus não possui um personagem. 
-Como grupo, tomamos essa decisão por diversos motivos que abrangem não só a dificuldade de controlar um personagem de maneira funcional e divertida pelo eye tracker, ferramenta obrigatória do projeto, mas principalmente pelo nosso direcionamento de criar um game com foco educativo. 
-Nesse sentido, convém ressaltar que acreditamos na implementação de um quiz ou games com perguntas diretas em geral, sem uma história ou desafio por trás, como a maneira mais coerente de criar o jogo funcional e que de fato ensina os alunos, pensando principalmente no nosso público alvo, uma vez que a dinâmica do jogo deve ser analisada meticulosamente para atender todas as suas necessidades sem sobrecarregá-los.
+O GeoFocus opta por uma estrutura de interação sem um personagem ou avatar controlável. Esta decisão de design é uma aplicação direta da redução da carga cognitiva extrínseca, visando eliminar camadas de interação que não contribuem diretamente para o objetivo pedagógico central.
+
+Ao invés de exigir que o usuário gerencie o movimento de um personagem — o que demandaria atenção extra para navegação e coordenação motora via eye-tracking — o jogo utiliza um sistema de navegação direta por botões e interfaces. Esta escolha garante que o esforço cognitivo do estudante seja aplicado exclusivamente na resolução dos desafios de Geografia.
+
+A substituição de um avatar por uma interface funcional reduz a complexidade processual da tarefa, minimizando a latência entre a intenção do usuário e a resposta do sistema. Dessa forma, o controle foca na precisão da seleção e na fluidez da transição entre os conteúdos, priorizando a economia de movimento e prevenindo a fadiga sensorial típica do uso prolongado de tecnologias assistivas.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
@@ -185,7 +188,9 @@ Nesse sentido, convém ressaltar que acreditamos na implementação de um quiz o
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-Como analisado na seção 3.2.1, nosso jogo não conta com personagens, uma vez que a proposta de jogo educativo e voltado para usuários de eye tracker se estabelece mais adequadamente em games com modelos de quiz, por exemplo. Entretanto, a inclusão e acessibilidade dentro do nosso projeto está presente desde sua concepção, a partir da proposta do parceiro. O jogo inteiro, incluindo o design e funcionamento prático, é pensado e desenvolvido para usuários com múltiplas deficiências, nosso público alvo, que atualmente não possuem nenhum game ou plataforma educativa que, não só trabalhe com acessibilidade, como também faça isso adequadamente e realmente utilizável pelo usuário proposto.
+Conforme estabelecido na seção 3.2.1, o GeoFocus prioriza uma interface funcional de seleção direta para otimizar a carga cognitiva. Por esse motivo, a representatividade no projeto não se manifesta através da customização visual de avatares, mas sim na simplicidade e no design centrado no usuário.
+
+A verdadeira representatividade do projeto reside no fato de sua concepção ser integralmente pautada nas necessidades de estudantes com múltiplas deficiências. Ao desenvolver uma plataforma cujas mecânicas de feedback, tempo de resposta e hierarquia visual são desenhadas especificamente para a acessibilidade, o projeto valida e reconhece a existência de um público que é historicamente excluído da indústria de jogos educativos.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
