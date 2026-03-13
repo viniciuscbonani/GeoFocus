@@ -20,7 +20,7 @@ class WelcomeScene extends Phaser.Scene {
         const altura = this.sys.game.config.height;
 
         // Botão jogar
-        const botaoJogar = this.add.image(largura / 2, altura / 5, "jogar") // Adiciona e define a posição do botão
+        const botaoJogar = this.add.image(largura / 2, 2*altura / 6, "jogar") // Adiciona e define a posição do botão
             .setInteractive() //transforma a imagem em algo clicável
             .setScale(1.0); 
 
@@ -29,12 +29,12 @@ class WelcomeScene extends Phaser.Scene {
         });
 
         // Botão resultados
-        const botaoResultados = this.add.image(largura / 2, altura / 2, "resultados") // Adiciona e Define a posição do botão
-            .setScale(1.0); 
+        /*const botaoResultados = this.add.image(largura / 2, altura / 2, "resultados") // Adiciona e Define a posição do botão
+            .setScale(1.0); */
 
     
         // Botão configurações
-        const botaoConfiguracao = this.add.image(largura / 2, altura / 1.2, "configuracao") // Adiciona e Define a posição do botão
+        const botaoConfiguracao = this.add.image(largura / 2, 4*altura/6 , "configuracao") // Adiciona e Define a posição do botão
             .setScale(1.0);
 
 
