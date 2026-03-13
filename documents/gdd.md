@@ -122,6 +122,10 @@ Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e
 4 | O jogo deve apresentar conteúdos de Geografia de forma simplificada e interativa.
 5 | O jogo deve possuir menus apresentando no máximo 4 elementos interativos por tela, ícones grandes e navegação linear.
 6 | O jogo deve ter o nível adequado de dificuldade e complexidade para crianças do primeiro ano do ensino médio.
+7 | O jogo deve ter o Indicador visual de Dwell Time (Tempo de Fixação).
+8 | O jogo pode conter audiodescrição e narração do contexto, como feedback sonoro acompanhando o visual de resposta correta/incorreta.
+9 | O jogo deve oferecer um painel de desempenho e recompensas de acordo com o número de questões/fases completas corretamente.
+
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
