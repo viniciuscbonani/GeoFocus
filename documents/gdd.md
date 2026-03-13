@@ -185,25 +185,26 @@ Como analisado na seção 3.2.1, nosso jogo não conta com personagens, uma vez 
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
--Mapa-Múndi simplificado;
+No nosso projeto existem as telas essenciais para o funcionamento do jogo, que podem ser apresentadas detalhadamente e respectivamente no diagrama de cenas (seção 3.5). No entanto, evidenciamos abaixo como as locações principais possíveis no jogo:
+    - Tela inicial 
+    - Tela de configurações
+    - Cena com a divisão de conteúdos
+    - Cena das fases dentro de um conteúdo específico
+    - Mini-games (quizzes e mapas detalhados abaixo)
+    - Tela de confirmação
+    - Tela com o feedback de correto ou incorreto
+    - Cena que apresenta a quantidade de estrelas recebida na fase ou no conteúdo inteiro.
 
--Mapas com alto contraste e poucos elementos, permitindo navegação por eyetracker;
+Como dito acima, é possível reconhecer dentro do nosso projeto completo, em alguns mini-games específicos, mapas que contam com alto contraste, contornos detalhados e poucos elementos visuais que não sobrecarreguem o jogador, permitindo navegação por eyetracker. Abaixo destacamos alguns desses mapas e o que contemplam.
+    - Continentes: Américas, África, Europa, Ásia, Oceania e Antártida.
+    - Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar).
+    - Mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias).
+    - Atividade que utiliza um mapa para relacionar as massas de ar que atuam no Brasil com sua posição expecífica.
+    - Mapa político simplificado: Divisão por países e continentes com visual acessível.
+    - Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência. Utilizados, principalmente, na disciplina geopolítica.
 
--Continentes: Américas, África, Europa, Ásia, Oceania e Antártida, exploráveis com foco em climas e biomas;
-
--Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar) e mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias);
-
--Tela de associação;
-
--Atividade para relacionar região, clima e bioma;
-
--Mapa político simplificado: Divisão por países e continentes com visual acessível;
-
--Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência;
-
--Tela de perguntas e respostas;
-
--Alternativas grandes, bem espaçadas e com feedback imediato.
+Dentro dos quizzes, não há a implementação de imagens. Optamos por deixar a tela completamente visível no que diz respeito à acessibilidade devido a dificuldade de vários usuários do nosso público-alvo. Assim, padronizamos todas as questões de quiz por meio de recomendações das parceiras, como manter 4 alternativas, design simples e contraste entre os ícones. 
+    
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
