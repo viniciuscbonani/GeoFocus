@@ -286,9 +286,8 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 *Exemplo de tabela*
 \# | item |  | como obter | função | efeito sonoro
 --- | --- | --- | --- | --- | ---
-1 | moeda | <img src="../assets/coin.png"> | há muitas espalhadas em todas as fases | acumula dinheiro para comprar outros itens | som de moeda
-2 | madeira | <img src="../assets/wood.png"> | há muitas espalhadas em todas as fases | acumula madeira para construir casas | som de madeiras
-3 | ... 
+1 | moeda | <img src="../assets/estrela.png"> | para obtê-la o jogador depende do seu desempenho individual na fase | será necessário ao mínimo 2 estrelas para o jogador avançar de fase | dependendo do número de estrelas que o jogador ganhar, ele receberá um feedback sonoro diferente
+2 | ...
 
 ### 3.4.2. Bestiário
 
