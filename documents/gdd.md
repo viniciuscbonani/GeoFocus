@@ -166,12 +166,17 @@ Para a nossa “fase do mapa”, utilizamos como referência o *seterra.com* - u
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
 O jogo não possuirá enredo/história. O motivo disso é o fato de que o game será educacional, com o objetivo de ensinar conteúdo do Ensino Médio para crianças com múltiplas deficiências (dando uma maior atenção a deficiências motoras e visuais). Com isso, o grupo chegou a conclusão de que histórias poderiam tirar o foco do aprendizado, além do modelo de jogo (quizzes) um gênero que não é facilmente adaptado a enredos complexos.
+Sob esse viés, optamos por alternativas como a criação aprofundada de diferentes mini-games, utilizando diferentes mapas que podem fornecer a resposta de maneiras distintas e criativas. 
+Além disso, por meio da função "resultados" conseguimos fornecer um feedback do aproveitamento no jogo, que no nosso caso, acaba medindo também o aprendizado do usuário. 
+Escolhemos construir esse feedback por meio de uma recompensa com estrelas, não só para cada conteúdo dentro de geografia, mas também para cada fase dentro desses conteúdos. O mecanismo pede um mínimo de 2 estrelas para avançar de fase, mas oferece também a oportunidade de refazer o jogo para alcançar o máximo de 3 estrelas.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
 
-No jogo, o jogador não controla um personagem, devido a dificuldade de controlá-lo, visto que ele utilizaria um eye tracker, além disso utilizamos uma paleta de cores diversas, para evitar um equívoco nas compreensões das cores.
+O jogo GeoFocus não possui um personagem. 
+Como grupo, tomamos essa decisão por diversos motivos que abrangem não só a dificuldade de controlar um personagem de maneira funcional e divertida pelo eye tracker, ferramenta obrigatória do projeto, mas principalmente pelo nosso direcionamento de criar um game com foco educativo. 
+Nesse sentido, convém ressaltar que acreditamos na implementação de um quiz ou games com perguntas diretas em geral, sem uma história ou desafio por trás, como a maneira mais coerente de criar o jogo funcional e que de fato ensina os alunos, pensando principalmente no nosso público alvo, uma vez que a dinâmica do jogo deve ser analisada meticulosamente para atender todas as suas necessidades sem sobrecarregá-los.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
@@ -186,21 +191,35 @@ Como analisado na seção 3.2.1, nosso jogo não conta com personagens, uma vez 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
 No nosso projeto existem as telas essenciais para o funcionamento do jogo, que podem ser apresentadas detalhadamente e respectivamente no diagrama de cenas (seção 3.5). No entanto, evidenciamos abaixo como as locações principais possíveis no jogo:
+
     - Tela inicial 
+
     - Tela de configurações
+
     - Cena com a divisão de conteúdos
+
     - Cena das fases dentro de um conteúdo específico
+
     - Mini-games (quizzes e mapas detalhados abaixo)
+
     - Tela de confirmação
+
     - Tela com o feedback de correto ou incorreto
+
     - Cena que apresenta a quantidade de estrelas recebida na fase ou no conteúdo inteiro.
 
 Como dito acima, é possível reconhecer dentro do nosso projeto completo, em alguns mini-games específicos, mapas que contam com alto contraste, contornos detalhados e poucos elementos visuais que não sobrecarreguem o jogador, permitindo navegação por eyetracker. Abaixo destacamos alguns desses mapas e o que contemplam.
+
     - Continentes: Américas, África, Europa, Ásia, Oceania e Antártida.
+
     - Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar).
+
     - Mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias).
+
     - Atividade que utiliza um mapa para relacionar as massas de ar que atuam no Brasil com sua posição expecífica.
+
     - Mapa político simplificado: Divisão por países e continentes com visual acessível.
+
     - Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência. Utilizados, principalmente, na disciplina geopolítica.
 
 Dentro dos quizzes, não há a implementação de imagens. Optamos por deixar a tela completamente visível no que diz respeito à acessibilidade devido a dificuldade de vários usuários do nosso público-alvo. Assim, padronizamos todas as questões de quiz por meio de recomendações das parceiras, como manter 4 alternativas, design simples e contraste entre os ícones. 
