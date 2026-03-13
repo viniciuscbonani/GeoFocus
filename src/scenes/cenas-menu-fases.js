@@ -6,7 +6,7 @@ class MenuGeopolitica extends BaseMenuFases{
 
 class MenuEspacoUrbano extends BaseMenuFases{
     constructor(){
-        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1")
+        super("menuEspacoUrbano", "ESPAÇO URBANO", "EmDesenvolvimento", "EmDesenvolvimento", "EmDesenvolvimento")
     }
 }
 
@@ -18,18 +18,18 @@ class MenuGeoFisica extends BaseMenuFases{
 
 class MenuAgricultura extends BaseMenuFases{
     constructor(){
-        super("menuAgricultura", "AGRICULTURA")
+        super("menuAgricultura", "AGRICULTURA", "EmDesenvolvimento", "EmDesenvolvimento", "EmDesenvolvimento")
     }
 }
 
 class MenuIndustria extends BaseMenuFases{
     constructor(){
-        super("menuIndustria", "INDÚSTRIA", "QuizIndustria1")
+        super("menuIndustria", "INDÚSTRIA", "EmDesenvolvimento", "EmDesenvolvimento", "EmDesenvolvimento")
     }
 }
 
 class MenuMeioAmbiente extends BaseMenuFases{
     constructor(){
-        super("menuMeioAmbiente", "MEIO AMBIENTE")
+        super("menuMeioAmbiente", "MEIO AMBIENTE", "EmDesenvolvimento", "EmDesenvolvimento", "EmDesenvolvimento")
     }
 }
