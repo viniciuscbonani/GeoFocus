@@ -458,10 +458,7 @@ Como próximos passos do projeto, a equipe pretende ampliar o número de pergunt
 9 | Estar a fase 3 | o Jogador deve tentar responder a pergunta recebida | O jogador ira receber um feedback dependendo de sua resposta
 10 | Tela de feedback da fase 3 | O jogador deve clicar no voltar | Ele deve voltar a tela de fases pois acabou a fase
 11 | Na tela de feedbacks | O jogador deve receber uma tela de parábens por ter concluido | Ele deve ser redirecionado ao menu fases 
-12 | Na tela de fases | O jogador dele clicar na matéria espaço urbano | O jogador deve ser redirecionado a matéria espaço urbano
-13 | Na matéria espaço urbano | O jogador terá que responder a uma pergunta de um quiz | O jogador irá receber um feedback positivo ou negativo após a resposta
-14 | Após feedback da fase 2 | Ele receberá 2 opções, sendo elas voltar e continuar | Ele poderá clicar em ambas sendo ou redirecionado a escolha de fases ou a novos desafios
-15 | Finalizar todas as questões | O jogador após finalizar suas questões deve clicar no botão "Voltar ao início" | Após o clique, ele deve voltar a tela de início
+12 | Finalizar todas as questões da matéria escolhida | O jogador após finalizar suas questões deve clicar no botão "Voltar" | Após o clique, ele deve voltar a tela de seleção de matéria
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
