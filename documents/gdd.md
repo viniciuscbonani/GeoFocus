@@ -88,7 +88,8 @@ A missão da GeoFocus é democratizar o acesso à educação em Geografia por me
 Por meio da GeoFocus, busca-se tornar a educação verdadeiramente acessível, promovendo a inclusão de pessoas com diferentes deficiências através da implementação da solução no maior número possível de instituições de ensino.
 
 **Valores:**
-A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidade. Por meio de uma abordagem centrada em cada etapa do aprendizado, desenvolvemos um game educativo concebido desde sua origem para atender às necessidades do nosso público-alvo. A plataforma oferece recursos personalizados que favorecem a autonomia e a aprendizagem, garantindo que estudantes com deficiências tenham acesso real, digno e significativo para uma educação de qualidade e divertida.
+Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e aprendizado. Fatores que representam perfeitamente nosso desejo de implementar de forma divertida a acessibilidade adequada na vida acadêmica do nosso público alvo.
+
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
