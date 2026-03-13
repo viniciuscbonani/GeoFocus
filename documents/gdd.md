@@ -301,24 +301,42 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 
 
 O jogo é estruturado em diferentes atividades educacionais relacionadas à Geografia, organizadas por temas. A navegação ocorre de forma simples e linear, começando pela tela inicial do jogo. Nessa tela, o jogador pode iniciar a experiência selecionando a opção “Jogar” ou acessar o menu de configurações, onde é possível ajustar parâmetros de acessibilidade, como o tempo de permanência do olhar, contraste visual e volume do feedback sonoro.
+
 Ao selecionar a opção “Jogar”, o sistema direciona o jogador para o menu principal de conteúdos. Nessa tela, são apresentados ícones que representam os diferentes temas disponíveis no jogo, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Cada ícone corresponde a um conjunto de fases relacionadas ao conteúdo selecionado.
+
 Ao escolher um dos temas, o jogador é direcionado para a tela de seleção de fases, onde são exibidas as atividades disponíveis dentro daquele conteúdo. Cada fase apresenta um tipo específico de desafio educacional, como quizzes, identificação de elementos geográficos no mapa ou atividades de associação espacial. Durante as atividades, o jogador recebe feedback imediato sobre suas ações e pode tentar novamente em caso de erro. A progressão ocorre à medida que o jogador conclui corretamente as atividades propostas, permitindo avançar para novos desafios relacionados ao conteúdo estudado.
+
 Toda a estrutura do jogo foi desenvolvida para ser simples, previsível e acessível, utilizando poucos elementos por tela, ícones grandes e alto contraste visual, facilitando a interação para usuários que utilizam o rastreamento ocular como principal forma de controle.
-Regras do Jogo
-Jogo 1 – Geografia Física Mundial (Mapas Interativos)
+
+**Regras do Jogo:**
+
+**Jogo 1 – Geografia Física Mundial (Mapas Interativos)**
+
 Este jogo tem como objetivo promover a compreensão da organização espacial dos climas e biomas mundiais, incentivando o jogador a reconhecer a relação entre clima, vegetação e localização geográfica. A atividade ocorre em um mapa-múndi simplificado, desenvolvido com alto contraste e poucos elementos visuais para facilitar a interação por meio do rastreamento ocular. Durante cada fase, uma região específica do mapa é destacada e o jogador deve identificar corretamente o clima ou o bioma correspondente à área apresentada.
 A interação ocorre exclusivamente por meio do eyetracker. O jogador seleciona uma das alternativas exibidas na tela fixando o olhar sobre a opção desejada durante um curto período de tempo configurável. A interface apresenta no máximo quatro alternativas por tela, com textos curtos e ícones grandes, garantindo clareza visual e acessibilidade. Após a seleção da resposta, o sistema apresenta feedback imediato, informando se a resposta está correta ou incorreta.
+
 Caso o jogador selecione uma alternativa incorreta, o sistema indica o erro e permite uma nova tentativa na mesma pergunta. O jogo somente avança para a próxima pergunta quando o jogador selecionar a resposta correta, garantindo que o conteúdo seja compreendido antes da progressão. Dessa forma, a dinâmica prioriza o aprendizado contínuo, evitando penalizações ou bloqueios na progressão.
+
 O sistema apresenta feedback visual contrastante e confirmação sonora para indicar acertos ou erros, além de destacar visualmente o elemento selecionado. A interface foi projetada seguindo princípios de acessibilidade, com alto contraste entre fundo e elementos interativos, possibilidade de ajuste de cores, elementos ampliados e tempo de permanência do olhar ajustável. Ao concluir todas as perguntas da fase, o jogador avança automaticamente para o próximo conjunto de desafios relacionados aos mapas temáticos.
-Jogo 2 – Geopolítica Mundial (Quiz Educacional)
+
+**Jogo 2 – Geopolítica Mundial (Quiz Educacional)**
+
 Este jogo consiste em um quiz educacional de múltipla escolha voltado para o aprendizado de temas relacionados à geopolítica mundial. O objetivo principal é responder corretamente às perguntas apresentadas na tela utilizando exclusivamente o rastreamento ocular como forma de interação. As perguntas abordam conteúdos como organizações internacionais, blocos econômicos, conflitos geopolíticos e relações entre países.
+
 Durante a fase, uma pergunta é exibida no centro da tela, acompanhada de quatro alternativas posicionadas abaixo. O jogador seleciona a resposta fixando o olhar sobre a alternativa desejada por alguns segundos, e a escolha é automaticamente confirmada pelo sistema. Após a seleção, o jogo informa imediatamente se a resposta está correta ou incorreta.
+
 Caso o jogador escolha uma alternativa incorreta, o sistema indica o erro e mantém a mesma pergunta na tela para uma nova tentativa. O jogo somente prossegue para a próxima pergunta quando a resposta correta for selecionada. Essa dinâmica garante que o jogador compreenda o conteúdo antes de avançar, reforçando o aprendizado ao longo da experiência.
+
 A interface foi projetada com foco em acessibilidade, utilizando interação exclusivamente por eyetracker, seleção por permanência do olhar, botões grandes e alto contraste visual. A estrutura das telas mantém poucos elementos visuais para evitar sobrecarga cognitiva e facilitar a navegação. O sistema também apresenta feedback visual e sonoro imediato para indicar o resultado das respostas. Ao concluir todas as perguntas da fase, o jogador finaliza o desafio e avança para novas perguntas ou novos temas de geopolítica.
-Jogo 3 – Associação Geográfica no Mapa (Arrastar com o Olhar)
+
+**Jogo 3 – Associação Geográfica no Mapa (Arrastar com o Olhar)**
+
 Este jogo tem como objetivo desenvolver a compreensão da localização geográfica de países, regiões ou outros elementos do espaço geográfico por meio de uma atividade de associação espacial. A proposta consiste em apresentar ao jogador um mapa simplificado no qual diferentes elementos geográficos devem ser posicionados corretamente. A atividade busca estimular o reconhecimento espacial e a relação entre nomes e posições no mapa, promovendo aprendizado de forma interativa e acessível.
+
 Durante a fase, o mapa é exibido no centro da tela e os elementos que devem ser posicionados aparecem em áreas laterais ou em caixas específicas. Esses elementos podem representar, por exemplo, nomes de países, regiões, capitais ou biomas. O jogador seleciona um desses elementos utilizando o rastreamento ocular e, em seguida, direciona o olhar até a área correspondente do mapa para posicioná-lo. O movimento do olhar funciona como um mecanismo de arrastar e soltar, permitindo que o elemento seja deslocado até o local correto.
+
 Após o posicionamento do elemento, o sistema verifica automaticamente se a localização está correta. Caso o jogador posicione o elemento de forma incorreta, o sistema apresenta um feedback visual e sonoro indicando o erro e permite uma nova tentativa com o mesmo elemento. A fase só avança para o próximo item quando o jogador posiciona corretamente o elemento atual, garantindo que o conteúdo seja compreendido antes da continuidade da atividade.
+
 A interface segue os princípios de acessibilidade adotados em todo o projeto, utilizando alto contraste entre mapa e elementos interativos, ícones ampliados e poucos elementos visuais por tela. A interação ocorre exclusivamente por meio do eyetracker, com seleção por permanência do olhar e movimentação guiada pelo direcionamento visual. Ao posicionar corretamente todos os elementos propostos, o jogador conclui a fase e avança para novos desafios, que podem apresentar maior quantidade de elementos ou regiões mais específicas do mapa.
 
   
@@ -327,27 +345,49 @@ A interface segue os princípios de acessibilidade adotados em todo o projeto, u
 
 O jogo utiliza exclusivamente o rastreamento ocular (eyetracker) como forma de controle e interação. Todas as ações são realizadas por meio da fixação do olhar sobre elementos interativos da interface. A seleção ocorre quando o jogador mantém o olhar fixo sobre um botão, ícone ou elemento interativo por um tempo pré-configurado (tempo de dwell), definido nas configurações do sistema.
 O sistema foi projetado para ter navegação simples, estrutura linear e poucos elementos por tela, reduzindo a fadiga visual e a carga cognitiva. A interface apresenta ícones grandes, alto contraste entre fundo e elementos interativos e textos curtos, facilitando a leitura e a identificação dos comandos.
-Estrutura geral de navegação
+
+**Estrutura geral de navegação**
+
 O fluxo principal do jogo segue a seguinte sequência: Tela Inicial → Tela Jogar → Menu de Ícones (temas) → Tela de Fases → Execução do Jogo.
+
 Na Tela Inicial, o jogador visualiza o botão “Jogar” e o botão de “Configurações”. Ao fixar o olhar sobre “Jogar”, o sistema direciona automaticamente para o menu de ícones temáticos. Caso o jogador selecione “Configurações”, é aberto um menu simples onde é possível ajustar  o volume do feedback sonoro.
+
 Após selecionar “Jogar”, o jogador é direcionado para o Menu de Ícones, que representa o menu principal de conteúdos. Nessa tela são exibidos ícones grandes e contrastantes representando as áreas temáticas do jogo, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Ao fixar o olhar sobre um dos ícones, o sistema abre a tela de fases correspondente àquele tema. O jogador também pode retornar à tela inicial por meio do botão “Voltar”.
+
 Na Tela de Fases, cada tema possui fases organizadas em ordem progressiva de dificuldade. As fases disponíveis aparecem como botões interativos. Ao fixar o olhar sobre uma fase, o sistema inicia automaticamente o jogo correspondente. Também é possível retornar ao menu de ícones por meio do botão “Voltar”.
-Mecânicas durante o Quiz (Jogo de Geopolítica)
+
+**Mecânicas durante o Quiz (Jogo de Geopolítica)**
+
 Nas fases de quiz, uma pergunta é apresentada no centro da tela, acompanhada de até quatro alternativas posicionadas abaixo. O jogador seleciona a resposta fixando o olhar sobre a alternativa desejada pelo tempo configurado. Após a seleção, o sistema confirma automaticamente a resposta e apresenta feedback imediato.
+
 Caso o jogador selecione uma alternativa incorreta, o sistema indica o erro e mantém a mesma pergunta na tela para uma nova tentativa. A fase só avança para a próxima pergunta quando o jogador seleciona a resposta correta. Essa dinâmica garante que o conteúdo seja compreendido antes da progressão.
+
 O feedback é apresentado por meio de sinalização visual simples e confirmação sonora. Após a resposta correta, a próxima pergunta é exibida automaticamente até que todas as perguntas da fase sejam concluídas.
-Mecânicas durante o jogo de Mapas Interativos (Geografia Física)
+
+**Mecânicas durante o jogo de Mapas Interativos (Geografia Física)**
+
 Nas fases de mapas, uma região específica do mapa-múndi simplificado é apresentada em destaque. O jogador deve identificar corretamente o clima ou bioma correspondente à região indicada. As alternativas aparecem na tela e o jogador seleciona a resposta fixando o olhar sobre a opção desejada.
+
 Após a seleção, o sistema valida a resposta e apresenta feedback imediato. Caso a alternativa esteja incorreta, o sistema indica o erro e permite uma nova tentativa na mesma pergunta. A fase avança somente quando o jogador identifica corretamente o elemento correspondente à região apresentada.
+
 Essa mecânica estimula a associação entre localização geográfica, clima e vegetação, utilizando um mapa simplificado com alto contraste e poucos elementos visuais para facilitar a leitura espacial.
-Mecânicas durante o jogo de Associação no Mapa
+
+**Mecânicas durante o jogo de Associação no Mapa**
+
 No jogo de associação geográfica, o mapa é apresentado no centro da tela e os elementos que devem ser posicionados aparecem em áreas laterais. Esses elementos podem representar países, regiões, capitais ou outros elementos geográficos.
+
 O jogador seleciona um elemento utilizando a fixação do olhar e, em seguida, direciona o olhar até a área correspondente do mapa. O movimento do olhar funciona como uma ação de arrastar e soltar, permitindo posicionar o elemento no local correto.
+
 Após o posicionamento, o sistema verifica automaticamente se a localização está correta. Caso o elemento seja colocado no local errado, o sistema apresenta feedback visual e sonoro indicando o erro e permite uma nova tentativa com o mesmo elemento. A atividade prossegue somente quando o posicionamento correto é realizado.
-Comando principal do sistema
+
+**Comando principal do sistema**
+
 O único comando do jogo é a fixação do olhar. Não há combinações de comandos simultâneos, botões físicos ou gestos adicionais. Essa decisão foi tomada para garantir simplicidade, acessibilidade e menor esforço visual para o jogador.
-Regras de interação e acessibilidade
+
+**Regras de interação e acessibilidade**
+
 A interface apresenta alto contraste, ícones ampliados e textos objetivos. O tempo de permanência do olhar pode ser ajustado conforme a necessidade do usuário. O sistema oferece feedback visual e sonoro imediato para todas as ações, garantindo confirmação clara da interação.
+
 A navegação foi projetada para ser linear e previsível, sem menus complexos ou múltiplos caminhos simultâneos, favorecendo a autonomia do jogador e reduzindo a sobrecarga cognitiva durante a interação.
 
 
@@ -415,7 +455,7 @@ Dificuldades Encontradas:
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
-Durante a Sprint 3 foi desenvolvida uma versão intermediária do jogo Geo Focus, focada principalmente na implementação das mecânicas principais das atividades e na expansão do conteúdo visual do jogo. Nessa etapa, a equipe trabalhou na estrutura do sistema de quiz e na criação de novos mapas que serão utilizados nas fases interativas do jogo.
+Durante a Sprint 3, foi desenvolvida uma versão intermediária do jogo Geo Focus, focada principalmente na implementação das mecânicas principais das atividades e na expansão do conteúdo visual. Nessa etapa, a equipe trabalhou na estrutura do sistema de quiz e na criação de novos mapas que serão utilizados nas fases interativas do jogo.
 Uma das principais entregas desta sprint foi a implementação da estrutura base do quiz. Foi desenvolvido o sistema que apresenta perguntas ao jogador, exibe as alternativas de resposta e verifica automaticamente se a resposta selecionada está correta ou incorreta. Esse sistema também permite apresentar feedback visual imediato após cada tentativa. Caso o jogador selecione uma alternativa incorreta, a pergunta permanece ativa até que a resposta correta seja escolhida, garantindo que o conteúdo seja compreendido antes da progressão.
 <img src="../assets/exemplos-quiz.png">
 
