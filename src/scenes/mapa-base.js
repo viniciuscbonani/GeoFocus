@@ -83,7 +83,7 @@ class BaseMapa extends Phaser.Scene {
         // Botão de Voltar ao menu
         this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuFases1')
+            this.scene.start('MenuMaterias1')
         })
 
         // Botão de próxima fase

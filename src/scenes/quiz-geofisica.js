@@ -50,7 +50,7 @@ class QuizGeoFisica2 extends BaseQuiz {
                 [700,180],
                 [700,180]
             ],
-            "QuizGeoFisica3"
+            "CenaCerrado"
         );
     }
 }
@@ -139,7 +139,7 @@ class QuizGeoFisica5 extends BaseQuiz {
                 [700,170],
                 [700,220]
             ],
-            "QuizGeoFisica6"
+            "menuGeoFisica"
         )
     }
 }
