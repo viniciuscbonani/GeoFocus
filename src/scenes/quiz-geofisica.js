@@ -1,5 +1,14 @@
+/**
+ * @class QuizGeoFisica1
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geofísica, pergunta 1: Clima equatorial apresenta...
+ */
 class QuizGeoFisica1 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 1 de Geofísica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
             "QuizGeoFisica1",
@@ -26,9 +35,17 @@ class QuizGeoFisica1 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeoFisica2
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geofísica, pergunta 2: Desertos são comuns em áreas de...
+ */
 class QuizGeoFisica2 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 2 de Geofísica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeoFisica2",
@@ -55,9 +72,17 @@ class QuizGeoFisica2 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeoFisica3
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geofísica, pergunta 3: Correntes marítimas frias podem...
+ */
 class QuizGeoFisica3 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Geofísica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeoFisica3",
@@ -84,9 +109,17 @@ class QuizGeoFisica3 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeoFisica4
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geofísica, pergunta 4: A formação dos biomas depende principalmente de...
+ */
 class QuizGeoFisica4 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 4 de Geofísica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeoFisica4",
@@ -114,9 +147,17 @@ class QuizGeoFisica4 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeoFisica5
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geofísica, pergunta 5: Chuvas orográficas ocorrem quando...
+ */
 class QuizGeoFisica5 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 5 de Geofísica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeoFisica5",
@@ -144,9 +185,17 @@ class QuizGeoFisica5 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeoFisica6
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geofísica, pergunta 6: Multipolaridade indica...
+ */
 class QuizGeoFisica6 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 6 de Geofísica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeoFisica6",

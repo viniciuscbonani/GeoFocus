@@ -1,5 +1,14 @@
+/**
+ * @class QuizIndustria1
+ * @extends BaseQuiz
+ * @description Cena do quiz de Indústria, pergunta 1: A desconcentração industrial ocorre quando...
+ */
 class QuizIndustria1 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 1 de Indústria com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
             "QuizIndustria1",
@@ -26,9 +35,17 @@ class QuizIndustria1 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizIndustria2
+ * @extends BaseQuiz
+ * @description Cena do quiz de Indústria, pergunta 2: Sanções econômicas são...
+ */
 class QuizIndustria2 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 2 de Indústria com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizIndustria2",
@@ -55,9 +72,17 @@ class QuizIndustria2 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizIndustria3
+ * @extends BaseQuiz
+ * @description Cena do quiz de Indústria, pergunta 3: A monocultura pode causar...
+ */
 class QuizIndustria3 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Indústria com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizIndustria3",
@@ -84,9 +109,17 @@ class QuizIndustria3 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizIndustria4
+ * @extends BaseQuiz
+ * @description Cena do quiz de Indústria, pergunta 4: A biodiversidade é importante porque...
+ */
 class QuizIndustria4 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 4 de Indústria com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizIndustria4",
@@ -114,9 +147,17 @@ class QuizIndustria4 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizIndustria5
+ * @extends BaseQuiz
+ * @description Cena do quiz de Indústria, pergunta 5: Mudanças climáticas intensificam...
+ */
 class QuizIndustria5 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 5 de Indústria com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizIndustria5",
@@ -144,9 +185,17 @@ class QuizIndustria5 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizIndustria6
+ * @extends BaseQuiz
+ * @description Cena do quiz de Indústria, pergunta 6: Multipolaridade indica...
+ */
 class QuizIndustria6 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 6 de Indústria com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizIndustria6",

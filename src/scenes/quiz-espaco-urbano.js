@@ -1,5 +1,14 @@
+/**
+ * @class QuizEspacoUrbano1
+ * @extends BaseQuiz
+ * @description Cena do quiz de Espaço Urbano, pergunta 1: Mobilidade sustentável prioriza...
+ */
 class QuizEspacoUrbano1 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 1 de Espaço Urbano com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
             "QuizEspacoUrbano1",
@@ -26,9 +35,17 @@ class QuizEspacoUrbano1 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizEspacoUrbano2
+ * @extends BaseQuiz
+ * @description Cena do quiz de Espaço Urbano, pergunta 2: Sanções econômicas são...
+ */
 class QuizEspacoUrbano2 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 2 de Espaço Urbano com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizEspacoUrbano2",
@@ -55,9 +72,17 @@ class QuizEspacoUrbano2 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizEspacoUrbano3
+ * @extends BaseQuiz
+ * @description Cena do quiz de Espaço Urbano, pergunta 3: A monocultura pode causar...
+ */
 class QuizEspacoUrbano3 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Espaço Urbano com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizEspacoUrbano3",
@@ -84,9 +109,17 @@ class QuizEspacoUrbano3 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizEspacoUrbano4
+ * @extends BaseQuiz
+ * @description Cena do quiz de Espaço Urbano, pergunta 4: A biodiversidade é importante porque...
+ */
 class QuizEspacoUrbano4 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 4 de Espaço Urbano com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizEspacoUrbano4",
@@ -114,9 +147,17 @@ class QuizEspacoUrbano4 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizEspacoUrbano5
+ * @extends BaseQuiz
+ * @description Cena do quiz de Espaço Urbano, pergunta 5: Mudanças climáticas intensificam...
+ */
 class QuizEspacoUrbano5 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 5 de Espaço Urbano com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizEspacoUrbano5",
@@ -144,9 +185,17 @@ class QuizEspacoUrbano5 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizEspacoUrbano6
+ * @extends BaseQuiz
+ * @description Cena do quiz de Espaço Urbano, pergunta 6: Multipolaridade indica...
+ */
 class QuizEspacoUrbano6 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 6 de Espaço Urbano com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizEspacoUrbano6",

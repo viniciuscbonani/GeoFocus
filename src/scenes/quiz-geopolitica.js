@@ -1,5 +1,14 @@
+/**
+ * @class QuizGeopolitica1
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geopolítica, pergunta 1: Quais eram os dois países mais envolvidos na Guerra Fria?
+ */
 class QuizGeopolitica1 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 1 de Geopolítica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
             "QuizGeopolitica1",
@@ -26,9 +35,17 @@ class QuizGeopolitica1 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeopolitica2
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geopolítica, pergunta 2: Sanções econômicas são...
+ */
 class QuizGeopolitica2 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 2 de Geopolítica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeopolitica2",
@@ -55,9 +72,17 @@ class QuizGeopolitica2 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeopolitica3
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geopolítica, pergunta 3: A monocultura pode causar...
+ */
 class QuizGeopolitica3 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Geopolítica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeopolitica3",
@@ -84,9 +109,17 @@ class QuizGeopolitica3 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeopolitica4
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geopolítica, pergunta 4: A biodiversidade é importante porque...
+ */
 class QuizGeopolitica4 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 4 de Geopolítica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeopolitica4",
@@ -114,9 +147,17 @@ class QuizGeopolitica4 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeopolitica5
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geopolítica, pergunta 5: Mudanças climáticas intensificam...
+ */
 class QuizGeopolitica5 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 5 de Geopolítica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeopolitica5",
@@ -144,9 +185,17 @@ class QuizGeopolitica5 extends BaseQuiz {
     }
 }
 
-
+/**
+ * @class QuizGeopolitica6
+ * @extends BaseQuiz
+ * @description Cena do quiz de Geopolítica, pergunta 6: Multipolaridade indica...
+ */
 class QuizGeopolitica6 extends BaseQuiz {
 
+    /**
+     * @constructor
+     * @description Inicializa o quiz 6 de Geopolítica com pergunta e respostas específicas.
+     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
             "QuizGeopolitica6",
