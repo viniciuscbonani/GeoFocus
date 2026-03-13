@@ -438,14 +438,20 @@ Como próximos passos do projeto, a equipe pretende ampliar o número de pergunt
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
 1 | Entrar no link | o jogo deve iniciar na tela de início |  Após clicar no link o jogo deve iniciar na tela inicial
-2 | Clique no botão jogar | o jogo deve mudar de tela após o click no jogar | Ele deve ir para uma tela de fases de 1 a 6
-3 | Estar na tela de fases |  O jogador deve clicar em algum botão de fase | Após o clique o jogador deve ser redirecionado a tela de sua designada fase
-4 | Na fase 1 | O jogador tem uma pergunta e um mapa, onde ele deve responder a pergunta olhando para a região correta utilizando o eye tracker | O jogador receberá um *feedback* positivo ou negativo sobre sua resposta
-5 | Após o *feedback* |  O jogador tem um botão de voltar ou ir para próxima fase na tela | O jogador após clicar no voltar, deve ser levado para a tela de escolha de fases, ou clicar em próximo e ir para próxima fase
-6 | Na tela de fases | O jogador dele clicar na fase 2 | O jogador deve ser redirecionado para a fase 2
-7 | Na fase 2 | O jogador terá que responder a uma pergunta de um quiz | O jogador irá receber um feedback positivo ou negativo após a resposta
-8 | Após feedback da fase 2 | Ele receberá 2 opções, sendo elas voltar e continuar | Ele poderá clicar em ambas sendo ou redirecionado a escolha de fases ou a novos desafios
-9 | Finalizar todas as questões | O jogador após finalizar suas questões deve clicar no botão "Voltar ao início" | Após o clique, ele deve voltar a tela de início
+2 | Clique no botão jogar | o jogo deve mudar de tela após o click no jogar | Ele deve ir para uma tela de escolha de matérias
+3 | Estar na tela de escolha de matérias | Seleção de fases realizada pelo jogador | Ir para a tela de fases da matéria escolhida
+4 | Na tela de fases da determinada matéria | O jogador deve escolher entre uma das 3 fases possíveis | O jogador deve entrar na determinada fase escolhida
+5 | Na tela da fase escolhida | Ele deve tentar responder a pergunta recebida | Dependendo de sua resposta, o jogador ira receber um *feedback* positivo ou negativo sobre sua resposta
+6 | Ter respondido a pergunta 1 da fase escolhida | O jogador deve clicar o botão *Next* | O jogador deve ser redirecionado a próxima fase 
+7 | Estar na fase 2 da matéria | O jogador deve responder a pergunta corretamente | Ele vai receber o *feedback* positivo ou negativo
+8 | Receber o feedback | Ele deve clickar no botão *Next* | Ele deve ser redirecionado a fase 3 da matéria
+9 | Estar a fase 3 | o Jogador deve tentar responder a pergunta recebida | O jogador ira receber um feedback dependendo de sua resposta
+10 | Tela de feedback da fase 3 | O jogador deve clicar no voltar | Ele deve voltar a tela de fases pois acabou a fase
+11 | Na tela de feedbacks | O jogador deve receber uma tela de parábens por ter concluido | Ele deve ser redirecionado ao menu fases 
+12 | Na tela de fases | O jogador dele clicar na matéria espaço urbano | O jogador deve ser redirecionado a matéria espaço urbano
+13 | Na matéria espaço urbano | O jogador terá que responder a uma pergunta de um quiz | O jogador irá receber um feedback positivo ou negativo após a resposta
+14 | Após feedback da fase 2 | Ele receberá 2 opções, sendo elas voltar e continuar | Ele poderá clicar em ambas sendo ou redirecionado a escolha de fases ou a novos desafios
+15 | Finalizar todas as questões | O jogador após finalizar suas questões deve clicar no botão "Voltar ao início" | Após o clique, ele deve voltar a tela de início
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
