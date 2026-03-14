@@ -310,19 +310,27 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-<img src="../assets/diagrama-de-fases.png">
+**Imagem representativa do diagrama de cenas:**
+<img src="../assets/diagrama-de-cenas.png">
 
-**Menu principal:** A tela inicial apresenta botões interativos para jogar, que leva à seleção de fases, resultados, para visualização do desempenho, e configurações, onde se encontram os ajustes do jogo, além das opções de lupa para acessibilidade visual e controle de som;
+**Versão simpificada do diagrama:**
+<img src="../assets/diagrama-simples.png">
 
-**Menu de seleção de fases:** Composto por botões grandes para maior acessibilidade, apresenta as fases numeradas e a opção de lupa. Ao selecionar uma fase, o jogador é direcionado para a respectiva etapa do jogo;
+**Menu principal:** O menu principal possui botões interativos como *Jogar*, que leva a seleção de fases; *Resultados*, para ver seu desempenho; e *Configurações*, onde encontram-se os ajustes, e também a lupa, que configura a interface para maior acessibilidade visual, e o som, que configura o áudio do jogo.
 
-**Fase do mapa:** Nesta cena, o jogador interage com um mapa, respondendo às perguntas ao selecionar a região correspondente, com a opção de lupa para ampliar o mapa e seus elementos quando necessário;
+**Menu de seleção de metérias:** Este menu, divididas em duas telas, contém a lupa e seis botões grandes com um ícone e um texto abaixo cada, que corresponde a uma das matérias. Ao clicar em um dos botões, o jogador é direcionado ao menu de seleção de fases correspondente à matéria escolhida.
 
-**Fase do quiz:** Nessa cena, o jogador responde às perguntas clicando no botão da resposta. A acessibilidade aqui está nas 4 possíveis respostas com textos pequenos e de alto contraste;
+**Menu de seleção de níveis:** O menu de Seleção de níveis é formado por botões grandes, para maior acessibilidade, com as fases numeradas e lupa. Ao clicar em um dos botões, o jogador é direciado para a respectiva fase.
 
-**Cena "incorreto":** A cena é um feedback visual e opcionalmente sonoro para indicar o erro de uma questão. A cena tem um grande elemento visual na tela, para deixar explícito ao jogador o erro em um grande tamanho, evidenciando ainda mais a acessibilidade;
+**Fase do quiz:** Nesta cena, o jogador responde às perguntas clicando no botão da resposta. A acessibilidade aqui está nas 4 possíveis respostas com textos grandes e de alto contraste.
+
+**Fase do mapa:** Nesta cena, o jogador responde às perguntas clicando na região respectiva no mapa. A presença da lupa aqui é essecial para uma possível necessidade de ampliação do mapa e da figura.
+
+**Cena "incorreto":** A cena é um feedback visual e opcionalmente sonoro para indicar o erro de uma questão. A cena tem um grande elemento visual na tela, para deixar explícito ao jogador o erro em um grande tamanho, evidenciando ainda mais a acessibilidade.
 
 **Cena "correto":** A cena é um feedback visual e opcionalmente sonoro para indicar o acerto de uma questão. A cena tem um grande elemento deixando evidente o acerto do jogador, para a fácil visualização do jogador, visando a maior acessibilidade do jogo.
+
+**Tela de resultados:** Quando o jogador finalizar as três fases de um nível, ele será direcionado para esta tela. Nela, é mostrada a pontuação, representada por estrelas, que o usuário atingiu. A quantidade de estrelas mostradas corresponde ao número de questões acertadas no nível. Ao sair da tela, o jogo será redirecionado para a tela de seleção de níveis da matéria correspondente às fases jogadas.
 
 ## 3.6. Regras do jogo (sprint 3)
 
