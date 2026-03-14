@@ -62,7 +62,7 @@ Em relação aos produtos substitutos, existem alternativas como plataformas edu
 
 Por fim, a rivalidade entre concorrentes é relativamente baixa, pois o nicho de jogos educacionais acessíveis com uso de eye tracker para o Ensino Médio ainda é pouco explorado. Embora existam concorrentes indiretos, como EdTechs e softwares de acessibilidade, há poucos players oferecendo uma proposta semelhante de forma integrada. Em síntese, a rivalidade entre concorrentes é **baixa a média**.
 
-
+Referências na seção 7.
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
@@ -566,14 +566,12 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 *Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
 
 # <a name="c7"></a>7. Referências (sprint 5)
+**Referências seção 1.1.1.1:**
+"The Five Forces:" https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+"Porter's Five Forces Explained and How to Use the Model" disponível em: https://www.investopedia.com/terms/p/porter.asp
 
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-
-INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
+"Porter's Five Forces Explained and How to Use the Model:" https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy
 
 # <a name="c8"></a>Anexos
 
