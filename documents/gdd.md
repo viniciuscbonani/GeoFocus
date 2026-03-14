@@ -312,6 +312,11 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 
 **Imagem representativa do diagrama de cenas:**
 <img src="../assets/diagrama-de-cenas.png">
+<img src="../assets/diagrama_pt1.png">
+<img src="../assets/diagrama_pt2.png">
+<img src="../assets/diagrama_pt3.png">
+<img src="../assets/diagrama_pt4.png">
+
 
 **Versão simpificada do diagrama:**
 <img src="../assets/diagrama-simples.png">
