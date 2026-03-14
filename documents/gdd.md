@@ -62,22 +62,23 @@ Em relação aos produtos substitutos, existem alternativas como plataformas edu
 
 Por fim, a rivalidade entre concorrentes é relativamente baixa, pois o nicho de jogos educacionais acessíveis com uso de eye tracker para o Ensino Médio ainda é pouco explorado. Embora existam concorrentes indiretos, como EdTechs e softwares de acessibilidade, há poucos players oferecendo uma proposta semelhante de forma integrada. Em síntese, a rivalidade entre concorrentes é **baixa a média**.
 
-
+Referências na seção 7.
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
 <img src="../assets/analiseswot.png">
 
-Como forças, temos a credibilidade da UNIFESP, uma renomada instituição pública de ensino superior e pesquisa que, como parceira, fornece feedbacks do projeto com frequência.
+A análise SWOT do projeto GeoFocus permite compreender de forma estruturada os fatores internos e externos que podem influenciar seu desenvolvimento e sua viabilidade. A partir dessa análise, é possível identificar elementos estratégicos que fortalecem a proposta do jogo, bem como limitações e riscos que precisam ser considerados ao longo do processo de desenvolvimento.
 
-Além disso, a GeoFocus é o primeiro game de geografia pensado, desde sua concepção, para usuários de eye tracker. Por esse motivo, convém ressaltar também como força, os ícones e ferramentas 100% personalizados para o público-alvo.
-Dentre nossas fraquezas, destacam-se a limitação orçamentária do projeto e a dependência da validação dos orientadores e do parceiro para a continuidade de sua execução.
+Entre as forças do projeto, destaca-se a parceria com a UNIFESP, uma instituição pública de ensino superior amplamente reconhecida por sua produção acadêmica e científica. Essa colaboração contribui diretamente para a legitimidade do projeto, ao mesmo tempo em que possibilita a obtenção de feedbacks técnicos frequentes durante o desenvolvimento. Esse acompanhamento fortalece a qualidade da proposta e aumenta as chances de alinhamento entre os objetivos educacionais do jogo e as demandas reais de seu público-alvo. Além disso, o GeoFocus apresenta um diferencial relevante ao ser concebido desde o início para usuários que utilizam eye tracker como principal forma de interação. Essa característica evidencia um posicionamento inovador dentro do campo dos jogos educacionais, uma vez que grande parte das plataformas digitais ainda não é projetada considerando esse tipo específico de tecnologia assistiva. A personalização completa dos ícones, ferramentas e elementos da interface para esse público também reforça a adequação do jogo às necessidades de acessibilidade e usabilidade.
 
-No que diz respeito à fatores externos potencialmente favoráveis à GeoFocus, destaca-se o crescimento do ensino híbrido e remoto, incluindo o uso de tecnologias assistivas. Evidenciam-se, também, políticas públicas de inclusão e iniciativas institucionais voltadas à ampliação da acessibilidade, as quais se alinham diretamente aos objetivos do nosso *game*.
+No que se refere às fraquezas, observa-se que o projeto enfrenta limitações orçamentárias que podem restringir a expansão de suas funcionalidades ou a incorporação de tecnologias adicionais ao longo do desenvolvimento. Como se trata de um projeto acadêmico em fase inicial, os recursos disponíveis são limitados, o que exige uma priorização cuidadosa das etapas de implementação. Além disso, a continuidade do projeto depende em grande medida da validação dos orientadores e da instituição parceira. Embora essa validação seja fundamental para garantir qualidade e alinhamento acadêmico, ela também pode tornar o processo decisório mais dependente de avaliações externas, o que pode impactar o ritmo de desenvolvimento e a autonomia da equipe.
 
-Para finalizar, algumas ameaças externas que se destacam são a dificuldade de implementação do projeto em instituições que não priorizam a inclusão e a acessibilidade. Ademais, o risco de falta de financiamento público ou de descontinuidade de políticas públicas é elevado.
+Em relação às oportunidades externas, o contexto educacional contemporâneo apresenta condições favoráveis para iniciativas como o GeoFocus. O crescimento do ensino híbrido e remoto, intensificado nos últimos anos, ampliou a demanda por ferramentas digitais que apoiem o processo de aprendizagem de forma interativa. Nesse cenário, jogos educacionais e recursos digitais que integrem conteúdo pedagógico com interatividade tendem a ganhar maior relevância. Paralelamente, políticas públicas voltadas à inclusão e à acessibilidade, bem como iniciativas institucionais de promoção de tecnologias assistivas no ambiente educacional, criam um ambiente propício para a adoção de soluções que busquem ampliar o acesso ao conteúdo escolar para estudantes com diferentes necessidades.
 
+Por outro lado, também existem ameaças externas que podem impactar o potencial de implementação e disseminação do projeto. Um dos principais desafios é a possibilidade de resistência ou dificuldade de adoção em instituições educacionais que ainda não priorizam políticas de inclusão e acessibilidade em suas práticas pedagógicas. Além disso, projetos que dependem, direta ou indiretamente, de políticas públicas ou financiamento institucional podem sofrer impactos decorrentes de mudanças no cenário político ou na distribuição de recursos voltados à educação e à inovação. Dessa forma, a continuidade e expansão de iniciativas como o GeoFocus podem estar sujeitas a fatores externos que não estão diretamente sob o controle da equipe de desenvolvimento.
 
+De maneira geral, a análise SWOT indica que o projeto apresenta bases conceituais sólidas e um posicionamento inovador no campo da educação digital acessível. Entretanto, sua consolidação dependerá da capacidade de aproveitar as oportunidades existentes no cenário educacional contemporâneo, ao mesmo tempo em que busca mitigar limitações estruturais e possíveis barreiras institucionais.
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
 **Missão:**
@@ -87,7 +88,8 @@ A missão da GeoFocus é democratizar o acesso à educação em Geografia por me
 Por meio da GeoFocus, busca-se tornar a educação verdadeiramente acessível, promovendo a inclusão de pessoas com diferentes deficiências através da implementação da solução no maior número possível de instituições de ensino.
 
 **Valores:**
-A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidade. Por meio de uma abordagem centrada em cada etapa do aprendizado, desenvolvemos um game educativo concebido desde sua origem para atender às necessidades do nosso público-alvo. A plataforma oferece recursos personalizados que favorecem a autonomia e a aprendizagem, garantindo que estudantes com deficiências tenham acesso real, digno e significativo para uma educação de qualidade e divertida.
+Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e aprendizado. Fatores que representam perfeitamente nosso desejo de implementar de forma divertida a acessibilidade adequada na vida acadêmica do nosso público alvo.
+
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
@@ -120,6 +122,10 @@ A GeoFocus é guiada por um compromisso ético com a inclusão e a acessibilidad
 4 | O jogo deve apresentar conteúdos de Geografia de forma simplificada e interativa.
 5 | O jogo deve possuir menus apresentando no máximo 4 elementos interativos por tela, ícones grandes e navegação linear.
 6 | O jogo deve ter o nível adequado de dificuldade e complexidade para crianças do primeiro ano do ensino médio.
+7 | O jogo deve ter o Indicador visual de Dwell Time (Tempo de Fixação).
+8 | O jogo pode conter audiodescrição e narração do contexto, como feedback sonoro acompanhando o visual de resposta correta/incorreta.
+9 | O jogo deve oferecer um painel de desempenho e recompensas de acordo com o número de questões/fases completas corretamente.
+
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
@@ -164,13 +170,21 @@ Para a nossa “fase do mapa”, utilizamos como referência o *seterra.com* - u
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-O jogo não possuirá enredo/história. O motivo disso é o fato de que o game será educacional, com o objetivo de ensinar conteúdo do Ensino Médio para crianças com múltiplas deficiências (dando uma maior atenção a deficiências motoras e visuais). Com isso, o grupo chegou a conclusão de que histórias poderiam tirar o foco do aprendizado, além do modelo de jogo (quizzes) um gênero que não é facilmente adaptado a enredos complexos.
+O GeoFocus não possuirá um enredo ou história linear. Esta decisão de design fundamenta-se no caráter estritamente educacional do projeto, que visa o ensino de conteúdos de Geografia do Ensino Médio para crianças com múltiplas deficiências, com foco em limitações motoras e visuais.
+
+A opção pela ausência de uma narrativa complexa visa, principalmente, a redução da carga cognitiva extrínseca (Sweller, 1988). Como o público-alvo possui desafios sensoriais e motores acentuados, a introdução de elementos narrativos, diálogos extensos ou arcos dramáticos poderia atuar como um elemento processual distrator da tarefa principal (o aprendizado geográfico). No contexto de usuários que utilizam tecnologias de assistência como o eye-tracking, qualquer informação que não contribua diretamente para a construção de esquemas mentais sobre o conteúdo pode ser considerada um ruído que dificulta a compreensão e acelera a fadiga.
+
+Dessa forma, o design privilegia a clareza funcional e o feedback imediato. A estrutura de quizzes adotada favorece um modelo de gamificação direta e objetiva, que garante que o esforço cognitivo do estudante seja direcionado integralmente ao material didático, evitando elementos "cosméticos" ou narrativos desnecessários que poderiam prejudicar a acessibilidade cognitiva do jogo.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
 
-No jogo, o jogador não controla um personagem, devido a dificuldade de controlá-lo, visto que ele utilizaria um eye tracker, além disso utilizamos uma paleta de cores diversas, para evitar um equívoco nas compreensões das cores.
+O GeoFocus opta por uma estrutura de interação sem um personagem ou avatar controlável. Esta decisão de design é uma aplicação direta da redução da carga cognitiva extrínseca, visando eliminar camadas de interação que não contribuem diretamente para o objetivo pedagógico central.
+
+Ao invés de exigir que o usuário gerencie o movimento de um personagem — o que demandaria atenção extra para navegação e coordenação motora via eye-tracking — o jogo utiliza um sistema de navegação direta por botões e interfaces. Esta escolha garante que o esforço cognitivo do estudante seja aplicado exclusivamente na resolução dos desafios de Geografia.
+
+A substituição de um avatar por uma interface funcional reduz a complexidade processual da tarefa, minimizando a latência entre a intenção do usuário e a resposta do sistema. Dessa forma, o controle foca na precisão da seleção e na fluidez da transição entre os conteúdos, priorizando a economia de movimento e prevenindo a fadiga sensorial típica do uso prolongado de tecnologias assistivas.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
@@ -178,35 +192,52 @@ No jogo, o jogador não controla um personagem, devido a dificuldade de control�
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-Considerando as personagens do game, analise se estas estão alinhadas ao público-alvo do jogo (seção 1.3), e compare-as dentro da realidade da sociedade brasileira. Por fim, discorra sobre qual é o impacto esperado da escolha dessas personagens.
+Conforme estabelecido na seção 3.2.1, o GeoFocus prioriza uma interface funcional de seleção direta para otimizar a carga cognitiva. Por esse motivo, a representatividade no projeto não se manifesta através da customização visual de avatares, mas sim na simplicidade e no design centrado no usuário.
+
+A verdadeira representatividade do projeto reside no fato de sua concepção ser integralmente pautada nas necessidades de estudantes com múltiplas deficiências. Ao desenvolver uma plataforma cujas mecânicas de feedback, tempo de resposta e hierarquia visual são desenhadas especificamente para a acessibilidade, o projeto valida e reconhece a existência de um público que é historicamente excluído da indústria de jogos educativos.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
--Mapa-Múndi simplificado;
+No nosso projeto existem as telas essenciais para o funcionamento do jogo, que podem ser apresentadas detalhadamente e respectivamente no diagrama de cenas (seção 3.5). No entanto, evidenciamos abaixo como as locações principais possíveis no jogo:
 
--Mapas com alto contraste e poucos elementos, permitindo navegação por eyetracker;
+    - Tela inicial 
 
--Continentes: Américas, África, Europa, Ásia, Oceania e Antártida, exploráveis com foco em climas e biomas;
+    - Tela de configurações
 
--Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar) e mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias);
+    - Cena com a divisão de conteúdos
 
--Tela de associação;
+    - Cena das fases dentro de um conteúdo específico
 
--Atividade para relacionar região, clima e bioma;
+    - Mini-games (quizzes e mapas detalhados abaixo)
 
--Mapa político simplificado: Divisão por países e continentes com visual acessível;
+    - Tela de confirmação
 
--Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência;
+    - Tela com o feedback de correto ou incorreto
 
--Tela de perguntas e respostas;
+    - Cena que apresenta a quantidade de estrelas recebida na fase ou no conteúdo inteiro.
 
--Alternativas grandes, bem espaçadas e com feedback imediato.
+Como dito acima, é possível reconhecer dentro do nosso projeto completo, em alguns mini-games específicos, mapas que contam com alto contraste, contornos detalhados e poucos elementos visuais que não sobrecarreguem o jogador, permitindo navegação por eyetracker. Abaixo destacamos alguns desses mapas e o que contemplam.
+
+    - Continentes: Américas, África, Europa, Ásia, Oceania e Antártida.
+
+    - Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar).
+
+    - Mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias).
+
+    - Atividade que utiliza um mapa para relacionar as massas de ar que atuam no Brasil com sua posição expecífica.
+
+    - Mapa político simplificado: Divisão por países e continentes com visual acessível.
+
+    - Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência. Utilizados, principalmente, na disciplina geopolítica.
+
+Dentro dos quizzes, não há a implementação de imagens. Optamos por deixar a tela completamente visível no que diz respeito à acessibilidade devido a dificuldade de vários usuários do nosso público-alvo. Assim, padronizamos todas as questões de quiz por meio de recomendações das parceiras, como manter 4 alternativas, design simples e contraste entre os ícones. 
+    
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
-*Descreva como os personagens se movem no mundo criado e as relações entre as locações – como as áreas/fases são acessadas ou desbloqueadas, o que é necessário para serem acessadas etc. Utilize listas ou tabelas para organizar esta seção.*
+No jogo Geo Focus, não há movimentação de personagens dentro de um ambiente explorável. A navegação ocorre por meio da transição entre telas e menus organizados de forma hierárquica. Essa decisão foi tomada considerando a proposta educacional do projeto, que busca organizar os conteúdos de Geografia de maneira clara, estruturada e progressiva. Como o foco do jogo está na aprendizagem e na realização de atividades relacionadas aos conteúdos geográficos, optou-se por uma navegação baseada na seleção de menus e fases. Dessa forma, o jogador pode acessar diretamente os temas e desafios disponíveis, concentrando sua atenção nas atividades propostas e na compreensão dos conceitos apresentados, sem a necessidade de explorar um ambiente virtual ou controlar um personagem. A navegação do jogo inicia na tela inicial, onde o jogador pode selecionar a opção “Jogar” ou acessar o menu de configurações. Ao selecionar “Jogar”, o jogador é direcionado para o menu temático de conteúdos, que apresenta os principais eixos da Geografia abordados no jogo, como Geografia Física, Geopolítica, Espaço Agrário, Espaço Urbano, Indústria e Meio Ambiente. Cada um desses temas funciona como um ponto de acesso para um conjunto específico de fases relacionadas ao conteúdo escolhido. Após selecionar um dos temas, o jogador é direcionado para a tela de seleção de fases, onde são apresentadas as atividades disponíveis dentro daquele conteúdo. As fases são organizadas de forma progressiva e representadas por botões numerados. Ao selecionar uma fase, o sistema inicia automaticamente a atividade correspondente, que pode assumir diferentes formatos de jogo, como quizzes, jogos de memória ou atividades de associação em mapas. Essa estrutura de navegação foi planejada para organizar o conteúdo de forma lógica e facilitar a progressão do jogador dentro do jogo. A divisão por temas e fases permite que cada área da Geografia seja explorada por meio de diferentes desafios, contribuindo para uma experiência de aprendizagem mais organizada e compreensível.
 
 ### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
 
@@ -216,37 +247,43 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.4. Concept Art (sprint 2)
 
-Essa foto é as nossas primeiras ideias da interface do jogo desenvolvidas na primeira sprint:
+As concept arts do nosso projeto englobam não só rascunhos de lousa e ideias iniciais de telas antes mesmo de definirmos um tema principal, como também detalhes que fornecem mais acessibilidade ao nosso jogo, como as HUDs, ou os primeiros rascunhos de mapa desenvolvidos baseado nos contrastes entre cores e etc. Todas essas versões foram pensadas antes da versão final, ou seja, ainda melhoramos todas, implementando mais detalhes e adequando-as cada vez mais ao projeto.
+Seguem as fotos e descrições:
 
-<img src="../assets/interface.png">
+A primeira imagem apresenta as ideias iniciais para elementos gráficos como os cursores do jogo, ideias para o funcionamento da ferramenta lupa, e setas que havíamos considerado para facilitar a navegação pelos mapas.
+<img src="../assets/concept-elementos.png">
 
-Essa imagem é a ideia para o logo do nosso aplicativo:
+A segunda imagem é o nosso conceito inicial para o menu de seleção de fases. Sendo uma das primeiras telas criadas, pensamos cuidadosamente na fonte escolhida (Lovelo), destacando os números que representam as fases, no espaçamento entre eles, e nas cores utilizadas. É possível também reconhecer na imagem a ferramenta “lupa” e o botão de voltar. Essa concept também inclui a nossa ideia de como seria a aparência do “modo escuro”.
+<img src="../assets/concept-fases.png">
 
-<img src="../assets/logo_concept.png">
+A imagem abaixo é a nossa primeira representação visual de como a função “lupa” seria aplicada na tela do jogo. Decidimos implementar essa função pela necessidade de garantir acessibilidade no jogo, uma vez que é impossível medir a necessidade de cada usuário e criar um jogo específico para cada um. Nesse sentido, a mecânica ajuda a aumentar ou diminuir o tamanho dos elementos na tela, personalizando ainda mais o jogo e enriquecendo a experiência do jogador.
+<img src="../assets/concept-lupa.png">
 
-Essa imagem é as ideias e conceitos iniciais de elementos para o nosso jogo:
+Esse é um rascunho da “tela de seleção de matérias”, criada por nós como um mecanismo para viabilizar a separação das questões, que antes nos pareciam muito soltas no jogo, sem um objetivo bem definido. Assim, as questões são separadas por conteúdos, permitindo um melhor direcionamento do aprendizado pelo usuário.
+<img src="../assets/concept-rascunho-materias.png">
+<img src="../assets/concept-materias.png">
 
-<img src="../assets/conceitos_de_elementos.png">
+A imagem abaixo representa uma ideia criada a partir de uma recomendação feita pelas parceiras. Devido a dificuldade que cerca a utilização do eye tracker, surgiu um problema no projeto quando estávamos desenvolvendo o primeiro diagrama de cenas, já que a partir da seleção de uma alternativa de resposta, o usuário era obrigado a partir para a próxima questão, mesmo que a seleção tivesse sido feita acidentalmente. Por esse motivo, pensamos em uma tela que exija a confirmação da resposta, dando uma segunda chance para que o usuário possa ter certeza ou não de sua escolha.
+<img src="../assets/concept-rascunho-confirmacao.png">
 
-Essas duas imagens são conceitos para um "modo claro" e um "modo escuro" para, respectivamente, a tela de seleção de fase e da atividade do mapa do jogo:
+Na próxima imagem, é representado a ideia inicial que cerca nosso terceiro mini-game, que acompanhará os mapas com seleção de cores e os quizzes. A ideia é baseada em conteúdos específicos que ligam um mapa, com diferentes características de determinadas regiões. Como no exemplo da imagem, os ícones de massas de ar são “arrastados” até a região que lhe pertence.
+<img src="../assets/concept-rascunho-massasdear.png">
 
-<img src="../assets/modo_claro_e_modo_escuro.png">
-<img src="../assets/modo_claro_e_modo_escuro_mapa.png">
+Assim como a tela de confirmação, as telas de feedback de “correto” e “incorreto” foram pensadas para fornecer ao usuário uma devolutiva clara sobre seu desempenho, devido principalmente às dificuldades que cercam os usuários, essa precisava ser grande e objetiva, assim como as imagens apresentam. É possível reconhecer também o botão “adiante”, que representa o direcionamento para uma próxima questão. 
+<img src="../assets/concept-correto.png">
+<img src="../assets/concept-incorreto.png">
 
-Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verdadeira e com daltonismo (protanopia, deuteranopia e tritanopia), respectivamente:
+Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, característica evidenciada pelas parceiras como positiva segundo os usuários. A competição ou a busca por “prêmios” e resultados visíveis foi apontada como divertida e intrigante, por esse motivo, decidimos utilizar o feedback com estrelas que correspondem ao desempenho em cada questão ou fase dentro da matéria. Sendo a imagem apresentada um primeiro rascunho da tela de finalização de uma matéria, ganhando duas estrelas, o que seria suficiente para avançar.
+<img src="../assets/concept-resultados.png">
 
-<img src="../assets/paleta_de_cores.png">
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
-*Descreva a trilha sonora do jogo, indicando quais músicas serão utilizadas no mundo e nas fases. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
-
-*Exemplo de tabela*
 \# | titulo | ocorrência | autoria
 --- | --- | --- | ---
-1 | tema de abertura | tela de início | própria
-2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | ... 
+1 | feedback de resposta incorreta | tela de feedback| Freesound: Herói Pixel de Sangue
+2 | feedback de resposta correta | tela de feedback | Freesound: bwg2020
+3 | leitura de textos | todas as telas | própria do phaser
 
 ## 3.4. Inventário e Bestiário (sprint 3)
 
@@ -257,9 +294,8 @@ Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verda
 *Exemplo de tabela*
 \# | item |  | como obter | função | efeito sonoro
 --- | --- | --- | --- | --- | ---
-1 | moeda | <img src="../assets/coin.png"> | há muitas espalhadas em todas as fases | acumula dinheiro para comprar outros itens | som de moeda
-2 | madeira | <img src="../assets/wood.png"> | há muitas espalhadas em todas as fases | acumula madeira para construir casas | som de madeiras
-3 | ... 
+1 | moeda | <img src="../assets/estrela.png"> | para obtê-la o jogador depende do seu desempenho individual na fase | será necessário ao mínimo 2 estrelas para o jogador avançar de fase | dependendo do número de estrelas que o jogador ganhar, ele receberá um feedback sonoro diferente
+2 | ...
 
 ### 3.4.2. Bestiário
 
@@ -274,35 +310,128 @@ Essa imagem é, para o "modo claro" e o "modo escuro", as paletas de cores verda
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-<img src="../assets/diagrama-de-fases.png">
+**Imagem representativa do diagrama de cenas:**
+<img src="../assets/diagrama-de-cenas.png">
+<img src="../assets/diagrama_pt1.png">
+<img src="../assets/diagrama_pt2.png">
+<img src="../assets/diagrama_pt3.png">
+<img src="../assets/diagrama_pt4.png">
 
-**Menu principal:** A tela inicial apresenta botões interativos para jogar, que leva à seleção de fases, resultados, para visualização do desempenho, e configurações, onde se encontram os ajustes do jogo, além das opções de lupa para acessibilidade visual e controle de som;
 
-**Menu de seleção de fases:** Composto por botões grandes para maior acessibilidade, apresenta as fases numeradas e a opção de lupa. Ao selecionar uma fase, o jogador é direcionado para a respectiva etapa do jogo;
+**Versão simpificada do diagrama:**
+<img src="../assets/diagrama-simples.png">
 
-**Fase do mapa:** Nesta cena, o jogador interage com um mapa, respondendo às perguntas ao selecionar a região correspondente, com a opção de lupa para ampliar o mapa e seus elementos quando necessário;
+**Menu principal:** O menu principal possui botões interativos como *Jogar*, que leva a seleção de fases; *Resultados*, para ver seu desempenho; e *Configurações*, onde encontram-se os ajustes, e também a lupa, que configura a interface para maior acessibilidade visual, e o som, que configura o áudio do jogo.
 
-**Fase do quiz:** Nessa cena, o jogador responde às perguntas clicando no botão da resposta. A acessibilidade aqui está nas 4 possíveis respostas com textos pequenos e de alto contraste;
+**Menu de seleção de metérias:** Este menu, divididas em duas telas, contém a lupa e seis botões grandes com um ícone e um texto abaixo cada, que corresponde a uma das matérias. Ao clicar em um dos botões, o jogador é direcionado ao menu de seleção de fases correspondente à matéria escolhida.
 
-**Cena "incorreto":** A cena é um feedback visual e opcionalmente sonoro para indicar o erro de uma questão. A cena tem um grande elemento visual na tela, para deixar explícito ao jogador o erro em um grande tamanho, evidenciando ainda mais a acessibilidade;
+**Menu de seleção de níveis:** O menu de Seleção de níveis é formado por botões grandes, para maior acessibilidade, com as fases numeradas e lupa. Ao clicar em um dos botões, o jogador é direciado para a respectiva fase.
+
+**Fase do quiz:** Nesta cena, o jogador responde às perguntas clicando no botão da resposta. A acessibilidade aqui está nas 4 possíveis respostas com textos grandes e de alto contraste.
+
+**Fase do mapa:** Nesta cena, o jogador responde às perguntas clicando na região respectiva no mapa. A presença da lupa aqui é essecial para uma possível necessidade de ampliação do mapa e da figura.
+
+**Cena "incorreto":** A cena é um feedback visual e opcionalmente sonoro para indicar o erro de uma questão. A cena tem um grande elemento visual na tela, para deixar explícito ao jogador o erro em um grande tamanho, evidenciando ainda mais a acessibilidade.
 
 **Cena "correto":** A cena é um feedback visual e opcionalmente sonoro para indicar o acerto de uma questão. A cena tem um grande elemento deixando evidente o acerto do jogador, para a fácil visualização do jogador, visando a maior acessibilidade do jogo.
 
+**Tela de resultados:** Quando o jogador finalizar as três fases de um nível, ele será direcionado para esta tela. Nela, é mostrada a pontuação, representada por estrelas, que o usuário atingiu. A quantidade de estrelas mostradas corresponde ao número de questões acertadas no nível. Ao sair da tela, o jogo será redirecionado para a tela de seleção de níveis da matéria correspondente às fases jogadas.
+
 ## 3.6. Regras do jogo (sprint 3)
 
-*Descreva aqui as regras do seu jogo: objetivos/desafios, meios para se conseguir alcançar*
 
-*Ex. O jogador deve pilotar o carro e conseguir terminar a corrida dentro de um minuto sem bater em nenhum obstáculo.*
 
-*Ex. O jogador deve concluir a fase dentro do tempo, para obter uma estrela. Se além disso ele coletar todas as moedas, ganha mais uma estrela. E se além disso ele coletar os três medalhões espalhados, ganha mais uma estrela, totalizando três. Ao final do jogo, obtendo três estrelas em todas as fases, desbloqueia o mundo secreto.*  
+O jogo é estruturado em diferentes atividades educacionais relacionadas à Geografia, organizadas por temas. A navegação ocorre de forma simples e linear, começando pela tela inicial do jogo. Nessa tela, o jogador pode iniciar a experiência selecionando a opção “Jogar” ou acessar o menu de configurações, onde é possível ajustar parâmetros de acessibilidade, como o tempo de permanência do olhar, contraste visual e volume do feedback sonoro.
+
+Ao selecionar a opção “Jogar”, o sistema direciona o jogador para o menu principal de conteúdos. Nessa tela, são apresentados ícones que representam os diferentes temas disponíveis no jogo, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Cada ícone corresponde a um conjunto de fases relacionadas ao conteúdo selecionado.
+
+Ao escolher um dos temas, o jogador é direcionado para a tela de seleção de fases, onde são exibidas as atividades disponíveis dentro daquele conteúdo. Cada fase apresenta um tipo específico de desafio educacional, como quizzes, identificação de elementos geográficos no mapa ou atividades de associação espacial. Durante as atividades, o jogador recebe feedback imediato sobre suas ações e pode tentar novamente em caso de erro. A progressão ocorre à medida que o jogador conclui corretamente as atividades propostas, permitindo avançar para novos desafios relacionados ao conteúdo estudado.
+
+Toda a estrutura do jogo foi desenvolvida para ser simples, previsível e acessível, utilizando poucos elementos por tela, ícones grandes e alto contraste visual, facilitando a interação para usuários que utilizam o rastreamento ocular como principal forma de controle.
+
+**Regras do Jogo:**
+
+**Jogo 1 – Geografia Física Mundial (Mapas Interativos)**
+
+Este jogo tem como objetivo promover a compreensão da organização espacial dos climas e biomas mundiais, incentivando o jogador a reconhecer a relação entre clima, vegetação e localização geográfica. A atividade ocorre em um mapa-múndi simplificado, desenvolvido com alto contraste e poucos elementos visuais para facilitar a interação por meio do rastreamento ocular. Durante cada fase, uma região específica do mapa é destacada e o jogador deve identificar corretamente o clima ou o bioma correspondente à área apresentada.
+A interação ocorre exclusivamente por meio do eyetracker. O jogador seleciona uma das alternativas exibidas na tela fixando o olhar sobre a opção desejada durante um curto período de tempo configurável. A interface apresenta no máximo quatro alternativas por tela, com textos curtos e ícones grandes, garantindo clareza visual e acessibilidade. Após a seleção da resposta, o sistema apresenta feedback imediato, informando se a resposta está correta ou incorreta.
+
+Caso o jogador selecione uma alternativa incorreta, o sistema indica o erro e permite uma nova tentativa na mesma pergunta. O jogo somente avança para a próxima pergunta quando o jogador selecionar a resposta correta, garantindo que o conteúdo seja compreendido antes da progressão. Dessa forma, a dinâmica prioriza o aprendizado contínuo, evitando penalizações ou bloqueios na progressão.
+
+O sistema apresenta feedback visual contrastante e confirmação sonora para indicar acertos ou erros, além de destacar visualmente o elemento selecionado. A interface foi projetada seguindo princípios de acessibilidade, com alto contraste entre fundo e elementos interativos, possibilidade de ajuste de cores, elementos ampliados e tempo de permanência do olhar ajustável. Ao concluir todas as perguntas da fase, o jogador avança automaticamente para o próximo conjunto de desafios relacionados aos mapas temáticos.
+
+**Jogo 2 – Geopolítica Mundial (Quiz Educacional)**
+
+Este jogo consiste em um quiz educacional de múltipla escolha voltado para o aprendizado de temas relacionados à geopolítica mundial. O objetivo principal é responder corretamente às perguntas apresentadas na tela utilizando exclusivamente o rastreamento ocular como forma de interação. As perguntas abordam conteúdos como organizações internacionais, blocos econômicos, conflitos geopolíticos e relações entre países.
+
+Durante a fase, uma pergunta é exibida no centro da tela, acompanhada de quatro alternativas posicionadas abaixo. O jogador seleciona a resposta fixando o olhar sobre a alternativa desejada por alguns segundos, e a escolha é automaticamente confirmada pelo sistema. Após a seleção, o jogo informa imediatamente se a resposta está correta ou incorreta.
+
+Caso o jogador escolha uma alternativa incorreta, o sistema indica o erro e mantém a mesma pergunta na tela para uma nova tentativa. O jogo somente prossegue para a próxima pergunta quando a resposta correta for selecionada. Essa dinâmica garante que o jogador compreenda o conteúdo antes de avançar, reforçando o aprendizado ao longo da experiência.
+
+A interface foi projetada com foco em acessibilidade, utilizando interação exclusivamente por eyetracker, seleção por permanência do olhar, botões grandes e alto contraste visual. A estrutura das telas mantém poucos elementos visuais para evitar sobrecarga cognitiva e facilitar a navegação. O sistema também apresenta feedback visual e sonoro imediato para indicar o resultado das respostas. Ao concluir todas as perguntas da fase, o jogador finaliza o desafio e avança para novas perguntas ou novos temas de geopolítica.
+
+**Jogo 3 – Associação Geográfica no Mapa (Arrastar com o Olhar)**
+
+Este jogo tem como objetivo desenvolver a compreensão da localização geográfica de países, regiões ou outros elementos do espaço geográfico por meio de uma atividade de associação espacial. A proposta consiste em apresentar ao jogador um mapa simplificado no qual diferentes elementos geográficos devem ser posicionados corretamente. A atividade busca estimular o reconhecimento espacial e a relação entre nomes e posições no mapa, promovendo aprendizado de forma interativa e acessível.
+
+Durante a fase, o mapa é exibido no centro da tela e os elementos que devem ser posicionados aparecem em áreas laterais ou em caixas específicas. Esses elementos podem representar, por exemplo, nomes de países, regiões, capitais ou biomas. O jogador seleciona um desses elementos utilizando o rastreamento ocular e, em seguida, direciona o olhar até a área correspondente do mapa para posicioná-lo. O movimento do olhar funciona como um mecanismo de arrastar e soltar, permitindo que o elemento seja deslocado até o local correto.
+
+Após o posicionamento do elemento, o sistema verifica automaticamente se a localização está correta. Caso o jogador posicione o elemento de forma incorreta, o sistema apresenta um feedback visual e sonoro indicando o erro e permite uma nova tentativa com o mesmo elemento. A fase só avança para o próximo item quando o jogador posiciona corretamente o elemento atual, garantindo que o conteúdo seja compreendido antes da continuidade da atividade.
+
+A interface segue os princípios de acessibilidade adotados em todo o projeto, utilizando alto contraste entre mapa e elementos interativos, ícones ampliados e poucos elementos visuais por tela. A interação ocorre exclusivamente por meio do eyetracker, com seleção por permanência do olhar e movimentação guiada pelo direcionamento visual. Ao posicionar corretamente todos os elementos propostos, o jogador conclui a fase e avança para novos desafios, que podem apresentar maior quantidade de elementos ou regiões mais específicas do mapa.
+
+  
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-*Descreva aqui as formas de controle e interação que o jogador tem sobre o jogo: quais os comandos disponíveis, quais combinações de comandos, e quais as ações consequentes desses comandos. Utilize listas ou tabelas para organizar esta seção.*
+O jogo utiliza exclusivamente o rastreamento ocular (eyetracker) como forma de controle e interação. Todas as ações são realizadas por meio da fixação do olhar sobre elementos interativos da interface. A seleção ocorre quando o jogador mantém o olhar fixo sobre um botão, ícone ou elemento interativo por um tempo pré-configurado (tempo de dwell), definido nas configurações do sistema.
+O sistema foi projetado para ter navegação simples, estrutura linear e poucos elementos por tela, reduzindo a fadiga visual e a carga cognitiva. A interface apresenta ícones grandes, alto contraste entre fundo e elementos interativos e textos curtos, facilitando a leitura e a identificação dos comandos.
 
-*Ex. Em um jogo de plataforma 2D para desktop, o jogador pode usar as teclas WASD para mecânicas de andar, mirar para cima, agachar, e as teclas JKL para atacar, correr, arremesar etc.*
+**Estrutura geral de navegação**
 
-*Ex. Em um jogo de puzzle para celular, o jogador pode tocar e arrastar sobre uma peça para movê-la sobre o tabuleiro, ou fazer um toque simples para rotacioná-la*
+O fluxo principal do jogo segue a seguinte sequência: Tela Inicial → Tela Jogar → Menu de Ícones (temas) → Tela de Fases → Execução do Jogo.
+
+Na Tela Inicial, o jogador visualiza o botão “Jogar” e o botão de “Configurações”. Ao fixar o olhar sobre “Jogar”, o sistema direciona automaticamente para o menu de ícones temáticos. Caso o jogador selecione “Configurações”, é aberto um menu simples onde é possível ajustar  o volume do feedback sonoro.
+
+Após selecionar “Jogar”, o jogador é direcionado para o Menu de Ícones, que representa o menu principal de conteúdos. Nessa tela são exibidos ícones grandes e contrastantes representando as áreas temáticas do jogo, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Ao fixar o olhar sobre um dos ícones, o sistema abre a tela de fases correspondente àquele tema. O jogador também pode retornar à tela inicial por meio do botão “Voltar”.
+
+Na Tela de Fases, cada tema possui fases organizadas em ordem progressiva de dificuldade. As fases disponíveis aparecem como botões interativos. Ao fixar o olhar sobre uma fase, o sistema inicia automaticamente o jogo correspondente. Também é possível retornar ao menu de ícones por meio do botão “Voltar”.
+
+**Mecânicas durante o Quiz (Jogo de Geopolítica)**
+
+Nas fases de quiz, uma pergunta é apresentada no centro da tela, acompanhada de até quatro alternativas posicionadas abaixo. O jogador seleciona a resposta fixando o olhar sobre a alternativa desejada pelo tempo configurado. Após a seleção, o sistema confirma automaticamente a resposta e apresenta feedback imediato.
+
+Caso o jogador selecione uma alternativa incorreta, o sistema indica o erro e mantém a mesma pergunta na tela para uma nova tentativa. A fase só avança para a próxima pergunta quando o jogador seleciona a resposta correta. Essa dinâmica garante que o conteúdo seja compreendido antes da progressão.
+
+O feedback é apresentado por meio de sinalização visual simples e confirmação sonora. Após a resposta correta, a próxima pergunta é exibida automaticamente até que todas as perguntas da fase sejam concluídas.
+
+**Mecânicas durante o jogo de Mapas Interativos (Geografia Física)**
+
+Nas fases de mapas, uma região específica do mapa-múndi simplificado é apresentada em destaque. O jogador deve identificar corretamente o clima ou bioma correspondente à região indicada. As alternativas aparecem na tela e o jogador seleciona a resposta fixando o olhar sobre a opção desejada.
+
+Após a seleção, o sistema valida a resposta e apresenta feedback imediato. Caso a alternativa esteja incorreta, o sistema indica o erro e permite uma nova tentativa na mesma pergunta. A fase avança somente quando o jogador identifica corretamente o elemento correspondente à região apresentada.
+
+Essa mecânica estimula a associação entre localização geográfica, clima e vegetação, utilizando um mapa simplificado com alto contraste e poucos elementos visuais para facilitar a leitura espacial.
+
+**Mecânicas durante o jogo de Associação no Mapa**
+
+No jogo de associação geográfica, o mapa é apresentado no centro da tela e os elementos que devem ser posicionados aparecem em áreas laterais. Esses elementos podem representar países, regiões, capitais ou outros elementos geográficos.
+
+O jogador seleciona um elemento utilizando a fixação do olhar e, em seguida, direciona o olhar até a área correspondente do mapa. O movimento do olhar funciona como uma ação de arrastar e soltar, permitindo posicionar o elemento no local correto.
+
+Após o posicionamento, o sistema verifica automaticamente se a localização está correta. Caso o elemento seja colocado no local errado, o sistema apresenta feedback visual e sonoro indicando o erro e permite uma nova tentativa com o mesmo elemento. A atividade prossegue somente quando o posicionamento correto é realizado.
+
+**Comando principal do sistema**
+
+O único comando do jogo é a fixação do olhar. Não há combinações de comandos simultâneos, botões físicos ou gestos adicionais. Essa decisão foi tomada para garantir simplicidade, acessibilidade e menor esforço visual para o jogador.
+
+**Regras de interação e acessibilidade**
+
+A interface apresenta alto contraste, ícones ampliados e textos objetivos. O tempo de permanência do olhar pode ser ajustado conforme a necessidade do usuário. O sistema oferece feedback visual e sonoro imediato para todas as ações, garantindo confirmação clara da interação.
+
+A navegação foi projetada para ser linear e previsível, sem menus complexos ou múltiplos caminhos simultâneos, favorecendo a autonomia do jogador e reduzindo a sobrecarga cognitiva durante a interação.
+
+
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
@@ -367,7 +496,21 @@ Dificuldades Encontradas:
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
-*Descreva e ilustre aqui o desenvolvimento da versão intermediária do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+Durante a Sprint 3, foi desenvolvida uma versão intermediária do jogo Geo Focus, focada principalmente na implementação das mecânicas principais das atividades e na expansão do conteúdo visual. Nessa etapa, a equipe trabalhou na estrutura do sistema de quiz e na criação de novos mapas que serão utilizados nas fases interativas do jogo.
+Uma das principais entregas desta sprint foi a implementação da estrutura base do quiz. Foi desenvolvido o sistema que apresenta perguntas ao jogador, exibe as alternativas de resposta e verifica automaticamente se a resposta selecionada está correta ou incorreta. Esse sistema também permite apresentar feedback visual imediato após cada tentativa. Caso o jogador selecione uma alternativa incorreta, a pergunta permanece ativa até que a resposta correta seja escolhida, garantindo que o conteúdo seja compreendido antes da progressão.
+<img src="../assets/exemplos-quiz.png">
+
+Além disso, foram produzidos novos mapas e elementos visuais, que serão utilizados nas fases relacionadas à geografia física e às atividades de associação espacial. Esses mapas foram desenvolvidos com foco em clareza visual, utilizando formas simplificadas e contraste adequado para facilitar a identificação das regiões geográficas e dos elementos interativos.
+<img src="../assets/exemplos-mapas.png">
+
+Também foi trabalhada a organização das telas do jogo, garantindo a integração entre os menus de conteúdo, a seleção de fases e a execução das atividades. Essa estrutura permite que o jogador navegue entre os diferentes temas do jogo e acesse as fases correspondentes de maneira organizada.
+<img src="../assets/materias-1.png">
+<img src="../assets/materias-2.png">
+
+Durante o desenvolvimento desta versão intermediária, algumas dificuldades foram encontradas, principalmente relacionadas à implementação da lógica de funcionamento do quiz e à organização das perguntas dentro da estrutura do jogo. Também foi necessário ajustar os mapas e elementos visuais para garantir que as áreas selecionáveis fossem claras e bem posicionadas na interface.
+<img src="../assets/pastas-codigo.png">
+
+Como próximos passos do projeto, a equipe pretende ampliar o número de perguntas disponíveis no sistema de quiz, adicionar novos mapas temáticos e finalizar a integração completa entre as telas do jogo. Também serão realizados ajustes na interface e na lógica de interação para garantir uma experiência mais fluida e consistente para o jogador.
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
@@ -386,14 +529,17 @@ Dificuldades Encontradas:
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
 1 | Entrar no link | o jogo deve iniciar na tela de início |  Após clicar no link o jogo deve iniciar na tela inicial
-2 | Clique no botão jogar | o jogo deve mudar de tela após o click no jogar | Ele deve ir para uma tela de fases de 1 a 6
-3 | Estar na tela de fases |  O jogador deve clicar em algum botão de fase | Após o clique o jogador deve ser redirecionado a tela de sua designada fase
-4 | Na fase 1 | O jogador tem uma pergunta e um mapa, onde ele deve responder a pergunta olhando para a região correta utilizando o eye tracker | O jogador receberá um *feedback* positivo ou negativo sobre sua resposta
-5 | Após o *feedback* |  O jogador tem um botão de voltar ou ir para próxima fase na tela | O jogador após clicar no voltar, deve ser levado para a tela de escolha de fases, ou clicar em próximo e ir para próxima fase
-6 | Na tela de fases | O jogador dele clicar na fase 2 | O jogador deve ser redirecionado para a fase 2
-7 | Na fase 2 | O jogador terá que responder a uma pergunta de um quiz | O jogador irá receber um feedback positivo ou negativo após a resposta
-8 | Após feedback da fase 2 | Ele receberá 2 opções, sendo elas voltar e continuar | Ele poderá clicar em ambas sendo ou redirecionado a escolha de fases ou a novos desafios
-9 | Finalizar todas as questões | O jogador após finalizar suas questões deve clicar no botão "Voltar ao início" | Após o clique, ele deve voltar a tela de início
+2 | Clique no botão jogar | o jogo deve mudar de tela após o click no jogar | Ele deve ir para uma tela de escolha de matérias
+3 | Estar na tela de escolha de matérias | Seleção de fases realizada pelo jogador | Ir para a tela de fases da matéria escolhida
+4 | Na tela de fases da determinada matéria | O jogador deve escolher entre uma das 3 fases possíveis | O jogador deve entrar na determinada fase escolhida
+5 | Na tela da fase escolhida | Ele deve tentar responder a pergunta recebida | Dependendo de sua resposta, o jogador ira receber um *feedback* positivo ou negativo sobre sua resposta
+6 | Ter respondido a pergunta 1 da fase escolhida | O jogador deve clicar o botão *Next* | O jogador deve ser redirecionado a próxima fase 
+7 | Estar na fase 2 da matéria | O jogador deve responder a pergunta corretamente | Ele vai receber o *feedback* positivo ou negativo
+8 | Receber o feedback | Ele deve clickar no botão *Next* | Ele deve ser redirecionado a fase 3 da matéria
+9 | Estar a fase 3 | o Jogador deve tentar responder a pergunta recebida | O jogador ira receber um feedback dependendo de sua resposta
+10 | Tela de feedback da fase 3 | O jogador deve clicar no voltar | Ele deve voltar a tela de fases pois acabou a fase
+11 | Na tela de feedbacks | O jogador deve receber uma tela de parábens por ter concluido | Ele deve ser redirecionado ao menu fases 
+12 | Finalizar todas as questões da matéria escolhida | O jogador após finalizar suas questões deve clicar no botão "Voltar" | Após o clique, ele deve voltar a tela de seleção de matéria
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
@@ -425,14 +571,12 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 *Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
 
 # <a name="c7"></a>7. Referências (sprint 5)
+**Referências seção 1.1.1.1:**
+"The Five Forces:" https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+"Porter's Five Forces Explained and How to Use the Model" disponível em: https://www.investopedia.com/terms/p/porter.asp
 
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-
-INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
+"Porter's Five Forces Explained and How to Use the Model:" https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy
 
 # <a name="c8"></a>Anexos
 

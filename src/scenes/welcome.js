@@ -1,25 +1,68 @@
-window.sceneWelcome = () => {
-    const root = document.createElement("div");
-    root.className = "screen";
+/**
+ * @class WelcomeScene
+ * @extends Phaser.Scene
+ * @description Cena inicial do jogo, exibindo botões para jogar e configurações.
+ */
+class WelcomeScene extends Phaser.Scene {
+    /**
+     * @constructor
+     * @description Inicializa a cena WelcomeScene com a chave da cena.
+     */
+    constructor() {
+        super({ key: "WelcomeScene" });
+    }
 
-    const menu = document.createElement("div");
-    menu.className = "menu";
+    /**
+     * @method preload
+     * @description Carrega as imagens dos botões e outros assets necessários.
+     */
+    //Carrega as imagens necessárias
+    preload() {
+        this.load.image("jogar", "assets/jogar.png");
+        this.load.image("resultados", "assets/resultados.png");
+        this.load.image("configuracao", "assets/configuracao.png");
+        this.load.image("lupa", "assets/lupa.png");
+        this.load.image("voltar", "assets/botoes/btvoltar.png");
+    }
 
-    const jogar = document.createElement("button");
-    jogar.className = "pill play";
-    jogar.textContent = "JOGAR";
-    jogar.onclick = () => window.go("fases");
+    /**
+     * @method create
+     * @description Cria os elementos da cena, incluindo botões interativos para navegação.
+     */
+    //Adiciona as imagens
+    create() {
 
-    const res = document.createElement("button");
-    res.className = "pill big";
-    res.textContent = "RESULTADOS";
+        //Define o tamanho do background como a tela inteira
+        const largura = this.sys.game.config.width;
+        const altura = this.sys.game.config.height;
 
-    const conf = document.createElement("button");
-    conf.className = "pill big";
-    conf.textContent = "CONFIGURAÇÕES";
+        // Botão jogar
+        const botaoJogar = this.add.image(largura / 2, 2 * altura / 6, "jogar") // Adiciona e define a posição do botão
+            .setInteractive() //transforma a imagem em algo clicável
+            .setScale(1.0);
 
-    menu.append(jogar, res, conf);
-    root.append(menu);
+        botaoJogar.on("pointerdown", () => {
+            this.scene.start('MenuMaterias1'); //Ao clicar em "jogar", é direcionado para o menu de fases
+        });
 
-    return root;
-};
+        // Botão resultados
+        /*const botaoResultados = this.add.image(largura / 2, altura / 2, "resultados") // Adiciona e Define a posição do botão
+            .setScale(1.0); */
+
+
+        // Botão configurações
+        const botaoConfiguracao = this.add.image(largura / 2, 4 * altura / 6, "configuracao")
+            .setInteractive() // Adiciona e Define a posição do botão
+            .setScale(1.0);
+
+        botaoConfiguracao.on("pointerdown", () => {
+            this.scene.start('EmDesenvolvimento');
+        })
+
+
+        //Botão lupa
+        /*const botaolupa = this.add.image(9*largura/10, altura/10, "lupa") //
+          .setScale(0.3); //Reduz o tamanho do botão*/
+
+    }
+}
