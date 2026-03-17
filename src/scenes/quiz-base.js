@@ -2,11 +2,11 @@
 /**
  * @class BaseQuiz
  * @extends Phaser.Scene
- * @description Classe base para cenas de quiz, gerenciando perguntas, respostas múltipla escolha e feedback.
+ * @description Classe base para cenas de quiz, gerenciando perguntas, respostas múltipla escolha, feedback e acessibilidade (lupa).
  */
 
-// A variável lupaOn já deve estar declarada no topo do seu arquivo principal (ou mantida aqui se for um arquivo separado)
-// let lupaOn = false;
+// Variável global para controle da lupa no quiz
+let lupaQuizAtiva = false;
 
 class BaseQuiz extends Phaser.Scene {
 
@@ -103,7 +103,7 @@ class BaseQuiz extends Phaser.Scene {
         let objetos = []
         this.textosRespostas = []; // Array para guardar os textos de resposta para podermos voltar a escala depois
 
-        for(let i=0;i<4;i++){
+        for(let i=0; i<4; i++){
             let bg = this.add.graphics()
             bg.fillStyle(0x283b94,1)
             bg.fillRoundedRect(
@@ -153,23 +153,23 @@ class BaseQuiz extends Phaser.Scene {
              .setDepth(10)
 
         this.btVoltar.on('pointerdown', () => {
-            if (!lupaOn) {
+            if (!lupaQuizAtiva) {
                 this.scene.start('MenuMaterias1')
             }
         })
 
-        // Aplica o efeito Lupa na Pergunta e botão voltar
+        // Aplica o efeito Lupa na Pergunta e no botão Voltar
         this.configurarZoomLupa(this.textoPergunta, 1.0);
         this.configurarZoomLupa(this.btVoltar, 0.3);
 
-        // CONFIGURAÇÃO BOTÃO LUPA
+        // --- CONFIGURAÇÃO DA LUPA ---
         this.botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
 
         this.botaoLupa.on('pointerdown', () => {
-             lupaOn = !lupaOn; 
+             lupaQuizAtiva = !lupaQuizAtiva; 
              
-             if (lupaOn) {
-                 this.botaoLupa.setAlpha(0.5); // Lupa ativada
+             if (lupaQuizAtiva) {
+                 this.botaoLupa.setAlpha(0.5); // Lupa ativada (fica mais transparente)
              } else {
                  this.botaoLupa.setAlpha(1); // Lupa desativada
                  
@@ -186,10 +186,10 @@ class BaseQuiz extends Phaser.Scene {
         });
     }
 
-    // Função de aplicar lupa modularizada para podermos usá-la livremente pela cena
+    // Função para aplicar o zoom da lupa de forma modular
     configurarZoomLupa(objeto, escalaOriginal) {
         objeto.on('pointerover', () => {
-            if (lupaOn) {
+            if (lupaQuizAtiva) {
                 objeto.setScale(escalaOriginal * 1.2); 
             }
         });
@@ -201,7 +201,7 @@ class BaseQuiz extends Phaser.Scene {
 
     verificarResposta(indice, objetos){
         // BLOQUEIO DA LUPA: Se a lupa estiver ligada, impede de responder
-        if (lupaOn) return; 
+        if (lupaQuizAtiva) return; 
 
         if (!this.podeClicar) return; 
 
@@ -235,7 +235,7 @@ class BaseQuiz extends Phaser.Scene {
             this.configurarZoomLupa(this.btNext, 0.90);
 
             this.btNext.on('pointerdown', () => {
-                if (!lupaOn) {
+                if (!lupaQuizAtiva) {
                     // Passa o NOVO total e a chave da fase para a próxima cena
                     this.scene.start(this.proximaFase, { 
                         estrelasAcumuladas: novoTotal, 

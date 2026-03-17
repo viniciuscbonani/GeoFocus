@@ -1,10 +1,11 @@
 /**
  * @class BaseMapa
  * @extends Phaser.Scene
- * @description Classe base para cenas de mapa interativo, onde o jogador clica em áreas do mapa para responder perguntas baseadas em cores.
+ * @description Classe base para cenas de mapa interativo, onde o jogador clica em áreas do mapa para responder perguntas baseadas em cores, com acessibilidade e sistema contínuo de estrelas.
  */
-//variavel lupa
-let lupaOn = false;
+
+// Variável global isolada para a lupa do mapa
+let lupaMapaAtiva = false;
 
 class BaseMapa extends Phaser.Scene {
     /**
@@ -90,26 +91,27 @@ class BaseMapa extends Phaser.Scene {
             fontWeight: '600',
             align: 'center',
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
-        }).setOrigin(0, 0.5).setInteractive(); // <--- ADICIONADO .setInteractive() AQUI!
+        }).setOrigin(0, 0.5).setInteractive(); // Interativo para a lupa
 
         // Feedback visual
         this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.3).setDepth(100);
         this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.3).setDepth(100);
 
-        // Botão para próxima fase
+        // Botão para próxima fase (já criado como interativo, mas escondido)
         this.btNext = this.add.image(9*L/10, 9*A/10, 'btnext').setScale(0.9).setVisible(false).setDepth(101).setInteractive();
 
-        //TAMANHO ORIGINAL DO TEXTO E IMAGENS
+        // Botão de Voltar ao menu
+        this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
+        
+        // --- FUNÇÃO MODULAR DA LUPA ---
         const configurarZoomLupa = (objeto, escalaOriginal) => {
             objeto.on('pointerover', () => {
-                if (lupaOn) {
-                    // Multiplica a escala original por 1.2 (aumento de 20%)
+                if (lupaMapaAtiva) {
                     objeto.setScale(escalaOriginal * 1.2); 
                 }
             });
 
             objeto.on('pointerout', () => {
-                // Quando o mouse sai, ou se a lupa for desligada, volta ao normal
                 objeto.setScale(escalaOriginal); 
             });
         };
@@ -117,15 +119,32 @@ class BaseMapa extends Phaser.Scene {
         // Aplica o efeito de lupa nos objetos
         configurarZoomLupa(this.btNext, 0.9);
         configurarZoomLupa(this.mapa, 1.0); 
-        configurarZoomLupa(this.texto, 1.0); // O texto agora responderá ao mouse!
+        configurarZoomLupa(this.texto, 1.0); 
+        configurarZoomLupa(this.btVoltar, 0.3);
 
-        //LUPA---
+        // --- BOTÃO DA LUPA ---
         let botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
 
-        // Interatividade do mapa
+        botaoLupa.on('pointerdown', () => {
+             lupaMapaAtiva = !lupaMapaAtiva; 
+    
+             if (lupaMapaAtiva) {
+                 botaoLupa.setAlpha(0.5); // Fica transparente para indicar que tá ligado
+             } else {
+                 botaoLupa.setAlpha(1); // Volta ao normal
+                 
+                 // lupa desligada = volta tudo ao tamanho original
+                 this.btNext.setScale(0.9);
+                 this.mapa.setScale(1.0);
+                 this.texto.setScale(1.0); 
+                 this.btVoltar.setScale(0.3);
+             }
+        });
+
+        // --- LÓGICA DO JOGO (INTERAÇÃO COM O MAPA) ---
         this.mapa.on("pointerdown", (pointer) => {
             // Se a lupa estiver ligada, bloqueia o clique para não registrar resposta sem querer
-            if (lupaOn) return;
+            if (lupaMapaAtiva) return;
 
             if (!this.mapa.enable) return; // Se o mapa está desativado sai da função
 
@@ -142,14 +161,15 @@ class BaseMapa extends Phaser.Scene {
                  this.mapa.enable = false; // Desativa o mapa
                  this.correto.setVisible(true);
 
-                 // --- LÓGICA DE ESTRELAS ---
+                 // --- LÓGICA DE ESTRELAS CORRIGIDA ---
                  let ganhouNesta = this.errouNestaFase ? 0 : 1;
-                 let totalFinal = this.estrelasAcumuladas + ganhouNesta;
+                 this.estrelasAcumuladas = this.estrelasAcumuladas + ganhouNesta;
 
-                 console.log("🎯 Acertou o mapa! Total de estrelas da fase: " + totalFinal);
+                 console.log("🎯 Acertou o mapa! Total de estrelas da fase: " + this.estrelasAcumuladas);
 
-                 localStorage.setItem(this.chaveFaseInicial, totalFinal);
-                 // --------------------------
+                 // Salva o resultado final no LocalStorage
+                 localStorage.setItem(this.chaveFaseInicial, this.estrelasAcumuladas);
+                 // ------------------------------------
 
                  this.btNext.setVisible(true); // Botão de próxima fase aparece
             } else {
@@ -160,39 +180,21 @@ class BaseMapa extends Phaser.Scene {
             }
         });
 
-        // Botão de Voltar ao menu
-        this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
+        // Evento do botão voltar
         this.btVoltar.on('pointerdown', () => {
-            // Se a lupa estiver ligada, o botão não funciona
-            if (!lupaOn) {
+            if (!lupaMapaAtiva) {
                 this.scene.start('MenuMaterias1');
             }
         });
 
-        // Botão de próxima fase
+        // Evento do botão de próxima fase CORRIGIDO
         this.btNext.on('pointerdown', () => {
-            // Se a lupa estiver ligada, o botão não funciona
-            if (!lupaOn) {
-                this.scene.start(this.proximaFase);
+            if (!lupaMapaAtiva) {
+                this.scene.start(this.proximaFase, {
+                    estrelasAcumuladas: this.estrelasAcumuladas,
+                    chaveFaseInicial: this.chaveFaseInicial
+                });
             }
-        });
-
-        //MUDA COR DA LUPA QUANDO LUPAON=TRUE---
-        botaoLupa.on('pointerdown', () => {
-             // inverte o estado da lupa on/off
-             lupaOn = !lupaOn; 
-    
-             // muda cor da lupa
-             if (lupaOn) {
-                 botaoLupa.setAlpha(0.5); // Fica transparente para indicar que tá ligado
-             } else {
-                 botaoLupa.setAlpha(1); // Volta ao normal
-                 
-                 // lupa desligada = volta tudo ao tamanho original
-                 this.btNext.setScale(0.9);
-                 this.mapa.setScale(1.0);
-                 this.texto.setScale(1.0); // <--- ADICIONADO AQUI! Garante que o texto volte ao normal.
-             }
         });
     }
 }
