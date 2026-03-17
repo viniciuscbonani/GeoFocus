@@ -5,20 +5,23 @@ class BaseResultados extends Phaser.Scene {
     }
 
     init(data) {
-        // Pega as estrelas que vieram na "mochila" da cena anterior (o mapa)
+        // Pega as estrelas que vieram na "mochila" da cena anterior (o mapa ou quiz)
         if (data && data.estrelasAcumuladas !== undefined) {
             this.estrelasAcumuladas = data.estrelasAcumuladas;
         } else {
             this.estrelasAcumuladas = 0; // Se der erro, garante que não fica undefined
         }
 
-        this.chaveFaseInicial = this.chaveFaseInicial || "MATÉRIA";
-        this.proximaFase = this.proximaFase || "MenuMaterias1";
+        // Garante que pega o nome da fase correto, senão usa "MATÉRIA" como fallback
+        this.chaveFaseInicial = (data && data.chaveFaseInicial) ? data.chaveFaseInicial : "MATÉRIA";
+        
+        // Define a fase de destino ao clicar em avançar
+        this.proximaFase = "MenuMaterias1";
     }
 
     preload(){
-        this.load.image("estrela_acesa", "assets/estrelas/estrela.png");
-        this.load.image("estrela_apagada", "assets/estrelas/estrela-vazia.png");
+        this.load.image("estrela", "assets/estrelas/estrela.png");
+        this.load.image("estrela-vazia", "assets/estrelas/estrela-vazia.png");
         this.load.image('btNext', 'assets/botoes/bt-next.png'); 
     }
 
@@ -34,13 +37,14 @@ class BaseResultados extends Phaser.Scene {
             align: 'center'
         };
 
+        // Texto de Parabéns com o nome da fase que o jogador acabou de concluir
         this.add.text(L / 2, A * 0.2, `PARABÉNS! VOCÊ CONCLUIU:\n${this.chaveFaseInicial}`, estiloTexto)
             .setOrigin(0.5);
 
         // Chama a função das estrelas
         this.criarEstrelas(L / 2, A / 2);
 
-        // Botão para voltar
+        // Botão para voltar/avançar para o menu
         this.add.image(L / 2, A * 0.8, 'btNext')
             .setInteractive()
             .setScale(0.8)
@@ -54,10 +58,15 @@ class BaseResultados extends Phaser.Scene {
         const posicoesX = [xCentral - espacamento, xCentral, xCentral + espacamento];
 
         for (let i = 0; i < 3; i++) {
-            // Se i for menor que as estrelas ganhadas, acende! Se não, apaga.
-            // CORRIGIDO AQUI PARA USAR OS NOMES DO PRELOAD!
-            let tipoEstrela = (i < this.estrelasAcumuladas) ? "estrela" : "estrela-vazia";
-            this.add.image(posicoesX[i], yCentral, tipoEstrela).setScale(0.15);
+            if (i < this.estrelasAcumuladas) {
+                // ESTRELA GANHADA (Amarela)
+                // Forçamos o tamanho dela para 200x200 pixels
+                this.add.image(posicoesX[i], yCentral, "estrela").setDisplaySize(200, 200);
+            } else {
+                // ESTRELA VAZIA (Cinza)
+                // Forçamos um tamanho MAIOR (235x235) para compensar a borda transparente da imagem original
+                this.add.image(posicoesX[i], yCentral, "estrela-vazia").setDisplaySize(235, 235);
+            }
         }
     }
 }
