@@ -138,7 +138,7 @@ class BaseMenuFases extends Phaser.Scene {
 
 
         //LUPA---
-        let botaoLupa = this.add.image(1800, 200, 'lupa').setScale(0.4).setInteractive();
+        let botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
 
             //OPÇÃO LUPA-ON--- botoes deixam de ser clicaveis
             this.bt1.on('pointerdown', () => {
