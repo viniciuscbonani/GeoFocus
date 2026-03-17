@@ -4,6 +4,10 @@
  * @extends Phaser.Scene
  * @description Classe base para cenas de quiz, gerenciando perguntas, respostas múltipla escolha e feedback.
  */
+
+// A variável lupaOn já deve estar declarada no topo do seu arquivo principal (ou mantida aqui se for um arquivo separado)
+// let lupaOn = false;
+
 class BaseQuiz extends Phaser.Scene {
 
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
@@ -34,6 +38,9 @@ class BaseQuiz extends Phaser.Scene {
 
         this.load.audio("somCorreto", "assets/audio/correto.wav")
         this.load.audio("somErro", "assets/audio/incorreto.wav")
+        
+        // LUPA
+        this.load.image('lupa', 'assets/mapas/lupa.png')
     }
 
     create(){
@@ -81,7 +88,10 @@ class BaseQuiz extends Phaser.Scene {
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         };
 
-        this.add.text(960, 200, this.perguntaTexto, quizTextStyle2).setOrigin(0.5)
+        // Texto da Pergunta - Transformado em variável de classe e interativo para a lupa funcionar
+        this.textoPergunta = this.add.text(960, 200, this.perguntaTexto, quizTextStyle2)
+            .setOrigin(0.5)
+            .setInteractive();
 
         const pos = [
             [500,500],
@@ -91,6 +101,7 @@ class BaseQuiz extends Phaser.Scene {
         ]
         
         let objetos = []
+        this.textosRespostas = []; // Array para guardar os textos de resposta para podermos voltar a escala depois
 
         for(let i=0;i<4;i++){
             let bg = this.add.graphics()
@@ -123,13 +134,17 @@ class BaseQuiz extends Phaser.Scene {
                     fixedWidth: this.tamanhos[i][0] - 60,
                     align: 'center'
                 }
-            ).setOrigin(0.5)
+            ).setOrigin(0.5).setInteractive(); // Interativo para a Lupa
 
             objetos.push(bg)
             objetos.push(txt)
+            this.textosRespostas.push(txt) // Adiciona na lista de textos
         
             bg.on('pointerdown', () => this.verificarResposta(i, objetos))
-            txt.setInteractive().on('pointerdown', () => this.verificarResposta(i, objetos))
+            txt.on('pointerdown', () => this.verificarResposta(i, objetos))
+            
+            // Aplica o efeito Lupa nas alternativas
+            this.configurarZoomLupa(txt, 1.0);
         }
          
         this.btVoltar = this.add.image(120, 100, 'btvoltar')
@@ -138,11 +153,56 @@ class BaseQuiz extends Phaser.Scene {
              .setDepth(10)
 
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuMaterias1')
+            if (!lupaOn) {
+                this.scene.start('MenuMaterias1')
+            }
         })
+
+        // Aplica o efeito Lupa na Pergunta e botão voltar
+        this.configurarZoomLupa(this.textoPergunta, 1.0);
+        this.configurarZoomLupa(this.btVoltar, 0.3);
+
+        // CONFIGURAÇÃO BOTÃO LUPA
+        this.botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
+
+        this.botaoLupa.on('pointerdown', () => {
+             lupaOn = !lupaOn; 
+             
+             if (lupaOn) {
+                 this.botaoLupa.setAlpha(0.5); // Lupa ativada
+             } else {
+                 this.botaoLupa.setAlpha(1); // Lupa desativada
+                 
+                 // Lupa desligada = Volta tudo ao tamanho original
+                 this.textoPergunta.setScale(1.0);
+                 this.btVoltar.setScale(0.3);
+                 if (this.btNext) this.btNext.setScale(0.9); // Se o btNext já existir, volta ao normal
+                 
+                 // Volta o tamanho de todos os textos das alternativas
+                 this.textosRespostas.forEach(texto => {
+                     texto.setScale(1.0);
+                 });
+             }
+        });
+    }
+
+    // Função de aplicar lupa modularizada para podermos usá-la livremente pela cena
+    configurarZoomLupa(objeto, escalaOriginal) {
+        objeto.on('pointerover', () => {
+            if (lupaOn) {
+                objeto.setScale(escalaOriginal * 1.2); 
+            }
+        });
+
+        objeto.on('pointerout', () => {
+            objeto.setScale(escalaOriginal); 
+        });
     }
 
     verificarResposta(indice, objetos){
+        // BLOQUEIO DA LUPA: Se a lupa estiver ligada, impede de responder
+        if (lupaOn) return; 
+
         if (!this.podeClicar) return; 
 
         const largura = this.scale.width
@@ -170,13 +230,18 @@ class BaseQuiz extends Phaser.Scene {
                 .setScale(0.90)
                 .setInteractive()
                 .setDepth(30)
+            
+            // Adiciona a lupa no btNext gerado dinamicamente
+            this.configurarZoomLupa(this.btNext, 0.90);
 
             this.btNext.on('pointerdown', () => {
-                // Passa o NOVO total e a chave da fase para a próxima cena
-                this.scene.start(this.proximaFase, { 
-                    estrelasAcumuladas: novoTotal, 
-                    chaveFaseInicial: this.chaveFaseInicial 
-                });
+                if (!lupaOn) {
+                    // Passa o NOVO total e a chave da fase para a próxima cena
+                    this.scene.start(this.proximaFase, { 
+                        estrelasAcumuladas: novoTotal, 
+                        chaveFaseInicial: this.chaveFaseInicial 
+                    });
+                }
             })
 
         } else {

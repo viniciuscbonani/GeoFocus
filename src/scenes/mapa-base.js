@@ -3,6 +3,9 @@
  * @extends Phaser.Scene
  * @description Classe base para cenas de mapa interativo, onde o jogador clica em áreas do mapa para responder perguntas baseadas em cores.
  */
+//variavel lupa
+let lupaOn = false;
+
 class BaseMapa extends Phaser.Scene {
     /**
      * @constructor
@@ -53,6 +56,9 @@ class BaseMapa extends Phaser.Scene {
         //Carrega os áudios
         this.load.audio("somCorreto", "assets/audio/correto.wav");
         this.load.audio("somErro", "assets/audio/incorreto.wav");
+
+        //LUPA
+        this.load.image('lupa', 'assets/mapas/lupa.png');
     }
 
     /**
@@ -70,11 +76,11 @@ class BaseMapa extends Phaser.Scene {
         const A = this.scale.height; // Altura da tela
 
         // Usa a chave dinâmica para criar a imagem
-        this.mapa = this.add.image(2 * L / 3, A / 2, this.chaveMapa).setInteractive();
+        this.mapa = this.add.image(2 * L / 3 + 100, A / 2, this.chaveMapa).setInteractive();
         this.mapa.enable = true;
 
         // Estilo de texto focado em acessibilidade/baixa visão
-        this.add.text(L / 10, A / 2, this.perguntaTexto, {
+        this.texto = this.add.text(L / 10 - 100, A / 2, this.perguntaTexto, {
             fontFamily: 'Montserrat', 
             fontSize: '66px',
             fontStyle: 'bold',
@@ -84,17 +90,43 @@ class BaseMapa extends Phaser.Scene {
             fontWeight: '600',
             align: 'center',
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
-        }).setOrigin(0, 0.5);
+        }).setOrigin(0, 0.5).setInteractive(); // <--- ADICIONADO .setInteractive() AQUI!
 
         // Feedback visual
         this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.3).setDepth(100);
         this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.3).setDepth(100);
 
         // Botão para próxima fase
-        this.btNext = this.add.image(9*L/10, 9*A/10, 'btnext').setScale(0.9).setVisible(false).setDepth(101);
+        this.btNext = this.add.image(9*L/10, 9*A/10, 'btnext').setScale(0.9).setVisible(false).setDepth(101).setInteractive();
+
+        //TAMANHO ORIGINAL DO TEXTO E IMAGENS
+        const configurarZoomLupa = (objeto, escalaOriginal) => {
+            objeto.on('pointerover', () => {
+                if (lupaOn) {
+                    // Multiplica a escala original por 1.2 (aumento de 20%)
+                    objeto.setScale(escalaOriginal * 1.2); 
+                }
+            });
+
+            objeto.on('pointerout', () => {
+                // Quando o mouse sai, ou se a lupa for desligada, volta ao normal
+                objeto.setScale(escalaOriginal); 
+            });
+        };
+
+        // Aplica o efeito de lupa nos objetos
+        configurarZoomLupa(this.btNext, 0.9);
+        configurarZoomLupa(this.mapa, 1.0); 
+        configurarZoomLupa(this.texto, 1.0); // O texto agora responderá ao mouse!
+
+        //LUPA---
+        let botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
 
         // Interatividade do mapa
         this.mapa.on("pointerdown", (pointer) => {
+            // Se a lupa estiver ligada, bloqueia o clique para não registrar resposta sem querer
+            if (lupaOn) return;
+
             if (!this.mapa.enable) return; // Se o mapa está desativado sai da função
 
             // Pega o x e y do mapa
@@ -111,17 +143,15 @@ class BaseMapa extends Phaser.Scene {
                  this.correto.setVisible(true);
 
                  // --- LÓGICA DE ESTRELAS ---
-                 // Ganha 1 estrela se não errou o clique, 0 se errou.
                  let ganhouNesta = this.errouNestaFase ? 0 : 1;
                  let totalFinal = this.estrelasAcumuladas + ganhouNesta;
 
                  console.log("🎯 Acertou o mapa! Total de estrelas da fase: " + totalFinal);
 
-                 // Salva o resultado final (3 estrelas se acertou tudo de primeira)
                  localStorage.setItem(this.chaveFaseInicial, totalFinal);
                  // --------------------------
 
-                 this.btNext.setVisible(true).setInteractive(); // Botão de próxima fase fica clicável
+                 this.btNext.setVisible(true); // Botão de próxima fase aparece
             } else {
                  this.somErro.play();
                  this.errouNestaFase = true; // Registra que errou para anular a estrela desta fase
@@ -133,12 +163,36 @@ class BaseMapa extends Phaser.Scene {
         // Botão de Voltar ao menu
         this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuMaterias1');
+            // Se a lupa estiver ligada, o botão não funciona
+            if (!lupaOn) {
+                this.scene.start('MenuMaterias1');
+            }
         });
 
         // Botão de próxima fase
         this.btNext.on('pointerdown', () => {
-            this.scene.start(this.proximaFase);
+            // Se a lupa estiver ligada, o botão não funciona
+            if (!lupaOn) {
+                this.scene.start(this.proximaFase);
+            }
+        });
+
+        //MUDA COR DA LUPA QUANDO LUPAON=TRUE---
+        botaoLupa.on('pointerdown', () => {
+             // inverte o estado da lupa on/off
+             lupaOn = !lupaOn; 
+    
+             // muda cor da lupa
+             if (lupaOn) {
+                 botaoLupa.setAlpha(0.5); // Fica transparente para indicar que tá ligado
+             } else {
+                 botaoLupa.setAlpha(1); // Volta ao normal
+                 
+                 // lupa desligada = volta tudo ao tamanho original
+                 this.btNext.setScale(0.9);
+                 this.mapa.setScale(1.0);
+                 this.texto.setScale(1.0); // <--- ADICIONADO AQUI! Garante que o texto volte ao normal.
+             }
         });
     }
 }
