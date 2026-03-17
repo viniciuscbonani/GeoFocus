@@ -3,7 +3,12 @@
  * @extends Phaser.Scene
  * @description Classe base para menus de seleção de fases, exibindo título e botões para diferentes quizzes.
  */
+
+//variavel lupa
+let lupaAtiva = false;
+
 class BaseMenuFases extends Phaser.Scene {
+
     /**
      * @constructor
      * @param {string} chaveCena - A chave única da cena no Phaser.
@@ -26,13 +31,15 @@ class BaseMenuFases extends Phaser.Scene {
 
     /**
      * @method preload
-     * @description Carrega as imagens dos botões e estrelas.
+     * @description Carrega as imagens dos botões.
      */
     preload() {
         this.load.image('bot1', 'assets/botoes/bot-1.png');
         this.load.image('bot2', 'assets/botoes/bot-2.png');
         this.load.image('bot3', 'assets/botoes/bot-3.png');
-        
+        //LUPA
+        this.load.image('lupa', 'assets/mapas/lupa.png');
+
         // Carregando as imagens das estrelas (certifique-se de que estão na pasta certa)
         this.load.image('estrela', 'assets/estrelas/estrela.png'); 
         this.load.image('estrela-vazia', 'assets/estrelas/estrela-vazia.png');
@@ -40,38 +47,37 @@ class BaseMenuFases extends Phaser.Scene {
 
     /**
      * @method create
-     * @description Cria os elementos do menu, incluindo texto do título, botões interativos, lógica de navegação e as estrelas salvas.
+     * @description Cria os elementos do menu, incluindo texto do título, botões interativos e lógica de navegação.
      */
     create() {
         const largura = this.cameras.main.width;
         const altura = this.cameras.main.height;
 
-        this.styleText = {
-            fontFamily: 'Montserrat',
-            fontSize: '66px',
-            fontStyle: 'bold',
-            color: '#283b94',
-            stroke: '#000000',
-            strokeThickness: 2,
-            fontWeight: '600',
-            align: 'center',
-            padding: { left: 40, right: 40, top: 30, bottom: 30 }
-        }
+    this.styleText = {
+        fontFamily: 'Montserrat',
+        fontSize: '66px',
+        fontStyle: 'bold',
+        color: '#283b94',
+        stroke: '#000000',
+        strokeThickness: 2,
+        fontWeight: '600',
+        align: 'center',
+        padding: { left: 40, right: 40, top: 30, bottom: 30 }
+    }
 
-        this.add.text(largura / 2, altura / 10, this.tipoMenu, this.styleText).setOrigin(0.5);
-
-        this.btVoltar = this.add.image(largura / 10, altura / 10, 'btvoltar').setScale(0.3).setInteractive();
-
-        // Posições X e Y dos botões para usarmos também nas estrelas
+    //BOTOES INTERATIVOS---
+    this.tituloText = this.add.text(largura / 2, altura / 10, this.tipoMenu, this.styleText).setOrigin(0.5).setInteractive();
+    this.btVoltar = this.add.image(largura / 10, altura / 10, 'btvoltar').setScale(0.3).setInteractive();
         const posBt1X = largura / 6;
         const posBt2X = 3 * largura / 6;
         const posBt3X = 5 * largura / 6;
         const posBtsY = altura / 2;
-
         this.bt1 = this.add.image(posBt1X, posBtsY, 'bot1').setScale(0.8).setInteractive();
         this.bt2 = this.add.image(posBt2X, posBtsY, 'bot2').setScale(0.8).setInteractive();
         this.bt3 = this.add.image(posBt3X, posBtsY, 'bot3').setScale(0.8).setInteractive();
 
+
+        
         // --- SISTEMA DE ESTRELAS ---
         // Função interna para desenhar as estrelas embaixo de cada botão
         const desenharEstrelas = (x, y, idFase) => {
@@ -102,28 +108,89 @@ class BaseMenuFases extends Phaser.Scene {
         desenharEstrelas(posBt1X, posBtsY, this.caminhoBt1);
         desenharEstrelas(posBt2X, posBtsY, this.caminhoBt2);
         desenharEstrelas(posBt3X, posBtsY, this.caminhoBt3);
-        // ---------------------------
 
-        this.bt1.on('pointerdown', () => {
-            this.scene.start(this.caminhoBt1);
+
+
+
+
+    //TAMANHO ORIGINAL DO TEXTO
+    const configurarZoomLupa = (objeto, escalaOriginal) => {
+        objeto.on('pointerover', () => {
+            if (lupaAtiva) {
+                // Multiplica a escala original por 1.2 (aumento de 20%)
+                objeto.setScale(escalaOriginal * 1.2); 
+            }
+        });
+
+        objeto.on('pointerout', () => {
+            // Quando o mouse sai, ou se a lupa for desligada, volta ao normal
+            objeto.setScale(escalaOriginal); 
+        });
+    };
+
+    configurarZoomLupa(this.bt1, 0.8);
+    configurarZoomLupa(this.bt2, 0.8);
+    configurarZoomLupa(this.bt3, 0.8);
+    configurarZoomLupa(this.btVoltar, 0.3);
+    configurarZoomLupa(this.tituloText, 1.0);
+
+        
+
+
+        //LUPA---
+        let botaoLupa = this.add.image(1800, 200, 'lupa').setScale(0.4).setInteractive();
+
+            //OPÇÃO LUPA-ON--- botoes deixam de ser clicaveis
+            this.bt1.on('pointerdown', () => {
+            // Se lupaAtiva for false (desligada), ele muda de cena
+            if (!lupaAtiva) {
+                this.scene.start(this.caminhoBt1);
+            }
         })
 
         this.bt2.on('pointerdown', () => {
-            this.scene.start(this.caminhoBt2);
+            if (!lupaAtiva) {
+                this.scene.start(this.caminhoBt2);
+            }
         })
 
         this.bt3.on('pointerdown', () => {
-            this.scene.start(this.caminhoBt3)
+            if (!lupaAtiva) {
+                this.scene.start(this.caminhoBt3)
+            }
         })
 
         this.btVoltar.on('pointerdown', () => {
-            if (this.chaveCena === "menuGeoFisica" || this.chaveCena === "menuEspacoUrbano" || this.chaveCena === "menuGeopolitica") {
-                this.scene.start("MenuMaterias1")
+            if (!lupaAtiva) {
+                if (this.chaveCena === "menuGeoFisica" || this.chaveCena === "menuEspacoUrbano" || this.chaveCena === "menuGeopolitica") {
+                    this.scene.start("MenuMaterias1")
+                }
+                else {
+                    this.scene.start("MenuMaterias2")
+                }
             }
-            else {
-                this.scene.start("MenuMaterias2")
-            }
-        })
+        })      
+
+
+            //MUDA COR DA LUPA QUANDO LUPAON=TRUE---
+          botaoLupa.on('pointerdown', () => {
+             // inverte o estado da lupa on/off
+              lupaAtiva = !lupaAtiva; 
+    
+             // muda cor da lupa
+             if (lupaAtiva) {
+        botaoLupa.setAlpha(0.5); // Fica transparente para indicar que tá ligado
+    } else {
+        botaoLupa.setAlpha(1); // Volta ao normal
+                
+                //lupa desligada=volta ao normal
+                this.bt1.setScale(0.8);
+                this.bt2.setScale(0.8);
+                this.bt3.setScale(0.8);
+                this.btVoltar.setScale(0.3);
+                this.tituloText.setScale(1.0);
+    }
+});
     }
 
     /**
