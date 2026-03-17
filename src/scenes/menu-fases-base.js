@@ -26,17 +26,21 @@ class BaseMenuFases extends Phaser.Scene {
 
     /**
      * @method preload
-     * @description Carrega as imagens dos botões.
+     * @description Carrega as imagens dos botões e estrelas.
      */
     preload() {
         this.load.image('bot1', 'assets/botoes/bot-1.png');
         this.load.image('bot2', 'assets/botoes/bot-2.png');
         this.load.image('bot3', 'assets/botoes/bot-3.png');
+        
+        // Carregando as imagens das estrelas (certifique-se de que estão na pasta certa)
+        this.load.image('estrela', 'assets/estrelas/estrela.png'); 
+        this.load.image('estrela-vazia', 'assets/estrelas/estrela-vazia.png');
     }
 
     /**
      * @method create
-     * @description Cria os elementos do menu, incluindo texto do título, botões interativos e lógica de navegação.
+     * @description Cria os elementos do menu, incluindo texto do título, botões interativos, lógica de navegação e as estrelas salvas.
      */
     create() {
         const largura = this.cameras.main.width;
@@ -58,9 +62,47 @@ class BaseMenuFases extends Phaser.Scene {
 
         this.btVoltar = this.add.image(largura / 10, altura / 10, 'btvoltar').setScale(0.3).setInteractive();
 
-        this.bt1 = this.add.image(largura / 6, altura / 2, 'bot1').setScale(0.8).setInteractive();
-        this.bt2 = this.add.image(3 * largura / 6, altura / 2, 'bot2').setScale(0.8).setInteractive();
-        this.bt3 = this.add.image(5 * largura / 6, altura / 2, 'bot3').setScale(0.8).setInteractive();
+        // Posições X e Y dos botões para usarmos também nas estrelas
+        const posBt1X = largura / 6;
+        const posBt2X = 3 * largura / 6;
+        const posBt3X = 5 * largura / 6;
+        const posBtsY = altura / 2;
+
+        this.bt1 = this.add.image(posBt1X, posBtsY, 'bot1').setScale(0.8).setInteractive();
+        this.bt2 = this.add.image(posBt2X, posBtsY, 'bot2').setScale(0.8).setInteractive();
+        this.bt3 = this.add.image(posBt3X, posBtsY, 'bot3').setScale(0.8).setInteractive();
+
+        // --- SISTEMA DE ESTRELAS ---
+        // Função interna para desenhar as estrelas embaixo de cada botão
+        const desenharEstrelas = (x, y, idFase) => {
+            // Busca no navegador quantas estrelas tem salva para essa fase. Se não tiver, é 0.
+            const estrelasGanhas = parseInt(localStorage.getItem(idFase)) || 0;
+            
+            const espacamento = 150; // Distância horizontal entre uma estrela e outra
+            const inicioX = x - espacamento; // Ponto de partida para centralizar as 3
+            const posicaoYEstrelas = y - 200; // Distância das estrelas acima do botão
+
+            for (let i = 0; i < 3; i++) {
+                // Se o índice da estrela for menor que as estrelas ganhas, ela é cheia. Senão, vazia.
+                let tipoEstrela = (i < estrelasGanhas) ? 'estrela' : 'estrela-vazia';
+                
+                // Cria a imagem
+                let imagemEstrela = this.add.image(inicioX + (i * espacamento), posicaoYEstrelas, tipoEstrela);
+                
+                // Ajusta o tamanho dependendo de qual for
+                if (tipoEstrela === 'estrela') {
+                    imagemEstrela.setScale(0.08); // <-- AJUSTE AQUI SE AINDA FICAR GRANDE (0.2, 0.3, etc)
+                } else {
+                    imagemEstrela.setScale(0.6); // Mantém a vazia no tamanho atual
+                }
+            }
+        };
+
+        // Chama a função para desenhar as estrelas debaixo de cada botão usando o caminho como ID
+        desenharEstrelas(posBt1X, posBtsY, this.caminhoBt1);
+        desenharEstrelas(posBt2X, posBtsY, this.caminhoBt2);
+        desenharEstrelas(posBt3X, posBtsY, this.caminhoBt3);
+        // ---------------------------
 
         this.bt1.on('pointerdown', () => {
             this.scene.start(this.caminhoBt1);

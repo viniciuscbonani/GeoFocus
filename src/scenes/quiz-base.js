@@ -6,16 +6,6 @@
  */
 class BaseQuiz extends Phaser.Scene {
 
-    /**
-     * @constructor
-     * @param {string} chaveCena - A chave única da cena no Phaser.
-     * @param {string} perguntaTexto - O texto da pergunta a ser exibida.
-     * @param {string[]} respostasTexto - Array com os textos das quatro opções de resposta.
-     * @param {number} respostaCorreta - Índice da resposta correta (0-3).
-     * @param {number[][]} tamanhos - Array de arrays com largura e altura para cada botão de resposta.
-     * @param {string} proximaFase - Chave da próxima cena após acerto.
-     * @description Inicializa a cena base do quiz com os parâmetros necessários.
-     */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(chaveCena)
 
@@ -26,11 +16,15 @@ class BaseQuiz extends Phaser.Scene {
         this.tamanhos = tamanhos
     }
 
-    /**
-     * @method preload
-     * @description Carrega os assets necessários, incluindo imagens de feedback, fontes e áudios.
-     */
-    // carrega os assets necessários para a base do quiz
+    // --- RECEBE OS DADOS DA CENA ANTERIOR ---
+    init(data) {
+        // Pega as estrelas acumuladas. Se for a 1ª pergunta da fase, começa com 0.
+        this.estrelasAcumuladas = data.estrelasAcumuladas || 0;
+        
+        // Mantém o nome da PRIMEIRA cena para salvar o progresso sempre na mesma chave
+        this.chaveFaseInicial = data.chaveFaseInicial || this.scene.key;
+    }
+
     preload(){
         this.load.image("correto", "assets/correto-novo.png")
         this.load.image("incorreto", "assets/incorreto-novo.png")
@@ -38,20 +32,15 @@ class BaseQuiz extends Phaser.Scene {
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png')
         this.load.image('btnext', 'assets/botoes/bt-next.png')
 
-        //Carrega os áudios
         this.load.audio("somCorreto", "assets/audio/correto.wav")
         this.load.audio("somErro", "assets/audio/incorreto.wav")
-
-        
     }
 
-    /**
-     * @method create
-     * @description Cria os elementos da cena, incluindo pergunta, botões de resposta interativos e feedback.
-     */
     create(){
+        // Variáveis de controle desta pergunta específica
+        this.errouNestaPergunta = false; 
+        this.podeClicar = true; 
 
-        // adicionando o som das respostas
         this.somCorreto = this.sound.add("somCorreto")
         this.somErro = this.sound.add("somErro")
 
@@ -68,9 +57,8 @@ class BaseQuiz extends Phaser.Scene {
             .setDepth(30)
             .setVisible(false);
 
-        // Configurações de estilo para as perguntas e respostas
         const quizTextStyle = {
-            fontFamily: 'Montserrat', // Nome exato definido no @font-face
+            fontFamily: 'Montserrat', 
             fontSize: '60px',
             fontStyle: 'bold',
             color: '#ffffff',
@@ -80,29 +68,21 @@ class BaseQuiz extends Phaser.Scene {
             align: 'center',
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         }
-        // configurando o estilo da pergunta 
+        
         const quizTextStyle2 = {
-            fontFamily: 'Montserrat', // Nome exato definido no @font-face
+            fontFamily: 'Montserrat', 
             fontSize: '66px',
             fontStyle: 'bold',
             color: '#283b94',
             stroke: '#000000',
             strokeThickness: 2,
             fontWeight: '600',
-        align: 'center',
-        padding: { left: 40, right: 40, top: 30, bottom: 30 }
-    };
+            align: 'center',
+            padding: { left: 40, right: 40, top: 30, bottom: 30 }
+        };
 
+        this.add.text(960, 200, this.perguntaTexto, quizTextStyle2).setOrigin(0.5)
 
-        // PERGUNTA
-        this.add.text(
-            960,
-            200,
-            this.perguntaTexto,
-            quizTextStyle2
-            ).setOrigin(0.5)
-
-        // POSIÇÕES DAS RESPOSTAS
         const pos = [
             [500,500],
             [1420,500],
@@ -110,106 +90,109 @@ class BaseQuiz extends Phaser.Scene {
             [1420,800]
         ]
         
-        // configurando o retangulo azul atrás da resposta em branco
         let objetos = []
 
-    for(let i=0;i<4;i++){
-
-        let bg = this.add.graphics()
-
-        bg.fillStyle(0x283b94,1)
-        
-        // deixando a ponta dele redonda
-        bg.fillRoundedRect(
-            pos[i][0] - this.tamanhos[i][0]/2,
-            pos[i][1] - this.tamanhos[i][1]/2,
-            this.tamanhos[i][0],
-            this.tamanhos[i][1],
-            30
-        )
-        
-        // deixando ele interativo e selecionando a largura e altura dele
-        bg.setInteractive(
-            new Phaser.Geom.Rectangle(
+        for(let i=0;i<4;i++){
+            let bg = this.add.graphics()
+            bg.fillStyle(0x283b94,1)
+            bg.fillRoundedRect(
                 pos[i][0] - this.tamanhos[i][0]/2,
                 pos[i][1] - this.tamanhos[i][1]/2,
                 this.tamanhos[i][0],
-                this.tamanhos[i][1]
-            ),
-            Phaser.Geom.Rectangle.Contains
-        )
-        // configurando o texto da resposta, deixando ele centralizado e com quebra de linha
-        let txt = this.add.text(
-            pos[i][0],
-            pos[i][1],
-            this.respostasTexto[i],
-            {
-                ...quizTextStyle,
-                wordWrap: { width: this.tamanhos[i][0] - 60 },
-                fixedWidth: this.tamanhos[i][0] - 60,
-                align: 'center'
+                this.tamanhos[i][1],
+                30
+            )
+            
+            bg.setInteractive(
+                new Phaser.Geom.Rectangle(
+                    pos[i][0] - this.tamanhos[i][0]/2,
+                    pos[i][1] - this.tamanhos[i][1]/2,
+                    this.tamanhos[i][0],
+                    this.tamanhos[i][1]
+                ),
+                Phaser.Geom.Rectangle.Contains
+            )
+            
+            let txt = this.add.text(
+                pos[i][0],
+                pos[i][1],
+                this.respostasTexto[i],
+                {
+                    ...quizTextStyle,
+                    wordWrap: { width: this.tamanhos[i][0] - 60 },
+                    fixedWidth: this.tamanhos[i][0] - 60,
+                    align: 'center'
+                }
+            ).setOrigin(0.5)
 
-            }
-        ).setOrigin(0.5)
-
-        objetos.push(bg)
-        objetos.push(txt)
-    
-    // fazendo com que tanto o retangulo quanto o texto sejam clicáveis e chamem a função de verificar resposta passando o índice da resposta e os objetos para serem desativados depois
-    bg.on('pointerdown', () => this.verificarResposta(i, objetos))
-    txt.setInteractive().on('pointerdown', () => this.verificarResposta(i, objetos))
-     
-    // configurando ação do botão voltar
-    this.btVoltar = this.add.image(120, 100, 'btvoltar')
-         .setScale(0.3)
-         .setInteractive()
-         .setDepth(10)
-
-    this.btVoltar.on('pointerdown', () => {
-        this.scene.start('MenuMaterias1')
-})
-}
-}
-
-    /**
-     * @method verificarResposta
-     * @param {number} indice - Índice da resposta selecionada (0-3).
-     * @param {Phaser.GameObjects.GameObject[]} objetos - Array de objetos gráficos a serem desativados após resposta.
-     * @description Verifica se a resposta selecionada é correta, fornece feedback visual e sonoro, e avança para a próxima fase se correto.
-     */
-    //criando variavel verificar resposta
-    verificarResposta(indice, objetos){
-
-
-    const largura = this.scale.width
-    const altura = this.scale.height
-
-    if(indice === this.respostaCorreta){
-
-         this.somCorreto.play()
-
-        this.Correto.setVisible(true)
-
-              // BOTÃO NEXT
-        this.btNext = this.add.image(largura - 150, altura - 100, 'btnext')
-            .setScale(0.90)
-            .setInteractive()
-            .setDepth(30)
-
-
-        this.btNext.on('pointerdown', () => {
-            this.scene.start(this.proximaFase)
-        })
-
-
-    }else{
-        // fazendo o som de erro tocar 
-        this.somErro.play()
-
-        // adicionando a imagem do feedback que a pessoa errou, e configurando para após 5 segundos voltar para o menu de fases
-        this.incorreto.setVisible(true)
-        this.time.delayedCall(1500, () => this.incorreto.setVisible(false)); 
+            objetos.push(bg)
+            objetos.push(txt)
+        
+            bg.on('pointerdown', () => this.verificarResposta(i, objetos))
+            txt.setInteractive().on('pointerdown', () => this.verificarResposta(i, objetos))
         }
+         
+        this.btVoltar = this.add.image(120, 100, 'btvoltar')
+             .setScale(0.3)
+             .setInteractive()
+             .setDepth(10)
 
+        this.btVoltar.on('pointerdown', () => {
+            this.scene.start('MenuMaterias1')
+        })
+    }
+
+    verificarResposta(indice, objetos){
+        if (!this.podeClicar) return; 
+
+        const largura = this.scale.width
+        const altura = this.scale.height
+
+        if(indice === this.respostaCorreta){
+            this.podeClicar = false; 
+
+            this.somCorreto.play()
+            this.Correto.setVisible(true)
+
+            // LÓGICA: +1 estrela se acertou direto, 0 se errou antes
+            let ganhouNesta = this.errouNestaPergunta ? 0 : 1;
+            
+            // Soma o ganho atual ao que já tinha acumulado das cenas anteriores
+            let novoTotal = this.estrelasAcumuladas + ganhouNesta;
+
+            console.log("✅ ACERTOU! Ganhou nesta: " + ganhouNesta + " | Total acumulado: " + novoTotal);
+
+            // SALVAMENTO: Atualiza o LocalStorage com o total acumulado até aqui
+            localStorage.setItem(this.chaveFaseInicial, novoTotal);
+            console.log("💾 Salvo no navegador: " + novoTotal + " estrelas para a chave: " + this.chaveFaseInicial);
+
+            this.btNext = this.add.image(largura - 150, altura - 100, 'btnext')
+                .setScale(0.90)
+                .setInteractive()
+                .setDepth(30)
+
+            this.btNext.on('pointerdown', () => {
+                // Passa o NOVO total e a chave da fase para a próxima cena
+                this.scene.start(this.proximaFase, { 
+                    estrelasAcumuladas: novoTotal, 
+                    chaveFaseInicial: this.chaveFaseInicial 
+                });
+            })
+
+        } else {
+            this.podeClicar = false; 
+            
+            // Marcou erro: esta pergunta agora vale 0 estrelas para o acumulado
+            this.errouNestaPergunta = true;
+            console.log("❌ ERROU! Estrela desta pergunta perdida.");
+
+            this.somErro.play()
+            this.incorreto.setVisible(true)
+
+            this.time.delayedCall(1500, () => {
+                this.incorreto.setVisible(false);
+                this.podeClicar = true; 
+            }); 
+        }
     }
 }
