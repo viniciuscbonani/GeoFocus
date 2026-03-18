@@ -34,6 +34,7 @@ class BaseQuiz extends Phaser.Scene {
         this.load.image("incorreto", "assets/incorreto-novo.png")
         this.load.script('webfont', 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js')
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png')
+        // (Opcional) Podemos remover o preload do btnext se ele não for mais usado nesta cena
         this.load.image('btnext', 'assets/botoes/bt-next.png')
 
         this.load.audio("somCorreto", "assets/audio/correto.wav")
@@ -176,7 +177,6 @@ class BaseQuiz extends Phaser.Scene {
                  // Lupa desligada = Volta tudo ao tamanho original
                  this.textoPergunta.setScale(1.0);
                  this.btVoltar.setScale(0.3);
-                 if (this.btNext) this.btNext.setScale(0.9); // Se o btNext já existir, volta ao normal
                  
                  // Volta o tamanho de todos os textos das alternativas
                  this.textosRespostas.forEach(texto => {
@@ -205,14 +205,11 @@ class BaseQuiz extends Phaser.Scene {
 
         if (!this.podeClicar) return; 
 
-        const largura = this.scale.width
-        const altura = this.scale.height
-
         if(indice === this.respostaCorreta){
             this.podeClicar = false; 
 
-            this.somCorreto.play()
-            this.Correto.setVisible(true)
+            this.somCorreto.play();
+            this.Correto.setVisible(true); // Exibe a imagem de acerto
 
             // LÓGICA: +1 estrela se acertou direto, 0 se errou antes
             let ganhouNesta = this.errouNestaPergunta ? 0 : 1;
@@ -226,23 +223,13 @@ class BaseQuiz extends Phaser.Scene {
             localStorage.setItem(this.chaveFaseInicial, novoTotal);
             console.log("💾 Salvo no navegador: " + novoTotal + " estrelas para a chave: " + this.chaveFaseInicial);
 
-            this.btNext = this.add.image(largura - 150, altura - 100, 'btnext')
-                .setScale(0.90)
-                .setInteractive()
-                .setDepth(30)
-            
-            // Adiciona a lupa no btNext gerado dinamicamente
-            this.configurarZoomLupa(this.btNext, 0.90);
-
-            this.btNext.on('pointerdown', () => {
-                if (!lupaQuizAtiva) {
-                    // Passa o NOVO total e a chave da fase para a próxima cena
-                    this.scene.start(this.proximaFase, { 
-                        estrelasAcumuladas: novoTotal, 
-                        chaveFaseInicial: this.chaveFaseInicial 
-                    });
-                }
-            })
+            // NOVA LÓGICA: Espera 1,5 segundos e muda de cena automaticamente!
+            this.time.delayedCall(1500, () => {
+                this.scene.start(this.proximaFase, { 
+                    estrelasAcumuladas: novoTotal, 
+                    chaveFaseInicial: this.chaveFaseInicial 
+                });
+            });
 
         } else {
             this.podeClicar = false; 
@@ -251,11 +238,11 @@ class BaseQuiz extends Phaser.Scene {
             this.errouNestaPergunta = true;
             console.log("❌ ERROU! Estrela desta pergunta perdida.");
 
-            this.somErro.play()
-            this.incorreto.setVisible(true)
+            this.somErro.play();
+            this.incorreto.setVisible(true); // Exibe a imagem de erro
 
             this.time.delayedCall(1500, () => {
-                this.incorreto.setVisible(false);
+                this.incorreto.setVisible(false); // Esconde a imagem de erro depois de 1.5s
                 this.podeClicar = true; 
             }); 
         }

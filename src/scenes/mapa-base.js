@@ -52,7 +52,7 @@ class BaseMapa extends Phaser.Scene {
         this.load.image("correto", "assets/correto-novo.png");
         this.load.image("incorreto", "assets/incorreto-novo.png");
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
-        this.load.image('btnext', 'assets/botoes/bt-next.png');
+        // O btnext foi removido daqui pois não será mais usado
 
         //Carrega os áudios
         this.load.audio("somCorreto", "assets/audio/correto.wav");
@@ -97,9 +97,6 @@ class BaseMapa extends Phaser.Scene {
         this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.3).setDepth(100);
         this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.3).setDepth(100);
 
-        // Botão para próxima fase (já criado como interativo, mas escondido)
-        this.btNext = this.add.image(9*L/10, 9*A/10, 'btnext').setScale(0.9).setVisible(false).setDepth(101).setInteractive();
-
         // Botão de Voltar ao menu
         this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
         
@@ -116,8 +113,7 @@ class BaseMapa extends Phaser.Scene {
             });
         };
 
-        // Aplica o efeito de lupa nos objetos
-        configurarZoomLupa(this.btNext, 0.9);
+        // Aplica o efeito de lupa nos objetos (Removido o btNext daqui também)
         configurarZoomLupa(this.mapa, 1.0); 
         configurarZoomLupa(this.texto, 1.0); 
         configurarZoomLupa(this.btVoltar, 0.3);
@@ -134,7 +130,6 @@ class BaseMapa extends Phaser.Scene {
                  botaoLupa.setAlpha(1); // Volta ao normal
                  
                  // lupa desligada = volta tudo ao tamanho original
-                 this.btNext.setScale(0.9);
                  this.mapa.setScale(1.0);
                  this.texto.setScale(1.0); 
                  this.btVoltar.setScale(0.3);
@@ -171,7 +166,15 @@ class BaseMapa extends Phaser.Scene {
                  localStorage.setItem(this.chaveFaseInicial, this.estrelasAcumuladas);
                  // ------------------------------------
 
-                 this.btNext.setVisible(true); // Botão de próxima fase aparece
+                 // NOVA LÓGICA DE TRANSIÇÃO AUTOMÁTICA
+                 // Espera 1,5 segundos (1500ms) e vai para a tela de resultados
+                 this.time.delayedCall(1500, () => {
+                     this.scene.start(this.proximaFase, {
+                         estrelasAcumuladas: this.estrelasAcumuladas,
+                         chaveFaseInicial: this.chaveFaseInicial
+                     });
+                 });
+
             } else {
                  this.somErro.play();
                  this.errouNestaFase = true; // Registra que errou para anular a estrela desta fase
@@ -184,16 +187,6 @@ class BaseMapa extends Phaser.Scene {
         this.btVoltar.on('pointerdown', () => {
             if (!lupaMapaAtiva) {
                 this.scene.start('MenuMaterias1');
-            }
-        });
-
-        // Evento do botão de próxima fase CORRIGIDO
-        this.btNext.on('pointerdown', () => {
-            if (!lupaMapaAtiva) {
-                this.scene.start(this.proximaFase, {
-                    estrelasAcumuladas: this.estrelasAcumuladas,
-                    chaveFaseInicial: this.chaveFaseInicial
-                });
             }
         });
     }

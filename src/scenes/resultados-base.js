@@ -54,19 +54,69 @@ class BaseResultados extends Phaser.Scene {
     }
 
     criarEstrelas(xCentral, yCentral) {
+        // Posições finais alinhadas no centro
         const espacamento = 300; 
-        const posicoesX = [xCentral - espacamento, xCentral, xCentral + espacamento];
+        const posicoesFinaisX = [xCentral - espacamento, xCentral, xCentral + espacamento];
+        const posicaoFinalY = yCentral;
+        const screenWidth = this.scale.width;
+        const screenHeight = this.scale.height;
 
-        for (let i = 0; i < 3; i++) {
-            if (i < this.estrelasAcumuladas) {
-                // ESTRELA GANHADA (Amarela)
-                // Forçamos o tamanho dela para 200x200 pixels
-                this.add.image(posicoesX[i], yCentral, "estrela").setDisplaySize(200, 200);
-            } else {
-                // ESTRELA VAZIA (Cinza)
-                // Forçamos um tamanho MAIOR (235x235) para compensar a borda transparente da imagem original
-                this.add.image(posicoesX[i], yCentral, "estrela-vazia").setDisplaySize(235, 235);
-            }
-        }
+        // --- CRIAR OBJETOS NAS POSIÇÕES FINAIS (OCULTOS NO INÍCIO) ---
+
+        // Estrela 1 (Esquerda)
+        let texture1 = (0 < this.estrelasAcumuladas) ? "estrela" : "estrela-vazia";
+        let size1 = (texture1 === "estrela-vazia") ? 235 : 200;
+        let estrela1 = this.add.image(posicoesFinaisX[0], posicaoFinalY, texture1)
+            .setDisplaySize(size1, size1)
+            .setAlpha(0); 
+
+        // Estrela 2 (Meio)
+        let texture2 = (1 < this.estrelasAcumuladas) ? "estrela" : "estrela-vazia";
+        let size2 = (texture2 === "estrela-vazia") ? 235 : 200;
+        let estrela2 = this.add.image(posicoesFinaisX[1], posicaoFinalY, texture2)
+            .setDisplaySize(size2, size2)
+            .setAlpha(0); 
+
+        // Estrela 3 (Direita)
+        let texture3 = (2 < this.estrelasAcumuladas) ? "estrela" : "estrela-vazia";
+        let size3 = (texture3 === "estrela-vazia") ? 235 : 200;
+        let estrela3 = this.add.image(posicoesFinaisX[2], posicaoFinalY, texture3)
+            .setDisplaySize(size3, size3)
+            .setAlpha(0); 
+
+
+        // --- ADICIONAR ANIMAÇÕES DE ENTRADA (TWEENS) ---
+
+        // Animação Estrela Esquerda (Vem do Canto Superior Esquerdo)
+        this.tweens.add({
+            targets: estrela1,
+            x: { from: -100, to: posicoesFinaisX[0] }, // Vem de fora da tela à esquerda
+            y: { from: -100, to: posicaoFinalY },      // Vem de fora da tela acima
+            alpha: { from: 0, to: 1 },
+            duration: 3000,
+            ease: 'Cubic.easeOut',
+            delay: 100 // Aparece quase na hora
+        });
+
+        // Animação Estrela Meio (Vem do Inferior do Meio)
+        this.tweens.add({
+            targets: estrela2,
+            y: { from: screenHeight + 100, to: posicaoFinalY }, // Vem de baixo da tela
+            alpha: { from: 0, to: 1 },
+            duration: 3000,
+            ease: 'Cubic.easeOut',
+            delay: 500 // Aparece depois da primeira
+        });
+
+        // Animação Estrela Direita (Vem do Canto Superior Direito)
+        this.tweens.add({
+            targets: estrela3,
+            x: { from: screenWidth + 100, to: posicoesFinaisX[2] }, // Vem de fora da tela à direita
+            y: { from: -100, to: posicaoFinalY },                   // Vem de fora da tela acima
+            alpha: { from: 0, to: 1 },
+            duration: 3000,
+            ease: 'Cubic.easeOut',
+            delay: 900 // Aparece por último
+        });
     }
 }
