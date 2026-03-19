@@ -105,7 +105,43 @@ Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e
 
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
-*Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
+**1. Objetivos Estratégicos**
+• Promover aprendizagem de Geografia de forma acessível para estudantes do Ensino Médio com baixa visão, utilizando interação via eye tracker.\
+• Reduzir o esforço cognitivo e visual no processo de aprendizagem por meio de uma interface simplificada, com alto contraste e organização visual adequada.\
+• Garantir uma experiência educacional inclusiva, interativa e centrada no usuário, alinhada aos princípios de acessibilidade e design universal.\
+• Desenvolver um recurso pedagógico digital que auxilie professores no ensino de conteúdos geográficos de forma mais engajadora e eficaz.\
+
+**2. Metas SMART**
+
+• Alcançar taxa de conclusão de atividades ≥ 80% no protótipo funcional do jogo até o fim do primeiro mês de uso. \
+• Garantir que pelo menos 90% dos usuários consigam navegar entre telas e iniciar atividades utilizando exclusivamente o eye tracker após o primeiro uso, até a validação do MVP.\
+• Garantir que 100% dos usuários consigam navegar entre telas e iniciar atividades utilizando exclusivamente o eye tracker, sem ajuda externa, no produto final.\
+• Implementar 3 mecânicas jogáveis distintas (quiz, mapas interativos e atividades de associação) totalmente funcionais e integradas ao sistema até a sprint 4.\
+• Desenvolver e integrar um banco com no mínimo 30 questões de Geografia, distribuídas em diferentes níveis de dificuldade, até a versão final do protótipo.\
+• Assegurar que 100% das telas do sistema atendam aos critérios básicos de acessibilidade visual (alto contraste, legibilidade e organização) até a fase final de validação.
+
+
+**3. Indicadores (KPIs) e metas associadas.**
+
+• Taxa de conclusão de atividades (%). \
+ -≥ 80% de conclusão no protótipo final. \
+• Taxa de sucesso na navegação (%). \
+ -≥ 90% dos usuários navegando sem auxílio após o primeiro uso. \
+• Taxa de erro na interação (%).\
+ -≤ 5% de erros durante a interação com eyetracker no MVP. \
+• Tempo médio para conclusão das atividades (minutos). \
+-≤ 5 minutos por atividade. \
+• Cobertura de mecânicas implementadas. (%) \
+ -100% das mecânicas planejadas e implementadas até a sprint 4. \
+• Quantidade de questões implementadas (n). \
+-≥ 50 questões inseridas no sistema. \
+• Nível de conformidade com acessibilidade (%). \
+-100% das telas atendendo aos critérios de acessibilidade visual. \
+• Estabilidade do sistema (nº de falhas críticas). \
+-0 falhas críticas no fluxo completo. \
+• Nível de satisfação dos usuários (%). \
+-≥ 95% de avaliação positiva em testes com usuários.
+
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
