@@ -71,7 +71,7 @@ class BaseMenuFases extends Phaser.Scene {
             .setOrigin(0.5)
             .setInteractive();
             
-        this.btVoltar = this.add.image(largura / 10, altura / 10, 'btvoltar')
+        this.btVoltar = this.add.image(largura / 10 + 10, altura / 10 + 10, 'btvoltar')
             .setScale(0.3)
             .setInteractive();
 

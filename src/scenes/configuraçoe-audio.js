@@ -31,15 +31,12 @@ class TelaConfiguracoes extends Phaser.Scene {
         this.add.text(L / 2, 200, 'ÁUDIO', quizTextStyle2).setOrigin(0.5);
 
         // Botão de voltar
-        let btVoltar = this.add.image(150, 150, 'btvoltar').setScale(0.3).setInteractive();
+        let btVoltar = this.add.image(180, 180, 'btvoltar').setScale(0.3).setInteractive();
         btVoltar.on('pointerdown', () => {
             this.scene.start('WelcomeScene'); // Ajuste para o seu menu correto
         });
 
-
-        // ==========================================
         // SISTEMA DE VOLUME
-        // ==========================================
 
         const yVolume = A / 2 + 50; // Altura onde ficarão os botões
         const xMenos = L / 2 - 400; // Posição do botão de Menos
