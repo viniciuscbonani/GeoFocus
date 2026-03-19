@@ -24,7 +24,7 @@ class MenuEspacoUrbano extends BaseMenuFases {
      * @description Inicializa o menu de Espaço Urbano com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuEspacoUrbano", "ESPAÇO URBANO", "EmDesenvolvimento", "EmDesenvolvimento", "EmDesenvolvimento")
+        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1", "EmDesenvolvimento", "EmDesenvolvimento")
     }
 }
 
@@ -84,6 +84,6 @@ class MenuMeioAmbiente extends BaseMenuFases {
      * @description Inicializa o menu de Meio Ambiente com cenas em desenvolvimento.
      */
     constructor() {
-                super("menuMeioAmbiente", "MEIO AMBIENTE", "EmDesenvolvimento", "EmDesenvolvimento", "EmDesenvolvimento")
+                super("menuMeioAmbiente", "MEIO AMBIENTE", "QuizMeioAmbiente1", "QuizMeioAmbiente2", "EmDesenvolvimento")
     }
 }

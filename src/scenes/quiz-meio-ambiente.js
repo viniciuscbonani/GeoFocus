@@ -13,19 +13,19 @@ class QuizMeioAmbiente1 extends BaseQuiz {
         super(
             "QuizMeioAmbiente1",
 
-            "QUAIS ERAM OS DOIS PAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
+            "A BIODIVERSIDADE É \nIMPORTANTE PORQUE: ",
 
             [
-                "ISRAEL E CHINA",
-                "TURQUIA E GRÉCIA",
-                "REINO UNIDO E\nFRANÇA",
-                "ESTADOS UNIDOS E\nUNIÃO SOVIÉTICA"
+                "MANTÉM EQUILÍBRIO \nECOLÓGICO",
+                "REDUZ PRODUÇÃO",
+                "AUMENTA \nPOLUIÇÃO",
+                "DIMINUI \nRECURSOS"
             ],
 
-            3,
+            0,
 
             [
-                [650,130],
+                [650,220],
                 [750,130],
                 [650,180],
                 [800,180],
@@ -50,19 +50,19 @@ class QuizMeioAmbiente2 extends BaseQuiz {
         super(
             "QuizMeioAmbiente2",
 
-            "SANÇÕES ECONÔMICAS\n SÃO:",
+            "MUDANÇAS CLIMÁTICAS \nINTESIFICAM:",
 
             [
-                "TRATADOS CULTURAIS",
-                "ACORDOS COMERCIAIS",
-                "MEDIDAS PUNITIVAS",
-                "AJUDA\nHUMANITÁRIA"
+                "EVENTOS CLIMÁTICOS \nEXTREMOS",
+                "ESTABILIDADE \nTÉRMICA",
+                "CHUVAS REGULARES",
+                "TEMPERATURAS \CONSTANTES"
             ],
 
-            2,
+            0,
 
             [
-                [600,180],
+                [600,200],
                 [600,180],
                 [500,180],
                 [650,180]
