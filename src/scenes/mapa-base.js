@@ -98,7 +98,7 @@ class BaseMapa extends Phaser.Scene {
         this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.3).setDepth(100);
 
         // Botão de Voltar ao menu
-        this.btVoltar = this.add.image(L/10, A/10, 'btvoltar').setScale(0.3).setInteractive();
+        this.btVoltar = this.add.image(L/10 + 10, A/10 + 10, 'btvoltar').setScale(0.3).setInteractive();
         
         // --- FUNÇÃO MODULAR DA LUPA ---
         const configurarZoomLupa = (objeto, escalaOriginal) => {

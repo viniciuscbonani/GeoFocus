@@ -148,7 +148,7 @@ class BaseQuiz extends Phaser.Scene {
             this.configurarZoomLupa(txt, 1.0);
         }
          
-        this.btVoltar = this.add.image(120, 100, 'btvoltar')
+        this.btVoltar = this.add.image(180, 180, 'btvoltar')
              .setScale(0.3)
              .setInteractive()
              .setDepth(10)
