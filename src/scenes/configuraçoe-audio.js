@@ -33,7 +33,7 @@ class TelaConfiguracoes extends Phaser.Scene {
         // Botão de voltar
         let btVoltar = this.add.image(150, 150, 'btvoltar').setScale(0.3).setInteractive();
         btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuMaterias1'); // Ajuste para o seu menu correto
+            this.scene.start('WelcomeScene'); // Ajuste para o seu menu correto
         });
 
 
