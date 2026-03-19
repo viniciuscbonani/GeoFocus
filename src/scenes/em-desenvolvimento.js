@@ -43,7 +43,7 @@ class EmDesenvolvimento extends Phaser.Scene {
         // Botão de Voltar ao menu
         this.btVoltar = this.add.image(largura / 10, altura / 10, 'btvoltar').setScale(0.3).setInteractive();
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('MenuMaterias1')
+            this.scene.start('WelcomeScene')
         })
     }
 
