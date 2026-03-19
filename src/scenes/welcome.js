@@ -56,7 +56,7 @@ class WelcomeScene extends Phaser.Scene {
             .setScale(1.0);
 
         botaoConfiguracao.on("pointerdown", () => {
-            this.scene.start('EmDesenvolvimento');
+            this.scene.start('TelaConfiguracoes');
         })
 
 
