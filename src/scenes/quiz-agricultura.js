@@ -13,20 +13,20 @@ class QuizAgricultura1 extends BaseQuiz {
         super(
             "QuizAgricultura1",
 
-            "QUAIS ERAM OS DOIS PAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
+            " A REFORMA AGRÁRIA BUSCA:",
 
             [
-                "ISRAEL E CHINA",
-                "TURQUIA E GRÉCIA",
-                "REINO UNIDO E\nFRANÇA",
-                "ESTADOS UNIDOS E\nUNIÃO SOVIÉTICA"
+                "CONCENTRAR \nTERRAS",
+                "MELHOR DISTRIBUIR PROPRIEDADES RURAIS",
+                "REDUZIR \nPRODUÇÃO",
+                "INDUSTRIALIZAR \nCIDADES"
             ],
 
-            3,
+        1,
 
             [
                 [650,130],
-                [750,130],
+                [765,210],
                 [650,180],
                 [800,180],
             ],
@@ -50,21 +50,21 @@ class QuizAgricultura2 extends BaseQuiz {
         super(
             "QuizAgricultura2",
 
-            "SANÇÕES ECONÔMICAS\n SÃO:",
+            "ÊXODO RURAL SIGNIFICA:",
 
             [
-                "TRATADOS CULTURAIS",
-                "ACORDOS COMERCIAIS",
-                "MEDIDAS PUNITIVAS",
-                "AJUDA\nHUMANITÁRIA"
+                "CRESCIMENTO \nAGRÍCOLA",
+                " MIGRAÇÃO DO CAMPO \nPARA A CIDADE",
+                "RETORNO AO \nCAMPO",
+                "EXPANSÃO \nINDUSTRIAL"
             ],
 
-            2,
+            1,
 
             [
                 [600,180],
-                [600,180],
-                [500,180],
+                [600,210],
+                [600,200],
                 [650,180]
             ],
             "QuizAgricultura3"
