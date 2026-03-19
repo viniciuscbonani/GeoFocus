@@ -162,7 +162,7 @@ class QuizGeoFisica5 extends BaseQuiz {
         super(
             "QuizGeoFisica5",
 
-            "CHUVAS OROGRÁFICAS OCORREM QUANDO:",
+            "CHUVAS OROGRÁFICAS \nOCORREM QUANDO:",
 
             [
                 "O AR SOBE AO ENCONTRAR RELEVO ELEVADO",
