@@ -114,6 +114,8 @@ Outro risco identificado é a falha na integração entre telas e fluxos do jogo
 Por fim, destaca-se o risco relacionado à mecânica de arrastar com o olhar, que pode apresentar dificuldades de precisão e controle por parte do usuário. Esse risco possui probabilidade alta e impacto médio, sendo classificado como alto. A resposta consiste na simplificação da mecânica, ampliação das áreas de interação, utilização de feedback visual durante o movimento e realização de testes iterativos com usuários reais.
 Dessa forma, a Matriz de Riscos do GeoFocus apresenta uma relação clara entre probabilidade e impacto de cada risco identificado, além de planos de resposta concretos e aplicáveis. A adoção de uma abordagem iterativa baseada em TAPI permite não apenas mitigar os riscos ao longo do desenvolvimento, mas também aprimorar continuamente a qualidade técnica, pedagógica e de usabilidade do projeto, contribuindo para a entrega de um produto funcional, acessível e alinhado aos seus objetivos.
 
+Referências na seção 7
+
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
 **1. Objetivos Estratégicos**
@@ -624,6 +626,18 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 "Porter's Five Forces Explained and How to Use the Model" disponível em: https://www.investopedia.com/terms/p/porter.asp
 
 "Porter's Five Forces Explained and How to Use the Model:" https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy
+
+**Referências seção 1.1.6:**
+
+"Risk Managment":https://www.pmi.org/learning/library/risk-management-9096
+
+"O que é e como fazer gerenciamento de riscos" : https://sebrae.com.br/sites/PortalSebrae/o-que-e-e-como-fazer-gerenciamento-de-riscos,64a2c53a24187810VgnVCM1000001b00320aRCRD
+
+"Iterative User Interface Design" : https://www.nngroup.com/articles/iterative-design/
+
+
+
+
 
 # <a name="c8"></a>Anexos
 
