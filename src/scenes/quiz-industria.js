@@ -22,7 +22,7 @@ class QuizIndustria1 extends BaseQuiz {
                 "O CONSUMO\n CAI"
             ],
 
-            2,
+            1,
 
             [
                 [650,150],
@@ -50,13 +50,13 @@ class QuizIndustria2 extends BaseQuiz {
         super(
             "QuizIndustria2",
 
-            "SANÇÕES ECONÔMICAS\n SÃO:",
+            "A TERCEIRA REVOLUÇÃO \nINDUSTRIAL RELACIONA-SE À:",
 
             [
-                "TRATADOS CULTURAIS",
-                "ACORDOS COMERCIAIS",
-                "MEDIDAS PUNITIVAS",
-                "AJUDA\nHUMANITÁRIA"
+                "MÁQUINA A VAPOR",
+                "ELETRICIDADE",
+                "TECNOLOGIA \nDIGITAL E \nINFORMÁTICA",
+                "AGRICULTURA \nMECANIZADA"
             ],
 
             2,
@@ -64,7 +64,7 @@ class QuizIndustria2 extends BaseQuiz {
             [
                 [600,180],
                 [600,180],
-                [500,180],
+                [600,220],
                 [650,180]
             ],
             "QuizIndustria3"
