@@ -87,24 +87,24 @@ class QuizGeopolitica3 extends BaseQuiz {
         super(
             "QuizGeopolitica3",
 
-            "A MONOCULTURA PODE\nCAUSAR:",
+            "MULTIPOLARIDADE INDICA:",
 
             [
-                "DIVERSIFICAÇÃO\nAGRÍCOLA",
-                "DESGASTE DO\nSOLO",
-                "MAIOR\nBIODIVERSIDADE",
-                "MENOS\nEROSÃO"
+                "UM ÚNICO PAÍS \nDOMINANTE",
+                " VÁRIOS CENTROS DE \nPODER MUNDIAL",
+                "AUSÊNCIA DE \nPODER",
+                "DOMÍNIO \nREGIONAL"
             ],
 
             1,
 
             [
                 [700,200],
-                [600,200],
+                [800,200],
                 [700,200],
-                [500,200]
+                [600,200]
             ],
-            "QuizGeopolitica4"
+            "ResultadoGeoPolitica"
         );
     }
 }
