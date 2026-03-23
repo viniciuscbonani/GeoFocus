@@ -87,24 +87,24 @@ class QuizMeioAmbiente3 extends BaseQuiz {
         super(
             "QuizMeioAmbiente3",
 
-            "A MONOCULTURA PODE\nCAUSAR:",
+            "DESENVOLVIMENTO \nSUSTENTÁVEL EQUILIBRA:",
 
             [
-                "DIVERSIFICAÇÃO\nAGRÍCOLA",
-                "DESGASTE DO\nSOLO",
-                "MAIOR\nBIODIVERSIDADE",
-                "MENOS\nEROSÃO"
+                "LUCRO APENAS",
+                "PRODUÇÃO \nINDUSTRIAL",
+                "ECONOMIA \nSOCIEDADE E MEIO \nAMBIENTE",
+                "CONSUMO \nELEVADO"
             ],
 
-            1,
+            2,
 
             [
                 [700,200],
                 [600,200],
-                [700,200],
+                [750,250],
                 [500,200]
             ],
-            "QuizMeioAmbiente4"
+            "ResultadoMeioAmbiente"
         );
     }
 }
