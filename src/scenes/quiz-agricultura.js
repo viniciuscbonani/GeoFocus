@@ -104,7 +104,7 @@ class QuizAgricultura3 extends BaseQuiz {
                 [700,200],
                 [500,200]
             ],
-            "QuizAgricultura4"
+            "ResultadoAgricultura"
         );
     }
 }
