@@ -119,6 +119,7 @@ Referências na seção 7
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
 **1. Objetivos Estratégicos**
+
 • Promover aprendizagem de Geografia de forma acessível para estudantes do Ensino Médio com baixa visão, utilizando interação via eye tracker.\
 • Reduzir o esforço cognitivo e visual no processo de aprendizagem por meio de uma interface simplificada, com alto contraste e organização visual adequada.\
 • Garantir uma experiência educacional inclusiva, interativa e centrada no usuário, alinhada aos princípios de acessibilidade e design universal.\
@@ -138,20 +139,28 @@ Referências na seção 7
 
 • Taxa de conclusão de atividades (%). \
  -≥ 80% de conclusão no protótipo final. \
+
 • Taxa de sucesso na navegação (%). \
  -≥ 90% dos usuários navegando sem auxílio após o primeiro uso. \
+
 • Taxa de erro na interação (%).\
  -≤ 5% de erros durante a interação com eyetracker no MVP. \
+
 • Tempo médio para conclusão das atividades (minutos). \
 -≤ 5 minutos por atividade. \
+
 • Cobertura de mecânicas implementadas. (%) \
  -100% das mecânicas planejadas e implementadas até a sprint 4. \
+
 • Quantidade de questões implementadas (n). \
 -≥ 50 questões inseridas no sistema. \
+
 • Nível de conformidade com acessibilidade (%). \
 -100% das telas atendendo aos critérios de acessibilidade visual. \
+
 • Estabilidade do sistema (nº de falhas críticas). \
 -0 falhas críticas no fluxo completo. \
+
 • Nível de satisfação dos usuários (%). \
 -≥ 95% de avaliação positiva em testes com usuários.
 
@@ -621,6 +630,7 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 # <a name="c7"></a>7. Referências (sprint 5)
 **Referências seção 1.1.1.1:**
+
 "The Five Forces:" https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
 
 "Porter's Five Forces Explained and How to Use the Model" disponível em: https://www.investopedia.com/terms/p/porter.asp
@@ -635,7 +645,13 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 "Iterative User Interface Design" : https://www.nngroup.com/articles/iterative-design/
 
+**Referências seção 1.1.7:**
 
+"Metas SMART: entenda o que são e aprenda a definir as suas" disponível em: https://www.rdstation.com/blog/vendas/metas-smart/
+
+Human-Computer Interaction (campo teórico geral que sustenta métricas como tempo de tarefa, erro e eficiência): https://www.figma.com/resource-library/human-computer-interaction/
+
+"Guia definitivo sobre KPIs": https://www.totvs.com/blog/negocios/o-que-e-kpi/
 
 
 
