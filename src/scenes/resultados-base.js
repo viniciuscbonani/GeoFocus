@@ -118,5 +118,20 @@ class BaseResultados extends Phaser.Scene {
             ease: 'Cubic.easeOut',
             delay: 900 // Aparece por último
         });
+
+        // --- CRONÔMETRO DE POSIÇÕES NO CONSOLE ---
+        let contadorSegundos = 0;
+
+        this.time.addEvent({
+            delay: 1000, // Tempo de espera: 1000ms = 1 segundo
+            repeat: 3,   // Vai repetir mais 3 vezes (cobrindo o segundo 1, 2, 3 e 4)
+            callback: () => {
+                contadorSegundos++;
+                console.log(`--- Tempo de Animação: ${contadorSegundos} segundo(s) ---`);
+                console.log(`Estrela 1 (Esquerda): X = ${estrela1.x.toFixed(2)}, Y = ${estrela1.y.toFixed(2)}`);
+                console.log(`Estrela 2 (Meio):     X = ${estrela2.x.toFixed(2)}, Y = ${estrela2.y.toFixed(2)}`);
+                console.log(`Estrela 3 (Direita):  X = ${estrela3.x.toFixed(2)}, Y = ${estrela3.y.toFixed(2)}\n\n`);
+            }
+        });
     }
 }
