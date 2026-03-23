@@ -5,17 +5,13 @@ class BaseResultados extends Phaser.Scene {
     }
 
     init(data) {
-        // Pega as estrelas que vieram na "mochila" da cena anterior (o mapa ou quiz)
         if (data && data.estrelasAcumuladas !== undefined) {
             this.estrelasAcumuladas = data.estrelasAcumuladas;
         } else {
-            this.estrelasAcumuladas = 0; // Se der erro, garante que não fica undefined
+            this.estrelasAcumuladas = 0; 
         }
 
-        // Garante que pega o nome da fase correto, senão usa "MATÉRIA" como fallback
         this.chaveFaseInicial = (data && data.chaveFaseInicial) ? data.chaveFaseInicial : "MATÉRIA";
-        
-        // Define a fase de destino ao clicar em avançar
         this.proximaFase = "MenuMaterias1";
     }
 
@@ -37,14 +33,11 @@ class BaseResultados extends Phaser.Scene {
             align: 'center'
         };
 
-        // Texto de Parabéns com o nome da fase que o jogador acabou de concluir
         this.add.text(L / 2, A * 0.2, `PARABÉNS! VOCÊ CONCLUIU:\n${this.chaveFaseInicial}`, estiloTexto)
             .setOrigin(0.5);
 
-        // Chama a função das estrelas
         this.criarEstrelas(L / 2, A / 2);
 
-        // Botão para voltar/avançar para o menu
         this.add.image(L / 2, A * 0.8, 'btNext')
             .setInteractive()
             .setScale(0.8)
@@ -54,83 +47,83 @@ class BaseResultados extends Phaser.Scene {
     }
 
     criarEstrelas(xCentral, yCentral) {
-        // Posições finais alinhadas no centro
         const espacamento = 300; 
         const posicoesFinaisX = [xCentral - espacamento, xCentral, xCentral + espacamento];
         const posicaoFinalY = yCentral;
         const screenWidth = this.scale.width;
         const screenHeight = this.scale.height;
 
-        // --- CRIAR OBJETOS NAS POSIÇÕES FINAIS (OCULTOS NO INÍCIO) ---
-
-        // Estrela 1 (Esquerda)
+        // --- CRIAR OBJETOS NAS POSIÇÕES INICIAIS ---
         let texture1 = (0 < this.estrelasAcumuladas) ? "estrela" : "estrela-vazia";
         let size1 = (texture1 === "estrela-vazia") ? 235 : 200;
-        let estrela1 = this.add.image(posicoesFinaisX[0], posicaoFinalY, texture1)
+        let estrela1 = this.add.image(-100, -100, texture1)
             .setDisplaySize(size1, size1)
             .setAlpha(0); 
 
-        // Estrela 2 (Meio)
         let texture2 = (1 < this.estrelasAcumuladas) ? "estrela" : "estrela-vazia";
         let size2 = (texture2 === "estrela-vazia") ? 235 : 200;
-        let estrela2 = this.add.image(posicoesFinaisX[1], posicaoFinalY, texture2)
+        let estrela2 = this.add.image(posicoesFinaisX[1], screenHeight + 100, texture2)
             .setDisplaySize(size2, size2)
             .setAlpha(0); 
 
-        // Estrela 3 (Direita)
         let texture3 = (2 < this.estrelasAcumuladas) ? "estrela" : "estrela-vazia";
         let size3 = (texture3 === "estrela-vazia") ? 235 : 200;
-        let estrela3 = this.add.image(posicoesFinaisX[2], posicaoFinalY, texture3)
+        let estrela3 = this.add.image(screenWidth + 100, -100, texture3)
             .setDisplaySize(size3, size3)
             .setAlpha(0); 
 
 
-        // --- ADICIONAR ANIMAÇÕES DE ENTRADA (TWEENS) ---
+        // --- ANIMAÇÕES (DELAYS ZERADOS PARA BATER COM O CRONÔMETRO) ---
 
-        // Animação Estrela Esquerda (Vem do Canto Superior Esquerdo)
         this.tweens.add({
             targets: estrela1,
-            x: { from: -100, to: posicoesFinaisX[0] }, // Vem de fora da tela à esquerda
-            y: { from: -100, to: posicaoFinalY },      // Vem de fora da tela acima
-            alpha: { from: 0, to: 1 },
+            x: { value: posicoesFinaisX[0], ease: 'Linear' },     // MU (X Constante)
+            y: { value: posicaoFinalY, ease: 'Quad.easeOut' },    // MUV (Y Freando)
+            alpha: { value: 1, ease: 'Linear' },
             duration: 3000,
-            ease: 'Cubic.easeOut',
-            delay: 100 // Aparece quase na hora
+            delay: 0 // Removido para sincronizar perfeitamente
         });
 
-        // Animação Estrela Meio (Vem do Inferior do Meio)
         this.tweens.add({
             targets: estrela2,
-            y: { from: screenHeight + 100, to: posicaoFinalY }, // Vem de baixo da tela
-            alpha: { from: 0, to: 1 },
-            duration: 3000,
-            ease: 'Cubic.easeOut',
-            delay: 500 // Aparece depois da primeira
+            y: { value: posicaoFinalY, ease: 'Quad.easeOut' }, 
+            alpha: { value: 1, ease: 'Linear' },
+            duration: 3000,                                     
+            delay: 0 
         });
 
-        // Animação Estrela Direita (Vem do Canto Superior Direito)
         this.tweens.add({
             targets: estrela3,
-            x: { from: screenWidth + 100, to: posicoesFinaisX[2] }, // Vem de fora da tela à direita
-            y: { from: -100, to: posicaoFinalY },                   // Vem de fora da tela acima
-            alpha: { from: 0, to: 1 },
-            duration: 3000,
-            ease: 'Cubic.easeOut',
-            delay: 900 // Aparece por último
+            x: { value: posicoesFinaisX[2], ease: 'Linear' },     // MU (X Constante)
+            y: { value: posicaoFinalY, ease: 'Quad.easeOut' },    // MUV (Y Freando)
+            alpha: { value: 1, ease: 'Linear' },
+            duration: 3000,                                         
+            delay: 0 
         });
 
-        // --- CRONÔMETRO DE POSIÇÕES NO CONSOLE ---
+        // --- CRONÔMETRO DE POSIÇÕES (AJUSTADO PARA 3 SEGUNDOS) ---
         let contadorSegundos = 0;
 
         this.time.addEvent({
-            delay: 1000, // Tempo de espera: 1000ms = 1 segundo
-            repeat: 3,   // Vai repetir mais 3 vezes (cobrindo o segundo 1, 2, 3 e 4)
+            delay: 1000, 
+            repeat: 2,   // Agora repete apenas nos segundos 1, 2 e 3
             callback: () => {
                 contadorSegundos++;
                 console.log(`--- Tempo de Animação: ${contadorSegundos} segundo(s) ---`);
-                console.log(`Estrela 1 (Esquerda): X = ${estrela1.x.toFixed(2)}, Y = ${estrela1.y.toFixed(2)}`);
-                console.log(`Estrela 2 (Meio):     X = ${estrela2.x.toFixed(2)}, Y = ${estrela2.y.toFixed(2)}`);
-                console.log(`Estrela 3 (Direita):  X = ${estrela3.x.toFixed(2)}, Y = ${estrela3.y.toFixed(2)}\n\n`);
+                
+                // Arredondando para ter números cravados no log
+                let x1 = Math.round(estrela1.x);
+                let y1 = Math.round(estrela1.y);
+                
+                let x2 = Math.round(estrela2.x);
+                let y2 = Math.round(estrela2.y);
+                
+                let x3 = Math.round(estrela3.x);
+                let y3 = Math.round(estrela3.y);
+
+                console.log(`Estrela 1 (Esq): X = ${x1}, Y = ${y1}`);
+                console.log(`Estrela 2 (Meio): X = ${x2}, Y = ${y2}`);
+                console.log(`Estrela 3 (Dir):  X = ${x3}, Y = ${y3}\n\n`);
             }
         });
     }
