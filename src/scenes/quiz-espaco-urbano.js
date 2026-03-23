@@ -104,7 +104,7 @@ class QuizEspacoUrbano3 extends BaseQuiz {
                 [700,200],
                 [900,200]
             ],
-            "QuizEspacoUrbano4"
+            "ResultadoEspacoUrbano"
         );
     }
 }
