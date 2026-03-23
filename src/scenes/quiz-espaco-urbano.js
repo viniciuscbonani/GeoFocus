@@ -50,21 +50,21 @@ class QuizEspacoUrbano2 extends BaseQuiz {
         super(
             "QuizEspacoUrbano2",
 
-            "SANÇÕES ECONÔMICAS\n SÃO:",
+            "CIDADE GLOBAL É AQUELA \nCOM:",
 
             [
-                "TRATADOS CULTURAIS",
-                "ACORDOS COMERCIAIS",
-                "MEDIDAS PUNITIVAS",
-                "AJUDA\nHUMANITÁRIA"
+                "FORTE INFLUÊNCIA ECONÕMICA \nINTERNACIONAL",
+                "ECONOMIA \nRURAL",
+                "ISOLAMENTO \nCOMERCIAL",
+                "BAIXA \nPOPULAÇÃO",
             ],
 
-            2,
+            0,
 
             [
-                [600,180],
-                [600,180],
-                [500,180],
+                [800,220],
+                [600,200],
+                [700,200],
                 [650,180]
             ],
             "QuizEspacoUrbano3"
@@ -87,22 +87,22 @@ class QuizEspacoUrbano3 extends BaseQuiz {
         super(
             "QuizEspacoUrbano3",
 
-            "A MONOCULTURA PODE\nCAUSAR:",
+            "PLANEJAMENTO URBANO \nBUSCA:",
 
             [
-                "DIVERSIFICAÇÃO\nAGRÍCOLA",
-                "DESGASTE DO\nSOLO",
-                "MAIOR\nBIODIVERSIDADE",
-                "MENOS\nEROSÃO"
+                "DIMINUIR \nMORADIAS",
+                "ORGANIZAR O \nCRESCIMENTO DA \nCIDADE",
+                "REDUZIR \nSERVIÇOS",
+                "AUMENTAR \nCONGESTIONAMENTOS"
             ],
 
             1,
 
             [
                 [700,200],
-                [600,200],
+                [800,250],
                 [700,200],
-                [500,200]
+                [900,200]
             ],
             "QuizEspacoUrbano4"
         );

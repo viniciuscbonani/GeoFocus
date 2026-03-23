@@ -24,7 +24,7 @@ class MenuEspacoUrbano extends BaseMenuFases {
      * @description Inicializa o menu de Espaço Urbano com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1", "EmDesenvolvimento", "EmDesenvolvimento")
+        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1", "QuizEspacoUrbano2", "QuizEspacoUrbano3")
     }
 }
 
