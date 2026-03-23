@@ -104,7 +104,7 @@ class QuizGeoFisica3 extends BaseQuiz {
                 [800,180],
                 [600,180]
             ],
-            "QuizGeoFisica4"
+            "ResultadoGeofisica"
         );
     }
 }
