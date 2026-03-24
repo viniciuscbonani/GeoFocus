@@ -493,7 +493,88 @@ A navegação foi projetada para ser linear e previsível, sem menus complexos o
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
-*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
+A implementação Matemática de Animação/MovimentoEsta seção detalha a implementação matemática construída para a animação das estrelas de recompensa na tela de resultados do jogo (cena BaseResultados).
+
+A animação consiste em três estrelas que surgem de fora da tela e convergem para o centro. Para fins de demonstração dos cálculos físicos, utilizaremos os parâmetros da Estrela 1 (Esquerda), assumindo uma resolução de tela padrão de 1920x1080 (onde o centro $X$ é 960 e o centro $Y$ é 540).
+
+Para estruturar o movimento sem o uso de funções prontas de tween da biblioteca Phaser, criamos um array chamado this.estrelasAnimadas que armazena os parâmetros físicos de cada objeto.
+
+a) e b) Tempo total e Posições Iniciais/FinaisFoi determinado que o tempo total da trajetória (tempoTotal) de cada estrela seria de exatamente 3 segundos. As posições da Estrela 1 foram parametrizadas da seguinte forma:Posição Inicial: $x_i = -100$ e $y_i = -100$ (fora da tela, no canto superior esquerdo).
+
+Posição Final: O $x_f$ é o centro da tela menos um espaçamento de 300 pixels ($960 - 300 = 660$), e o $y_f$ é o centro da tela ($540$).Tempo Total: $t = 3$ segundos.
+
+No código, isso é parametrizado na função criarEstrelas:
+``` javascript
+this.estrelasAnimadas.push({ 
+    sprite: estrela1,
+    xInicial: -100, yInicial: -100,
+    xFinal: posicoesFinaisX[0], yFinal: posicaoFinalY,
+    tempoTotal: 3, tempoDecorrido: 0, delay: 0.1, ativa: false
+});
+```
+
+Após a definição, estabeleceu-se que o eixo X se comportaria em Movimento Uniforme (MU) (velocidade constante), enquanto o eixo Y operaria em Movimento Uniformemente Variado (MUV) (aceleração constante).
+
+c) e d) Movimento Uniforme (MU) no Eixo XPara o eixo X, a velocidade é constante. Isolando a velocidade ($v_x$) na função horária da posição do MU, temos:$$v_x = \frac{x_f - x_i}{t}$$
+
+Substituindo os valores numéricos do nosso modelo:
+
+$$v_x = \frac{660 - (-100)}{3}$$
+$$v_x = \frac{760}{3} \approx 253.33 \text{ pixels/s}$$
+
+A função matemática que representa a coordenada no eixo X ao longo do tempo é definida por $S(t) = S_0 + v_x \cdot t$. Substituindo os valores:$$x(t) = -100 + 253.33 \cdot t$$
+
+No código, executado a cada frame na função update(), essa lógica foi transcrita isolando as variáveis para garantir adaptação a qualquer tamanho de tela:
+
+``` javascript
+// --- 1. EIXO X: MOVIMENTO UNIFORME (MU) ---
+let velocidadeX = (dados.xFinal - dados.xInicial) / dados.tempoTotal;
+let novoX = dados.xInicial + (velocidadeX * dados.tempoDecorrido);
+```
+
+e), f) e g) Movimento Uniformemente Variado (MUV) no Eixo Y
+
+No eixo Y, a estrela sofre aceleração constante partindo do repouso, logo, a velocidade inicial ($v_{0y}$) é 0. Para encontrar a aceleração ($\alpha_y$), isolamos a variável na equação horária da posição do MUV:
+
+$$S(t) = S_0 + v_{0y} \cdot t + \frac{\alpha_y \cdot t^2}{2}$$
+$$y_f = y_i + 0 + \frac{\alpha_y \cdot t^2}{2}$$
+$$\alpha_y = \frac{2 \cdot (y_f - y_i)}{t^2}$$
+
+Substituindo os valores numéricos do nosso modelo:
+
+$$\alpha_y = \frac{2 \cdot (540 - (-100))}{3^2}$$
+$$\alpha_y = \frac{1280}{9} \approx 142.22 \text{ pixels/s}^2$$
+
+Com a aceleração definida, a função que representa a velocidade no eixo Y em função do tempo ($v_y = v_{0y} + \alpha_y \cdot t$) é:$$v_y(t) = 142.22 \cdot t$$
+
+E a função matemática final que representa a coordenada geométrica da estrela no eixo Y a qualquer instante de tempo é:
+
+$$y(t) = -100 + \frac{142.22 \cdot t^2}{2}$$
+$$y(t) = -100 + 71.11 \cdot t^2$$
+
+A implementação dessas funções na classe, calculando o deslocamento parabólico a cada frame, encontra-se no seguinte trecho:
+
+``` javascript
+// --- 2. EIXO Y: MOVIMENTO UNIFORMEMENTE VARIADO (MUV) ---
+let aceleracaoY = (2 * (dados.yFinal - dados.yInicial)) / (dados.tempoTotal ** 2);
+let novoY = dados.yInicial + (0.5 * aceleracaoY * (dados.tempoDecorrido ** 2));
+```
+
+Verificação e ValidaçãoPara garantir a validação do modelo, foi implementada uma estrutura de log no console que imprime, em tempo real, os dados físicos do movimento das estrelas:
+
+``` javascript
+// Cálculo extra para exibir a velocidade no console
+let velocidadeY = aceleracaoY * dados.tempoDecorrido;
+
+console.log(`Estrela | MU (X) -> VelX: ${velocidadeX.toFixed(2)} | PosX: ${novoX.toFixed(2)}`);
+console.log(`Estrela | MUV (Y) -> VelY: ${velocidadeY.toFixed(2)} | PosY: ${novoY.toFixed(2)} | Acel: ${aceleracaoY.toFixed(2)}`);
+```
+
+Segue abaixo a captura de tela do console do navegador validando as constantes (velocidade em X e aceleração em Y) e a variação da posição durante a execução da cena:
+
+<img src="../assets/terminal_matematica.png" width="900"></img> <br>
+
+
 
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
