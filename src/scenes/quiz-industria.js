@@ -87,24 +87,24 @@ class QuizIndustria3 extends BaseQuiz {
         super(
             "QuizIndustria3",
 
-            "A MONOCULTURA PODE\nCAUSAR:",
+            "A INDÚSTRIA DE BASE \nPRODUZ:",
 
             [
-                "DIVERSIFICAÇÃO\nAGRÍCOLA",
-                "DESGASTE DO\nSOLO",
-                "MAIOR\nBIODIVERSIDADE",
-                "MENOS\nEROSÃO"
+                "BENS DE \nCONSUMO DIRETO",
+                "INSUMOS PARA \nOUTRAS INDÚSTRIAS",
+                "SERVIÇOS \nFINANCEIROS",
+                "PRODUTOS \nARTESANAIS"
             ],
 
             1,
 
             [
                 [700,200],
-                [600,200],
                 [700,200],
-                [500,200]
+                [700,200],
+                [700,200]
             ],
-            "QuizIndustria4"
+            "ResultadoIndustria"
         );
     }
 }
