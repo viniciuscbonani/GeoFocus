@@ -82,6 +82,7 @@ class BaseMapa extends Phaser.Scene {
 
         // Estilo de texto focado em acessibilidade/baixa visão
         this.texto = this.add.text(L / 10 - 100, A / 2, this.perguntaTexto, {
+
             fontFamily: 'Montserrat', 
             fontSize: '66px',
             fontStyle: 'bold',
@@ -92,6 +93,11 @@ class BaseMapa extends Phaser.Scene {
             align: 'center',
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         }).setOrigin(0, 0.5).setInteractive(); // Interativo para a lupa
+
+        this.lerTexto(this.perguntaTexto);
+        this.texto.on('pointerdown', () => {
+        this.lerTexto(this.perguntaTexto);
+        });
 
         // Feedback visual
         this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.3).setDepth(100);
@@ -190,4 +196,24 @@ class BaseMapa extends Phaser.Scene {
             }
         });
     }
+
+    // Função de leitura
+    lerTexto(texto){
+
+    speechSynthesis.cancel()
+
+    // Remove quebra de linhas /n
+    texto = texto
+        .replace(/\n/g, " ")
+        .replace(/\s+/g, " ")
+
+    let fala = new SpeechSynthesisUtterance(texto)
+
+    fala.lang = "pt-BR"
+    fala.rate = 1.3
+    fala.pitch = 1
+
+    speechSynthesis.speak(fala)
+}
+
 }
