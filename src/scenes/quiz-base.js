@@ -94,6 +94,11 @@ class BaseQuiz extends Phaser.Scene {
             .setOrigin(0.5)
             .setInteractive();
 
+            this.lerTexto(this.perguntaTexto);
+             this.textoPergunta.on('pointerdown', () => {
+            this.lerTexto(this.perguntaTexto);
+            });
+            
         const pos = [
             [500,500],
             [1420,500],
@@ -185,6 +190,24 @@ class BaseQuiz extends Phaser.Scene {
              }
         });
     }
+
+    // Função de leitura
+    lerTexto(texto){
+     speechSynthesis.cancel()
+
+    // Remove quebra de linhas /n
+    texto = texto
+        .replace(/\n/g, " ")
+        .replace(/\s+/g, " ")
+
+    let fala = new SpeechSynthesisUtterance(texto)
+     fala.lang = "pt-BR"
+    fala.rate = 1.3
+    fala.pitch = 1
+
+    speechSynthesis.speak(fala)
+}
+
 
     // Função para aplicar o zoom da lupa de forma modular
     configurarZoomLupa(objeto, escalaOriginal) {
