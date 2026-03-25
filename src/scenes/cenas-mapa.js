@@ -31,7 +31,7 @@ class CenaAmazonia extends BaseMapa {
     }
 }
 
-// Fase das Regiões (Exemplo)
+// Fase das Regiões
 /**
  * @class CenaRegioes
  * @extends BaseMapa
@@ -44,5 +44,21 @@ class CenaRegioes extends BaseMapa {
      */
     constructor() {
         super("CenaRegioes", "EM QUAL \nREGIÃO DO \nBRASIL SE \nCONCENTRA A \nMAIOR \nPRODUÇÃO DE\n BOVINOS DO \nPAÍS?", { min: 46, max: 50 }, "mapaRegioes", "assets/mapas/br-regioes.png", "CenaExemplo");
+    }
+}
+
+// Fase das Geopolítica
+/**
+ * @class CenaGeopolitica
+ * @extends BaseMapa
+ * @description Cena para a fase das Geopolítica, onde o jogador deve identificar a região do Brasil com maior produção de bovinos.
+ */
+class CenaGeopolitica extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaGeopolitica", "QUAL ÁREA \nREPRESENTA A \nREGIÃO DE \nINFLUÊNCIA DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "ADD O MAPA CERTOO", "CenaExemplo");
     }
 }
