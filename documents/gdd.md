@@ -603,8 +603,445 @@ Como próximos passos do projeto, a equipe pretende ampliar o número de pergunt
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
-*Descreva e ilustre aqui o desenvolvimento da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e planos futuros.*
+Para o desenvolvimento final do MVP (Minimum Viable Product), pontos a respeito das questões foram o foco para o trabalho desenvolvido na quarta sprint:
 
+- A adição de novas telas de questões
+- A adição da nova tela das configurações do áudio
+- Desenvolvimento de um novo mini game de interligações de botões
+- Implementação da tela de resultados com feedbacks em estrelas
+- Refinamento do design dos mapas para o novo mini game
+
+A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 sprint:
+
+### - GEOPOLÍTICA
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/3.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/4.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/5.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/6.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/7.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/8.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/9.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/10.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/11.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - ESPAÇO URBANO
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/13.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/14.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/15.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/16.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/17.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/18.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/19.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/20.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/21.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 10 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/22.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - GEOFÍSICA
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/24.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/25.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/26.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/27.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/28.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/29.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - AGRÁRIO
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/31.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/32.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/33.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/34.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/35.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/36.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/37.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/38.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/39.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - INDUSTRIAL
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/41.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/42.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/43.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/44.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/45.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/46.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/47.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/48.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/49.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - MEIO AMBIENTE
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/51.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/52.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/53.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/54.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/55.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/57.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/58.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/59.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
 ## 4.5. Revisão do MVP (sprint 5)
 
 *Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
