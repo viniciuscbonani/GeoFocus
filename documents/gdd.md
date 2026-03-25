@@ -1042,6 +1042,24 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
 </div>
+
+## 4.4.1. Primeiro teste com eye tracker (sprint 4)
+Durante a realização dos testes com o eye tracker, conduzidos pelo grupo , foi possível avaliar de forma detalhada o desempenho do sistema, a eficiência das mecânicas de interação e a adequação das decisões de design adotadas ao longo do projeto. Esses testes tiveram como objetivo validar a viabilidade técnica da proposta, identificar possíveis falhas de usabilidade e verificar a consistência da experiência do usuário em um ambiente controlado.
+
+De modo geral, o jogo apresentou um desempenho satisfatório, demonstrando que a interação baseada exclusivamente no rastreamento ocular é tecnicamente viável e funcional dentro do escopo proposto. A execução das principais funcionalidades ocorreu de forma estável, sem a ocorrência de falhas críticas, o que evidencia um bom nível de maturidade do protótipo nesta etapa do desenvolvimento. O fluxo de navegação entre as telas também se mostrou coerente em sua maioria, permitindo que os usuários compreendessem a progressão do jogo e realizassem as ações esperadas sem grandes dificuldades.
+Outro ponto positivo importante refere-se à qualidade do design geral do sistema, que foi considerado satisfatório durante os testes. A organização visual das interfaces apresenta boa hierarquia de informação, com elementos bem distribuídos e de fácil identificação. O uso de contraste adequado entre fundo e componentes interativos favorece a legibilidade e contribui para a acessibilidade, enquanto a padronização dos ícones e botões auxilia na construção de uma experiência mais previsível e intuitiva. Esses fatores, em conjunto, indicam que o projeto está alinhado a princípios de design centrado no usuário e acessibilidade digital.
+
+Além disso, a estrutura das telas e o fluxo de interação demonstraram coerência, permitindo que as mecânicas propostas, como seleção de alternativas, navegação entre menus e interação com mapas, fossem executadas de maneira consistente. O sistema também apresentou respostas claras após as ações do usuário, reforçando a sensação de controle e compreensão da interface, elementos fundamentais para a experiência em jogos educacionais.
+No entanto, os testes também evidenciaram pontos que necessitam de ajustes para aprimoramento da usabilidade. O principal deles está relacionado ao botão de “voltar”, que apresentou inconsistências durante a interação. Em alguns momentos, sua área de ativação não se mostrou suficientemente clara ou destacada. Esse comportamento indica a necessidade de revisão do design desse elemento, especialmente no que se refere ao seu tamanho, posicionamento e destaque visual, para garantir maior alinhamento com os demais componentes interativos do sistema.
+
+<img src="../assets/teste-et1.jpg">
+<img src="../assets/teste-et2.jpg">
+<img src="../assets/teste-et3.jpg">
+<img src="../assets/teste-et4.jpg">
+
+
+
+
 ## 4.5. Revisão do MVP (sprint 5)
 
 *Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
