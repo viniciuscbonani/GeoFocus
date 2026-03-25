@@ -9,7 +9,7 @@ class MenuGeopolitica extends BaseMenuFases {
      * @description Inicializa o menu de Geopolítica com os caminhos para os quizzes.
      */
     constructor() {
-        super("menuGeopolitica", "GEOPOLÍTICA", "QuizGeopolitica1", "QuizGeopolitica2", "QuizGeopolitica3", 1)
+        super("menuGeopolitica", "GEOPOLÍTICA", "QuizGeopolitica1", "QuizGeopolitica2", "SelecionarGeopolitica1", 1)
     }
 }
 

@@ -12,12 +12,11 @@ class BaseMapa extends Phaser.Scene {
      * @constructor
      * @param {string} chaveCena - A chave única da cena no Phaser.
      * @param {string} perguntaTexto - O texto da pergunta a ser exibida.
-     * @param {Object} alvoCor - Objeto com min e max para a faixa de cor verde (g) alvo.
      * @param {string} chaveMapa - Chave para a imagem do mapa carregada.
      * @param {string} caminhoArquivo - Caminho para o arquivo da imagem do mapa.
      * @param {string} proximaFase - Chave da próxima cena após acerto.
      * @param {string} [menuFases] - Chave do menu de fases (opcional).
-     * @description Inicializa a cena base do mapa com parâmetros específicos.
+     * @description Inicializa a cena base da fase do selecionar com parâmetros específicos.
      */
     constructor(chaveCena, perguntaTexto, alvoCor, chaveMapa, caminhoArquivo, proximaFase, menuFases) {
         super(chaveCena);
