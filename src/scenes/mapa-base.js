@@ -199,20 +199,23 @@ class BaseMapa extends Phaser.Scene {
     // Função de leitura
     lerTexto(texto){
 
-    speechSynthesis.cancel()
+        speechSynthesis.cancel()
 
-    // Remove quebra de linhas /n
-    texto = texto
-        .replace(/\n/g, " ")
-        .replace(/\s+/g, " ")
+        // Remove quebra de linhas /n
+        texto = texto
+            .replace(/\n/g, " ")
+            .replace(/\s+/g, " ")
 
-    let fala = new SpeechSynthesisUtterance(texto)
+        let fala = new SpeechSynthesisUtterance(texto)
 
-    fala.lang = "pt-BR"
-    fala.rate = 1.3
-    fala.pitch = 1
+        fala.lang = "pt-BR"
+        fala.rate = 1.3
+        fala.pitch = 1
 
-    speechSynthesis.speak(fala)
-}
+        // Exatamente como feito no quiz-base: sincroniza o volume!
+        fala.volume = this.sound.volume !== undefined ? this.sound.volume : 1;
+
+        speechSynthesis.speak(fala)
+    }
 
 }

@@ -94,10 +94,10 @@ class BaseQuiz extends Phaser.Scene {
             .setOrigin(0.5)
             .setInteractive();
 
+        this.lerTexto(this.perguntaTexto);
+        this.textoPergunta.on('pointerdown', () => {
             this.lerTexto(this.perguntaTexto);
-             this.textoPergunta.on('pointerdown', () => {
-            this.lerTexto(this.perguntaTexto);
-            });
+        });
             
         const pos = [
             [500,500],
@@ -160,6 +160,7 @@ class BaseQuiz extends Phaser.Scene {
 
         this.btVoltar.on('pointerdown', () => {
             if (!lupaQuizAtiva) {
+                speechSynthesis.cancel(); // Para a voz se o jogador sair da tela
                 this.scene.start('MenuMaterias1')
             }
         })
@@ -191,23 +192,27 @@ class BaseQuiz extends Phaser.Scene {
         });
     }
 
-    // Função de leitura
+    // Função de leitura (AGORA COM VOLUME SINCRONIZADO)
     lerTexto(texto){
-     speechSynthesis.cancel()
+        speechSynthesis.cancel();
 
-    // Remove quebra de linhas /n
-    texto = texto
-        .replace(/\n/g, " ")
-        .replace(/\s+/g, " ")
+        // Remove quebra de linhas \n
+        texto = texto
+            .replace(/\n/g, " ")
+            .replace(/\s+/g, " ");
 
-    let fala = new SpeechSynthesisUtterance(texto)
-     fala.lang = "pt-BR"
-    fala.rate = 1.3
-    fala.pitch = 1
+        let fala = new SpeechSynthesisUtterance(texto);
+        
+        fala.lang = "pt-BR";
+        fala.rate = 1.3;
+        fala.pitch = 1;
 
-    speechSynthesis.speak(fala)
-}
+        // Pega o volume global do Phaser e aplica na voz do navegador!
+        // Se this.sound.volume for undefined (ex: áudio não carregou direito), ele usa 1 (máximo)
+        fala.volume = this.sound.volume !== undefined ? this.sound.volume : 1;
 
+        speechSynthesis.speak(fala);
+    }
 
     // Função para aplicar o zoom da lupa de forma modular
     configurarZoomLupa(objeto, escalaOriginal) {
