@@ -9,7 +9,7 @@ class MenuGeopolitica extends BaseMenuFases {
      * @description Inicializa o menu de Geopolítica com os caminhos para os quizzes.
      */
     constructor() {
-        super("menuGeopolitica", "GEOPOLÍTICA", "QuizGeopolitica1", "QuizGeopolitica2", "SelecionarGeopolitica1", 1)
+        super("menuGeopolitica", "GEOPOLÍTICA", "QuizGeopolitica1", "QuizGeopolitica2", "SelecionarGeopolitica3", 1)
     }
 }
 
@@ -24,7 +24,7 @@ class MenuEspacoUrbano extends BaseMenuFases {
      * @description Inicializa o menu de Espaço Urbano com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1", "EmDesenvolvimento", "EmDesenvolvimento")
+        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1", "SelecionarEspacoUrbano2", "EmDesenvolvimento")
     }
 }
 
@@ -39,7 +39,7 @@ class MenuGeoFisica extends BaseMenuFases {
      * @description Inicializa o menu de Geofísica com os caminhos para os quizzes.
      */
     constructor() {
-        super("menuGeoFisica", "GEOFÍSICA", "QuizGeoFisica1", "QuizGeoFisica3")
+        super("menuGeoFisica", "GEOFÍSICA", "QuizGeoFisica1", "QuizGeoFisica3", "SelecionarGeoFisica3")
     }
 }
 

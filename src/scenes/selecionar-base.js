@@ -13,10 +13,11 @@ class BaseSelecionar extends Phaser.Scene {
      * @description Inicializa a cena base do mapa com parâmetros específicos.
      * @param {Array} pontosPos - Coordenadas das bolinhas [[x, y], [x, y]...]
      */
-    constructor(chaveCena, perguntaTexto, opcoesTexto, caminhoArquivo, tamanhos, pontosPos, proximaFase,) {
+    constructor(chaveCena, perguntaTexto, opcoesTexto, chaveMapa, caminhoArquivo, tamanhos, pontosPos, proximaFase,) {
         super(chaveCena);
         this.perguntaTexto = perguntaTexto;
         this.opcoesTexto = opcoesTexto;
+        this.chaveMapa = chaveMapa;
         this.caminhoArquivo = caminhoArquivo;
         this.tamanhos = tamanhos;
         this.pontosPos = pontosPos; // Coordenadas geográficas das bolinhas
@@ -28,7 +29,7 @@ class BaseSelecionar extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image("mapa", this.caminhoArquivo);
+        this.load.image(this.chaveMapa, this.caminhoArquivo);
         this.load.image("corretoFinal", "assets/correto-novo.png");
         this.load.image("pontoBranco", "assets/bolinha.png");
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
@@ -45,7 +46,7 @@ class BaseSelecionar extends Phaser.Scene {
 
         // Adiciona a imagem do mapa NO CONTAINER. 
         // A posição (0, 0) significa que o centro do mapa coincide com o centro do container.
-        let mapaImg = this.add.image(0, 0, "mapa").setScale(0.9);
+        let mapaImg = this.add.image(0, 0, this.chaveMapa).setScale(0.9);
         this.mapaContainer.add(mapaImg);
 
         // Imagem de Vitória (Final)
@@ -77,10 +78,10 @@ class BaseSelecionar extends Phaser.Scene {
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         };
 
-        this.add.text(largura / 2, 150, this.perguntaTexto, stylePergunta).setOrigin(0.5);
+        this.add.text(largura / 2, 100, this.perguntaTexto, stylePergunta).setOrigin(0.5);
 
         // Posições dos botões (Lado direito)
-        const posBotoes = [[1420, 400], [1420, 550], [1420, 700], [1420, 850]];
+        const posBotoes = [[1420, 300], [1420, 450], [1420, 600], [1420, 750], [1420, 900]];
 
         // --- INICIALIZAÇÃO DOS ARRAYS (Importante para evitar o erro de undefined) ---
         this.botoesObjetos = [];
