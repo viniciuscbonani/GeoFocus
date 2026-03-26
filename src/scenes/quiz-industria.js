@@ -40,7 +40,7 @@ class DesconcentracaoIndustrial extends BaseQuiz {
  * @extends BaseQuiz
  * @description Cena do quiz de Indústria, pergunta 2: Sanções econômicas são...
  */
-class TerceiraRevolutionIndustrial extends BaseQuiz {
+class TerceiraREvolucaoIndustrial extends BaseQuiz {
 
     /**
      * @constructor
@@ -48,7 +48,7 @@ class TerceiraRevolutionIndustrial extends BaseQuiz {
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "TerceiraRevolutionIndustrial",
+            "TerceiraREvolucaoIndustrial",
 
             "A TERCEIRA REVOLUÇÃO \nINDUSTRIAL RELACIONA-SE À:",
 
