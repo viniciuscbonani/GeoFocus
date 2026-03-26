@@ -172,3 +172,76 @@ class SelecionarGeoFisica3 extends BaseSelecionar {
         );
     }
 }
+
+class SelecionarAgrario1 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarAgrario1", 
+            "ASSOCIE AS ÁREAS DO MAPA ÀS SUAS\n CARACTERÍSTICAS\nSOBRE À REFORMA AGRÁRIA", 
+            [
+                "DESIGUALDADE DE TERRAS", // Corresponde ao Ponto 1 (Amarelo/Nordeste)
+                "MODERNIZAÇÃO AGRÍCOLA",  // Corresponde ao Ponto 2 (Vermelho/Centro-Sul)
+                "GRILAGEM"                // Corresponde ao Ponto 3 (Azul/Norte)
+            ],
+            "mapa-agrario", 
+            "assets/mapas/mapa-brasil-regioes.png", // Verifique o nome do arquivo
+            [[450, 110], [450, 110], [450, 110]], // Botões um pouco maiores pelo texto longo
+            [
+                [147, -60],   // Ponto 1 (Nordeste)
+                [79, 119],  // Ponto 2 (Centro-Sul)
+                [-149, -173]   // Ponto 3 (Norte)
+            ],
+            "SelecionarAgrario2"
+        );
+    }
+}
+
+class SelecionarAgrario2 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarAgrario2", 
+            "ASSOCIE CADA ATIVIDADE PECUÁRIA\nAO BIOMA PREDOMINANTE", 
+            [
+                "PECUÁRIA EXTENSIVA",   // Ponto na Amazônia (Verde)
+                "CRIAÇÃO DE CAPRINOS",  // Ponto na Caatinga (Azul)
+                "PECUÁRIA TRADICIONAL", // Ponto no Pampa (Rosa)
+                "PECUÁRIA EM EXPANSÃO"  // Ponto no Cerrado (Vermelho)
+            ],
+            "mapa-pecuaria", 
+            "assets/mapas/mapa-brasil-biomas2.png", // Nome do arquivo de imagem
+            [[450, 100], [450, 100], [450, 100], [450, 100]], // Botões largos
+            [
+                [-50, -180], // Amazônia
+                [294, -130],  // Caatinga
+                [28, 345],   // Pampa
+                [148, 0]    // Cerrado
+            ],
+            "SelecionarAgrario3"
+        );
+    }
+}
+
+class SelecionarAgrario3 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarAgrario3", 
+            "CONECTE O PRODUTO COM SUA\nREGIÃO DE MAIOR PRODUÇÃO", 
+            [
+                "CANA DE AÇÚCAR", // Ponto 1 (Vermelho/Nordeste)
+                "SOJA",           // Ponto 2 (Azul/Centro-Oeste)
+                "ALGODÃO",        // Ponto 3 (Preto/Sudeste - MG/SP)
+                "UVA"             // Ponto 4 (Amarelo/Sul)
+            ],
+            "mapa-producao", 
+            "assets/mapas/mapa-brasil-regioes-politicas.png",
+            [[450, 100], [450, 100], [450, 100], [450, 100]],
+            [
+                [212, -87],  // Cana de Açúcar (Nordeste - bolinha no vermelho)
+                [-8, 29],    // Soja (Centro-Oeste - bolinha no azul)
+                [151, 102],  // Algodão (Sudeste - bolinha no preto)
+                [33, 241]   // Uva (Sul - bolinha no amarelo)
+            ],
+            "MenuAgricultura" 
+        );
+    }
+}
