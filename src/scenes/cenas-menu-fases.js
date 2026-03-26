@@ -9,7 +9,7 @@ class MenuGeopolitica extends BaseMenuFases {
      * @description Inicializa o menu de Geopolítica com os caminhos para os quizzes.
      */
     constructor() {
-        super("menuGeopolitica", "GEOPOLÍTICA", "QuizGeopolitica1", "QuizGeopolitica2", "SelecionarGeopolitica3", 1)
+        super("menuGeopolitica", "GEOPOLÍTICA", "GuerraFria", "SancoesEconomicas", "Multipolaridade", "SelecionarGeopolitica1", 1)
     }
 }
 
@@ -24,7 +24,7 @@ class MenuEspacoUrbano extends BaseMenuFases {
      * @description Inicializa o menu de Espaço Urbano com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuEspacoUrbano", "ESPAÇO URBANO", "QuizEspacoUrbano1", "SelecionarEspacoUrbano2", "EmDesenvolvimento")
+        super("menuEspacoUrbano", "ESPAÇO URBANO", "MobilidadeSustentavel", "CidadeGlobal", "PlanejamentoUrbano",)
     }
 }
 
@@ -39,7 +39,7 @@ class MenuGeoFisica extends BaseMenuFases {
      * @description Inicializa o menu de Geofísica com os caminhos para os quizzes.
      */
     constructor() {
-        super("menuGeoFisica", "GEOFÍSICA", "QuizGeoFisica1", "QuizGeoFisica3", "SelecionarGeoFisica3")
+        super("menuGeoFisica", "GEOFÍSICA", "ClimaEquatorial", "Desertos", "CorrentesMaritimas", "QuizGeoFisica4", "QuizGeoFisica5")
     }
 }
 
@@ -54,7 +54,7 @@ class MenuAgricultura extends BaseMenuFases {
      * @description Inicializa o menu de Agricultura com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuAgricultura", "AGRICULTURA", "QuizAgricultura1", "QuizAgricultura2", "EmDesenvolvimento")
+        super("menuAgricultura", "AGRICULTURA", "ReformaAgraria", "ExodoRural", "Monocultura", "EmDesenvolvimento")
     }
 }
 
@@ -69,7 +69,7 @@ class MenuIndustria extends BaseMenuFases {
      * @description Inicializa o menu de Indústria com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuIndustria", "INDÚSTRIA", "QuizIndustria1", "EmDesenvolvimento", "EmDesenvolvimento")
+        super("menuIndustria", "INDÚSTRIA", "DesconcentracaoIndustrial", "TerceiraREvolucaoIndustrial", "IndustriaBase",)
     }
 }
 
@@ -84,6 +84,6 @@ class MenuMeioAmbiente extends BaseMenuFases {
      * @description Inicializa o menu de Meio Ambiente com cenas em desenvolvimento.
      */
     constructor() {
-                super("menuMeioAmbiente", "MEIO AMBIENTE", "QuizMeioAmbiente1", "QuizMeioAmbiente2", "EmDesenvolvimento")
+                super("menuMeioAmbiente", "MEIO AMBIENTE", "Biodiversidade", "MudancasClimaticas", "DesenvolvimentoSustentavel")
     }
 }

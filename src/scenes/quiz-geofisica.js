@@ -1,9 +1,9 @@
 /**
- * @class QuizGeoFisica1
+ * @class ClimaEquatorial
  * @extends BaseQuiz
  * @description Cena do quiz de Geofísica, pergunta 1: Clima equatorial apresenta...
  */
-class QuizGeoFisica1 extends BaseQuiz {
+class ClimaEquatorial extends BaseQuiz {
 
     /**
      * @constructor
@@ -11,7 +11,7 @@ class QuizGeoFisica1 extends BaseQuiz {
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(
-            "QuizGeoFisica1",
+            "ClimaEquatorial",
 
             "CLIMA EQUATORIAL APRESENTA:",
 
@@ -30,17 +30,17 @@ class QuizGeoFisica1 extends BaseQuiz {
                 [750,180],
                 [800,180],
             ],
-            "QuizGeoFisica2"
+            "FormacaoBiomas"
         );
     }
 }
 
 /**
- * @class QuizGeoFisica2
+ * @class Desertos
  * @extends BaseQuiz
  * @description Cena do quiz de Geofísica, pergunta 2: Desertos são comuns em áreas de...
  */
-class QuizGeoFisica2 extends BaseQuiz {
+class Desertos extends BaseQuiz {
 
     /**
      * @constructor
@@ -48,7 +48,7 @@ class QuizGeoFisica2 extends BaseQuiz {
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "QuizGeoFisica2",
+            "Desertos",
 
             "DESERTOS SÃO COMUNS EM ÁREAS DE:",
 
@@ -67,17 +67,17 @@ class QuizGeoFisica2 extends BaseQuiz {
                 [700,180],
                 [700,180]
             ],
-            "CenaCerrado"
+            "ChuvasOrograficas"
         );
     }
 }
 
 /**
- * @class QuizGeoFisica3
+ * @class CorrentesMaritimas
  * @extends BaseQuiz
  * @description Cena do quiz de Geofísica, pergunta 3: Correntes marítimas frias podem...
  */
-class QuizGeoFisica3 extends BaseQuiz {
+class CorrentesMaritimas extends BaseQuiz {
 
     /**
      * @constructor
@@ -85,7 +85,7 @@ class QuizGeoFisica3 extends BaseQuiz {
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
         super(
-            "QuizGeoFisica3",
+            "CorrentesMaritimas",
 
             "CORRENTES MARÍTIMAS FRIAS PODEM:",
 
@@ -104,7 +104,7 @@ class QuizGeoFisica3 extends BaseQuiz {
                 [800,180],
                 [600,180]
             ],
-            "QuizGeoFisica4"
+            "DominioMorfoclimatico"
         );
     }
 }
@@ -185,40 +185,3 @@ class QuizGeoFisica5 extends BaseQuiz {
     }
 }
 
-/**
- * @class QuizGeoFisica6
- * @extends BaseQuiz
- * @description Cena do quiz de Geofísica, pergunta 6: Multipolaridade indica...
- */
-class QuizGeoFisica6 extends BaseQuiz {
-
-    /**
-     * @constructor
-     * @description Inicializa o quiz 6 de Geofísica com pergunta e respostas específicas.
-     */
-    constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
-        super(
-            "QuizGeoFisica6",
-
-            "MULTIPOLARIDADE INDICA:",
-
-            [
-                "VÁRIOS CENTROS DE\nPODER MUNDIAL",
-                "UM ÚNICO PAÍS\nDOMINANTE",
-                "AUSÊNCIA DE\nPODER",
-                "DOMÍNIO\nREGIONAL"
-
-            ],
-
-            0,
-
-            [
-                [700,220],
-                [650,220],
-                [500,220],
-                [500,220]
-            ],
-            "MenuFases"
-        )
-    }
-}

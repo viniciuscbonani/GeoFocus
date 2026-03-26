@@ -119,6 +119,7 @@ Referências na seção 7
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
 **1. Objetivos Estratégicos**
+
 • Promover aprendizagem de Geografia de forma acessível para estudantes do Ensino Médio com baixa visão, utilizando interação via eye tracker.\
 • Reduzir o esforço cognitivo e visual no processo de aprendizagem por meio de uma interface simplificada, com alto contraste e organização visual adequada.\
 • Garantir uma experiência educacional inclusiva, interativa e centrada no usuário, alinhada aos princípios de acessibilidade e design universal.\
@@ -138,20 +139,28 @@ Referências na seção 7
 
 • Taxa de conclusão de atividades (%). \
  -≥ 80% de conclusão no protótipo final. \
+
 • Taxa de sucesso na navegação (%). \
  -≥ 90% dos usuários navegando sem auxílio após o primeiro uso. \
+
 • Taxa de erro na interação (%).\
  -≤ 5% de erros durante a interação com eyetracker no MVP. \
+
 • Tempo médio para conclusão das atividades (minutos). \
 -≤ 5 minutos por atividade. \
+
 • Cobertura de mecânicas implementadas. (%) \
  -100% das mecânicas planejadas e implementadas até a sprint 4. \
+
 • Quantidade de questões implementadas (n). \
 -≥ 50 questões inseridas no sistema. \
+
 • Nível de conformidade com acessibilidade (%). \
 -100% das telas atendendo aos critérios de acessibilidade visual. \
+
 • Estabilidade do sistema (nº de falhas críticas). \
 -0 falhas críticas no fluxo completo. \
+
 • Nível de satisfação dos usuários (%). \
 -≥ 95% de avaliação positiva em testes com usuários.
 
@@ -388,103 +397,134 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 
 ## 3.6. Regras do jogo (sprint 3)
 
+O jogo é estruturado como um conjunto de atividades educacionais interativas voltadas ao ensino de Geografia, organizadas por eixos temáticos. A navegação foi projetada para ser simples, previsível e intuitiva, iniciando na tela principal, onde o jogador pode escolher entre iniciar o jogo (“Jogar”) ou acessar o menu de configurações. Neste menu, é possível ajustar parâmetros relevantes para acessibilidade e usabilidade, como tempo de permanência do olhar (dwell time), contraste visual e volume dos feedbacks sonoros.
+Ao selecionar “Jogar”, o sistema direciona o jogador para o menu principal de conteúdos, no qual são apresentados os diferentes temas disponíveis, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Cada tema funciona como um módulo independente, composto por fases progressivas.
+Ao escolher um tema, o jogador acessa a tela de seleção de fases, onde são exibidas as atividades disponíveis. Cada fase apresenta um tipo específico de desafio, como quizzes, identificação espacial ou atividades de associação no mapa. A progressão ocorre de forma guiada: o jogador só avança após concluir corretamente as atividades propostas, garantindo assimilação do conteúdo.
+Durante toda a experiência, o sistema fornece feedback imediato (visual e sonoro), reforçando o aprendizado e orientando o usuário. Ao concluir todas as fases de um tema, o jogo direciona o jogador para uma tela de conclusão, onde são exibidos indicadores de desempenho (como acertos) e opções de navegação, como retornar ao menu principal ou iniciar um novo tema, evitando interrupções no fluxo (como telas em branco).
+Embora o jogo tenha sido concebido prioritariamente para interação via eyetracker, também foi implementado suporte complementar ao uso do mouse, especialmente para testes e validações. No entanto, o design da interface mantém foco na interação ocular, garantindo acessibilidade como princípio central.
+A interface do sistema foi projetada com base em princípios de acessibilidade, utilizando alto contraste, ícones ampliados, baixa densidade de elementos por tela e padronização visual, reduzindo o esforço cognitivo e facilitando a navegação.
 
+Jogo 1 – Geografia Física Mundial (Mapas Interativos
+Este jogo tem como objetivo desenvolver a compreensão da organização espacial dos climas e biomas no mundo, promovendo a relação entre localização geográfica, clima e vegetação.
+A atividade ocorre em um mapa-múndi simplificado, com regiões destacadas visualmente. O jogador deve identificar corretamente o clima ou bioma correspondente à área indicada. As alternativas são apresentadas na tela em formato acessível, com no máximo quatro opções.
+A interação ocorre por meio do eyetracker, utilizando a permanência do olhar para selecionar respostas. O sistema confirma automaticamente a escolha após o tempo configurado.
+Após cada seleção, o jogador recebe feedback imediato. Em caso de erro, é permitida uma nova tentativa, e a progressão só ocorre após o acerto, garantindo aprendizagem efetiva. Ao concluir todas as perguntas, o jogador é direcionado automaticamente para a próxima fase ou tela de conclusão.
+Jogo 2 – Geopolítica Mundial (Quiz Educacional)
+Este jogo consiste em um quiz de múltipla escolha com foco em temas geopolíticos, como blocos econômicos, relações internacionais e conflitos globais.
+Cada pergunta é apresentada de forma clara e objetiva, com quatro alternativas. O jogador seleciona sua resposta por meio da fixação do olhar.
+O sistema fornece feedback imediato após cada resposta. Em caso de erro, o jogador permanece na mesma questão até acertar, reforçando o conteúdo.
+Ao concluir todas as perguntas da fase, o sistema direciona o jogador para uma tela de finalização, com opções de continuar para novas fases ou retornar ao menu principal, garantindo continuidade da experiência e evitando falhas de fluxo identificadas anteriormente.
 
-O jogo é estruturado em diferentes atividades educacionais relacionadas à Geografia, organizadas por temas. A navegação ocorre de forma simples e linear, começando pela tela inicial do jogo. Nessa tela, o jogador pode iniciar a experiência selecionando a opção “Jogar” ou acessar o menu de configurações, onde é possível ajustar parâmetros de acessibilidade, como o tempo de permanência do olhar, contraste visual e volume do feedback sonoro.
+Jogo 3 – Associação Geográfica no Mapa (Arrastar com o Olhar)
+Este jogo tem como objetivo desenvolver o reconhecimento espacial por meio da associação entre elementos geográficos e suas localizações no mapa.
+Durante a atividade, o jogador deve posicionar corretamente elementos (como nomes de regiões, países ou biomas) em áreas específicas do mapa. A interação ocorre por meio de um sistema de “arrastar e soltar” utilizando o olhar: o jogador fixa o olhar no elemento, “seleciona” e direciona até a área correspondente.
+Após o posicionamento, o sistema valida automaticamente a ação. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente. A fase avança apenas após o acerto.
+O design prioriza acessibilidade, com elementos grandes, contraste elevado e baixa poluição visual. Ao concluir todos os itens, o jogador avança para novas fases ou níveis com maior complexidade.
+Considerações gerais sobre as regras: As regras do jogo foram estruturadas para garantir três pilares principais: acessibilidade, clareza e aprendizagem progressiva. A ausência de penalização por erro e a exigência de acerto para progressão reforçam o caráter educativo da proposta.
+Além disso, a padronização das interações entre os diferentes jogos contribui para a previsibilidade da experiência, reduzindo a curva de aprendizado da interface.
+Por fim, o sistema de navegação foi ajustado para garantir continuidade da experiência, evitando interrupções e assegurando que todas as ações do jogador resultem em respostas claras do sistema.
 
-Ao selecionar a opção “Jogar”, o sistema direciona o jogador para o menu principal de conteúdos. Nessa tela, são apresentados ícones que representam os diferentes temas disponíveis no jogo, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Cada ícone corresponde a um conjunto de fases relacionadas ao conteúdo selecionado.
-
-Ao escolher um dos temas, o jogador é direcionado para a tela de seleção de fases, onde são exibidas as atividades disponíveis dentro daquele conteúdo. Cada fase apresenta um tipo específico de desafio educacional, como quizzes, identificação de elementos geográficos no mapa ou atividades de associação espacial. Durante as atividades, o jogador recebe feedback imediato sobre suas ações e pode tentar novamente em caso de erro. A progressão ocorre à medida que o jogador conclui corretamente as atividades propostas, permitindo avançar para novos desafios relacionados ao conteúdo estudado.
-
-Toda a estrutura do jogo foi desenvolvida para ser simples, previsível e acessível, utilizando poucos elementos por tela, ícones grandes e alto contraste visual, facilitando a interação para usuários que utilizam o rastreamento ocular como principal forma de controle.
-
-**Regras do Jogo:**
-
-**Jogo 1 – Geografia Física Mundial (Mapas Interativos)**
-
-Este jogo tem como objetivo promover a compreensão da organização espacial dos climas e biomas mundiais, incentivando o jogador a reconhecer a relação entre clima, vegetação e localização geográfica. A atividade ocorre em um mapa-múndi simplificado, desenvolvido com alto contraste e poucos elementos visuais para facilitar a interação por meio do rastreamento ocular. Durante cada fase, uma região específica do mapa é destacada e o jogador deve identificar corretamente o clima ou o bioma correspondente à área apresentada.
-A interação ocorre exclusivamente por meio do eyetracker. O jogador seleciona uma das alternativas exibidas na tela fixando o olhar sobre a opção desejada durante um curto período de tempo configurável. A interface apresenta no máximo quatro alternativas por tela, com textos curtos e ícones grandes, garantindo clareza visual e acessibilidade. Após a seleção da resposta, o sistema apresenta feedback imediato, informando se a resposta está correta ou incorreta.
-
-Caso o jogador selecione uma alternativa incorreta, o sistema indica o erro e permite uma nova tentativa na mesma pergunta. O jogo somente avança para a próxima pergunta quando o jogador selecionar a resposta correta, garantindo que o conteúdo seja compreendido antes da progressão. Dessa forma, a dinâmica prioriza o aprendizado contínuo, evitando penalizações ou bloqueios na progressão.
-
-O sistema apresenta feedback visual contrastante e confirmação sonora para indicar acertos ou erros, além de destacar visualmente o elemento selecionado. A interface foi projetada seguindo princípios de acessibilidade, com alto contraste entre fundo e elementos interativos, possibilidade de ajuste de cores, elementos ampliados e tempo de permanência do olhar ajustável. Ao concluir todas as perguntas da fase, o jogador avança automaticamente para o próximo conjunto de desafios relacionados aos mapas temáticos.
-
-**Jogo 2 – Geopolítica Mundial (Quiz Educacional)**
-
-Este jogo consiste em um quiz educacional de múltipla escolha voltado para o aprendizado de temas relacionados à geopolítica mundial. O objetivo principal é responder corretamente às perguntas apresentadas na tela utilizando exclusivamente o rastreamento ocular como forma de interação. As perguntas abordam conteúdos como organizações internacionais, blocos econômicos, conflitos geopolíticos e relações entre países.
-
-Durante a fase, uma pergunta é exibida no centro da tela, acompanhada de quatro alternativas posicionadas abaixo. O jogador seleciona a resposta fixando o olhar sobre a alternativa desejada por alguns segundos, e a escolha é automaticamente confirmada pelo sistema. Após a seleção, o jogo informa imediatamente se a resposta está correta ou incorreta.
-
-Caso o jogador escolha uma alternativa incorreta, o sistema indica o erro e mantém a mesma pergunta na tela para uma nova tentativa. O jogo somente prossegue para a próxima pergunta quando a resposta correta for selecionada. Essa dinâmica garante que o jogador compreenda o conteúdo antes de avançar, reforçando o aprendizado ao longo da experiência.
-
-A interface foi projetada com foco em acessibilidade, utilizando interação exclusivamente por eyetracker, seleção por permanência do olhar, botões grandes e alto contraste visual. A estrutura das telas mantém poucos elementos visuais para evitar sobrecarga cognitiva e facilitar a navegação. O sistema também apresenta feedback visual e sonoro imediato para indicar o resultado das respostas. Ao concluir todas as perguntas da fase, o jogador finaliza o desafio e avança para novas perguntas ou novos temas de geopolítica.
-
-**Jogo 3 – Associação Geográfica no Mapa (Arrastar com o Olhar)**
-
-Este jogo tem como objetivo desenvolver a compreensão da localização geográfica de países, regiões ou outros elementos do espaço geográfico por meio de uma atividade de associação espacial. A proposta consiste em apresentar ao jogador um mapa simplificado no qual diferentes elementos geográficos devem ser posicionados corretamente. A atividade busca estimular o reconhecimento espacial e a relação entre nomes e posições no mapa, promovendo aprendizado de forma interativa e acessível.
-
-Durante a fase, o mapa é exibido no centro da tela e os elementos que devem ser posicionados aparecem em áreas laterais ou em caixas específicas. Esses elementos podem representar, por exemplo, nomes de países, regiões, capitais ou biomas. O jogador seleciona um desses elementos utilizando o rastreamento ocular e, em seguida, direciona o olhar até a área correspondente do mapa para posicioná-lo. O movimento do olhar funciona como um mecanismo de arrastar e soltar, permitindo que o elemento seja deslocado até o local correto.
-
-Após o posicionamento do elemento, o sistema verifica automaticamente se a localização está correta. Caso o jogador posicione o elemento de forma incorreta, o sistema apresenta um feedback visual e sonoro indicando o erro e permite uma nova tentativa com o mesmo elemento. A fase só avança para o próximo item quando o jogador posiciona corretamente o elemento atual, garantindo que o conteúdo seja compreendido antes da continuidade da atividade.
-
-A interface segue os princípios de acessibilidade adotados em todo o projeto, utilizando alto contraste entre mapa e elementos interativos, ícones ampliados e poucos elementos visuais por tela. A interação ocorre exclusivamente por meio do eyetracker, com seleção por permanência do olhar e movimentação guiada pelo direcionamento visual. Ao posicionar corretamente todos os elementos propostos, o jogador conclui a fase e avança para novos desafios, que podem apresentar maior quantidade de elementos ou regiões mais específicas do mapa.
 
   
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-O jogo utiliza exclusivamente o rastreamento ocular (eyetracker) como forma de controle e interação. Todas as ações são realizadas por meio da fixação do olhar sobre elementos interativos da interface. A seleção ocorre quando o jogador mantém o olhar fixo sobre um botão, ícone ou elemento interativo por um tempo pré-configurado (tempo de dwell), definido nas configurações do sistema.
-O sistema foi projetado para ter navegação simples, estrutura linear e poucos elementos por tela, reduzindo a fadiga visual e a carga cognitiva. A interface apresenta ícones grandes, alto contraste entre fundo e elementos interativos e textos curtos, facilitando a leitura e a identificação dos comandos.
-
-**Estrutura geral de navegação**
-
-O fluxo principal do jogo segue a seguinte sequência: Tela Inicial → Tela Jogar → Menu de Ícones (temas) → Tela de Fases → Execução do Jogo.
-
-Na Tela Inicial, o jogador visualiza o botão “Jogar” e o botão de “Configurações”. Ao fixar o olhar sobre “Jogar”, o sistema direciona automaticamente para o menu de ícones temáticos. Caso o jogador selecione “Configurações”, é aberto um menu simples onde é possível ajustar  o volume do feedback sonoro.
-
-Após selecionar “Jogar”, o jogador é direcionado para o Menu de Ícones, que representa o menu principal de conteúdos. Nessa tela são exibidos ícones grandes e contrastantes representando as áreas temáticas do jogo, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Ao fixar o olhar sobre um dos ícones, o sistema abre a tela de fases correspondente àquele tema. O jogador também pode retornar à tela inicial por meio do botão “Voltar”.
-
-Na Tela de Fases, cada tema possui fases organizadas em ordem progressiva de dificuldade. As fases disponíveis aparecem como botões interativos. Ao fixar o olhar sobre uma fase, o sistema inicia automaticamente o jogo correspondente. Também é possível retornar ao menu de ícones por meio do botão “Voltar”.
-
-**Mecânicas durante o Quiz (Jogo de Geopolítica)**
-
-Nas fases de quiz, uma pergunta é apresentada no centro da tela, acompanhada de até quatro alternativas posicionadas abaixo. O jogador seleciona a resposta fixando o olhar sobre a alternativa desejada pelo tempo configurado. Após a seleção, o sistema confirma automaticamente a resposta e apresenta feedback imediato.
-
-Caso o jogador selecione uma alternativa incorreta, o sistema indica o erro e mantém a mesma pergunta na tela para uma nova tentativa. A fase só avança para a próxima pergunta quando o jogador seleciona a resposta correta. Essa dinâmica garante que o conteúdo seja compreendido antes da progressão.
-
-O feedback é apresentado por meio de sinalização visual simples e confirmação sonora. Após a resposta correta, a próxima pergunta é exibida automaticamente até que todas as perguntas da fase sejam concluídas.
-
-**Mecânicas durante o jogo de Mapas Interativos (Geografia Física)**
-
-Nas fases de mapas, uma região específica do mapa-múndi simplificado é apresentada em destaque. O jogador deve identificar corretamente o clima ou bioma correspondente à região indicada. As alternativas aparecem na tela e o jogador seleciona a resposta fixando o olhar sobre a opção desejada.
-
-Após a seleção, o sistema valida a resposta e apresenta feedback imediato. Caso a alternativa esteja incorreta, o sistema indica o erro e permite uma nova tentativa na mesma pergunta. A fase avança somente quando o jogador identifica corretamente o elemento correspondente à região apresentada.
-
-Essa mecânica estimula a associação entre localização geográfica, clima e vegetação, utilizando um mapa simplificado com alto contraste e poucos elementos visuais para facilitar a leitura espacial.
-
-**Mecânicas durante o jogo de Associação no Mapa**
-
-No jogo de associação geográfica, o mapa é apresentado no centro da tela e os elementos que devem ser posicionados aparecem em áreas laterais. Esses elementos podem representar países, regiões, capitais ou outros elementos geográficos.
-
-O jogador seleciona um elemento utilizando a fixação do olhar e, em seguida, direciona o olhar até a área correspondente do mapa. O movimento do olhar funciona como uma ação de arrastar e soltar, permitindo posicionar o elemento no local correto.
-
-Após o posicionamento, o sistema verifica automaticamente se a localização está correta. Caso o elemento seja colocado no local errado, o sistema apresenta feedback visual e sonoro indicando o erro e permite uma nova tentativa com o mesmo elemento. A atividade prossegue somente quando o posicionamento correto é realizado.
-
-**Comando principal do sistema**
-
-O único comando do jogo é a fixação do olhar. Não há combinações de comandos simultâneos, botões físicos ou gestos adicionais. Essa decisão foi tomada para garantir simplicidade, acessibilidade e menor esforço visual para o jogador.
-
-**Regras de interação e acessibilidade**
-
-A interface apresenta alto contraste, ícones ampliados e textos objetivos. O tempo de permanência do olhar pode ser ajustado conforme a necessidade do usuário. O sistema oferece feedback visual e sonoro imediato para todas as ações, garantindo confirmação clara da interação.
-
-A navegação foi projetada para ser linear e previsível, sem menus complexos ou múltiplos caminhos simultâneos, favorecendo a autonomia do jogador e reduzindo a sobrecarga cognitiva durante a interação.
+O jogo foi desenvolvido com base na interação por rastreamento ocular (eyetracker), sendo essa a principal forma de controle do sistema. Todas as ações realizadas pelo jogador ocorrem por meio da fixação do olhar sobre elementos interativos da interface. Quando o jogador mantém o olhar sobre um botão, ícone ou área específica por um determinado tempo, definido como tempo de dwell, a ação é automaticamente executada pelo sistema. Esse modelo elimina a necessidade de dispositivos tradicionais, como mouse ou teclado, tornando a experiência mais acessível e alinhada ao público-alvo do projeto. Ainda assim, o sistema também permite o uso do mouse como forma complementar de interação, principalmente para testes e validações internas, sem comprometer a lógica central da experiência.
+A interface foi projetada para ser simples, clara e previsível, utilizando poucos elementos por tela, ícones grandes, textos curtos e alto contraste visual. Essas decisões visam reduzir a carga cognitiva e facilitar a identificação dos elementos interativos, especialmente em um contexto de interação baseada no olhar. A organização visual e a padronização dos componentes contribuem para que o jogador compreenda rapidamente como navegar e interagir com o sistema.
+O funcionamento do jogo é estruturado a partir de três tipos principais de interação, que se repetem ao longo de todos os temas disponíveis. Essas mecânicas consistem em atividades de quiz, seleção de áreas no mapa e associação espacial por meio de arrastar e conectar elementos. A repetição dessas estruturas ao longo das fases permite que o jogador aprenda rapidamente a lógica de funcionamento do sistema, reduzindo a necessidade de adaptação constante e tornando a experiência mais intuitiva.
+O fluxo do jogo segue uma sequência linear e organizada, iniciando na tela principal, passando pelo menu de temas, pela seleção de fases e, em seguida, pela execução da atividade escolhida. Após a conclusão de cada fase, o jogador é direcionado para uma tela de avaliação baseada em estrelas, que representa de forma visual o seu desempenho. Essa tela funciona como um elemento fundamental de continuidade da navegação, oferecendo opções claras, como avançar para a próxima fase ou retornar ao menu de conteúdos, evitando interrupções no fluxo e garantindo uma experiência contínua.
+Na mecânica de quiz, o jogador recebe uma pergunta relacionada ao conteúdo do tema selecionado, apresentada no centro da tela, acompanhada de até quatro alternativas. A seleção da resposta é realizada por meio da fixação do olhar sobre a alternativa desejada. Após o tempo de dwell, o sistema confirma automaticamente a escolha e apresenta feedback imediato. Caso a resposta esteja incorreta, o jogador permanece na mesma pergunta e pode tentar novamente, sendo permitido avançar apenas após o acerto. Essa lógica reforça o processo de aprendizagem, garantindo que o conteúdo seja compreendido antes da progressão.
+Na mecânica de seleção no mapa, o jogador deve identificar corretamente uma área geográfica a partir de um mapa simplificado. O mapa é apresentado com regiões amplas e bem definidas, facilitando a interação por meio do eyetracker. O jogador observa a pergunta e seleciona a área correspondente fixando o olhar sobre a região. O sistema valida a resposta imediatamente e, em caso de erro, permite novas tentativas até que a seleção correta seja realizada. Essa mecânica contribui para o desenvolvimento do reconhecimento espacial e da associação entre conceitos e localização geográfica.
+Já na mecânica de associação espacial, o jogador precisa relacionar elementos geográficos às suas posições corretas no mapa. Os elementos são apresentados em áreas laterais e selecionados por meio da fixação do olhar. Em seguida, o jogador direciona o olhar até a área correspondente no mapa, simulando um movimento de arrastar e soltar. Após o posicionamento, o sistema verifica automaticamente se a ação está correta. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente, sendo permitido avançar apenas após o acerto. Essa mecânica estimula a compreensão espacial e a relação entre diferentes informações geográficas.
+O comando principal do sistema é a fixação do olhar, não sendo necessário o uso de combinações de comandos ou interações complexas. Essa decisão foi tomada para garantir simplicidade, acessibilidade e menor esforço visual. Além disso, o sistema oferece feedback visual e sonoro imediato para todas as ações, permitindo que o jogador compreenda claramente o resultado de suas interações.
+De forma geral, as mecânicas do jogo foram projetadas para equilibrar acessibilidade, clareza e aprendizagem. A padronização das interações, aliada à estrutura linear de navegação, contribui para uma experiência mais intuitiva e consistente, garantindo que o jogador possa focar no conteúdo sem dificuldades relacionadas ao uso da interface.
 
 
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
-*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
+A implementação Matemática de Animação/MovimentoEsta seção detalha a implementação matemática construída para a animação das estrelas de recompensa na tela de resultados do jogo (cena BaseResultados).
+
+A animação consiste em três estrelas que surgem de fora da tela e convergem para o centro. Para fins de demonstração dos cálculos físicos, utilizaremos os parâmetros da Estrela 1 (Esquerda), assumindo uma resolução de tela padrão de 1920x1080 (onde o centro $X$ é 960 e o centro $Y$ é 540).
+
+Para estruturar o movimento sem o uso de funções prontas de tween da biblioteca Phaser, criamos um array chamado this.estrelasAnimadas que armazena os parâmetros físicos de cada objeto.
+
+a) e b) Tempo total e Posições Iniciais/FinaisFoi determinado que o tempo total da trajetória (tempoTotal) de cada estrela seria de exatamente 3 segundos. As posições da Estrela 1 foram parametrizadas da seguinte forma:Posição Inicial: $x_i = -100$ e $y_i = -100$ (fora da tela, no canto superior esquerdo).
+
+Posição Final: O $x_f$ é o centro da tela menos um espaçamento de 300 pixels ($960 - 300 = 660$), e o $y_f$ é o centro da tela ($540$).Tempo Total: $t = 3$ segundos.
+
+No código, isso é parametrizado na função criarEstrelas:
+``` javascript
+this.estrelasAnimadas.push({ 
+    sprite: estrela1,
+    xInicial: -100, yInicial: -100,
+    xFinal: posicoesFinaisX[0], yFinal: posicaoFinalY,
+    tempoTotal: 3, tempoDecorrido: 0, delay: 0.1, ativa: false
+});
+```
+
+Após a definição, estabeleceu-se que o eixo X se comportaria em Movimento Uniforme (MU) (velocidade constante), enquanto o eixo Y operaria em Movimento Uniformemente Variado (MUV) (aceleração constante).
+
+c) e d) Movimento Uniforme (MU) no Eixo XPara o eixo X, a velocidade é constante. Isolando a velocidade ($v_x$) na função horária da posição do MU, temos:$$v_x = \frac{x_f - x_i}{t}$$
+
+Substituindo os valores numéricos do nosso modelo:
+
+$$v_x = \frac{660 - (-100)}{3}$$
+$$v_x = \frac{760}{3} \approx 253.33 \text{ pixels/s}$$
+
+A função matemática que representa a coordenada no eixo X ao longo do tempo é definida por $S(t) = S_0 + v_x \cdot t$. Substituindo os valores:$$x(t) = -100 + 253.33 \cdot t$$
+
+No código, executado a cada frame na função update(), essa lógica foi transcrita isolando as variáveis para garantir adaptação a qualquer tamanho de tela:
+
+``` javascript
+// --- 1. EIXO X: MOVIMENTO UNIFORME (MU) ---
+let velocidadeX = (dados.xFinal - dados.xInicial) / dados.tempoTotal;
+let novoX = dados.xInicial + (velocidadeX * dados.tempoDecorrido);
+```
+
+e), f) e g) Movimento Uniformemente Variado (MUV) no Eixo Y
+
+No eixo Y, a estrela sofre aceleração constante partindo do repouso, logo, a velocidade inicial ($v_{0y}$) é 0. Para encontrar a aceleração ($\alpha_y$), isolamos a variável na equação horária da posição do MUV:
+
+$$S(t) = S_0 + v_{0y} \cdot t + \frac{\alpha_y \cdot t^2}{2}$$
+$$y_f = y_i + 0 + \frac{\alpha_y \cdot t^2}{2}$$
+$$\alpha_y = \frac{2 \cdot (y_f - y_i)}{t^2}$$
+
+Substituindo os valores numéricos do nosso modelo:
+
+$$\alpha_y = \frac{2 \cdot (540 - (-100))}{3^2}$$
+$$\alpha_y = \frac{1280}{9} \approx 142.22 \text{ pixels/s}^2$$
+
+Com a aceleração definida, a função que representa a velocidade no eixo Y em função do tempo ($v_y = v_{0y} + \alpha_y \cdot t$) é:$$v_y(t) = 142.22 \cdot t$$
+
+E a função matemática final que representa a coordenada geométrica da estrela no eixo Y a qualquer instante de tempo é:
+
+$$y(t) = -100 + \frac{142.22 \cdot t^2}{2}$$
+$$y(t) = -100 + 71.11 \cdot t^2$$
+
+A implementação dessas funções na classe, calculando o deslocamento parabólico a cada frame, encontra-se no seguinte trecho:
+
+``` javascript
+// --- 2. EIXO Y: MOVIMENTO UNIFORMEMENTE VARIADO (MUV) ---
+let aceleracaoY = (2 * (dados.yFinal - dados.yInicial)) / (dados.tempoTotal ** 2);
+let novoY = dados.yInicial + (0.5 * aceleracaoY * (dados.tempoDecorrido ** 2));
+```
+
+Verificação e ValidaçãoPara garantir a validação do modelo, foi implementada uma estrutura de log no console que imprime, em tempo real, os dados físicos do movimento das estrelas:
+
+``` javascript
+// Cálculo extra para exibir a velocidade no console
+let velocidadeY = aceleracaoY * dados.tempoDecorrido;
+
+console.log(`Estrela | MU (X) -> VelX: ${velocidadeX.toFixed(2)} | PosX: ${novoX.toFixed(2)}`);
+console.log(`Estrela | MUV (Y) -> VelY: ${velocidadeY.toFixed(2)} | PosY: ${novoY.toFixed(2)} | Acel: ${aceleracaoY.toFixed(2)}`);
+```
+
+Segue abaixo a captura de tela do console do navegador validando as constantes (velocidade em X e aceleração em Y) e a variação da posição durante a execução da cena:
+
+<img src="../assets/terminal_matematica.png" width="900"></img> <br>
+
+
 
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
@@ -563,7 +603,475 @@ Como próximos passos do projeto, a equipe pretende ampliar o número de pergunt
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
-*Descreva e ilustre aqui o desenvolvimento da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e planos futuros.*
+Para o desenvolvimento final do MVP (Minimum Viable Product), pontos a respeito das questões foram o foco para o trabalho desenvolvido na quarta sprint:
+
+- A adição de novas telas de questões
+- A adição da nova tela das configurações do áudio
+- Desenvolvimento de um novo mini game de interligações de botões
+- Implementação da tela de resultados com feedbacks em estrelas
+- Refinamento do design dos mapas para o novo mini game
+
+A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 sprint:
+
+### - GEOPOLÍTICA
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/3.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/4.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/5.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/6.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/7.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/8.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/9.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/10.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Geopolítica.</sup>
+<img src = "assets/Geopolitica/11.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - ESPAÇO URBANO
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/13.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/14.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/15.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/16.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/17.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/18.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/19.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/20.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/21.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 10 da Matéria Espaço Urbano.</sup>
+<img src = "assets/Espaco Urbano/22.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - GEOFÍSICA
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/24.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/25.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/26.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/27.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/28.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Geofísica.</sup>
+<img src = "assets/Geofisica/29.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - AGRÁRIO
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/31.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/32.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/33.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/34.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/35.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/36.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/37.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/38.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Agrário.</sup>
+<img src = "assets/Agrario/39.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - INDUSTRIAL
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/41.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/42.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/43.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/44.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/45.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/46.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/47.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/48.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 9 da Matéria Industrial.</sup>
+<img src = "assets/Industrial/49.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### - MEIO AMBIENTE
+
+<div align = "center">
+
+<sup>Tela de Questão 1 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/51.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 2 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/52.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 3 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/53.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 4 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/54.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 5 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/55.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 6 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/57.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 7 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/58.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+<div align = "center">
+
+<sup>Tela de Questão 8 da Matéria Meio Ambiente.</sup>
+<img src = "assets/Meio Ambiente/59.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+---
+
+### TELAS CONFIGURAÇÕES DO JOGO
+
+<div align = "center">
+
+<sup>Tela da configuração de Áudio do jogo.</sup>
+<img src = "assets/Audio.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+
+## 4.4.1. Primeiro teste com eye tracker (sprint 4)
+Durante a realização dos testes com o eye tracker, conduzidos pelo grupo , foi possível avaliar de forma detalhada o desempenho do sistema, a eficiência das mecânicas de interação e a adequação das decisões de design adotadas ao longo do projeto. Esses testes tiveram como objetivo validar a viabilidade técnica da proposta, identificar possíveis falhas de usabilidade e verificar a consistência da experiência do usuário em um ambiente controlado.
+
+De modo geral, o jogo apresentou um desempenho satisfatório, demonstrando que a interação baseada exclusivamente no rastreamento ocular é tecnicamente viável e funcional dentro do escopo proposto. A execução das principais funcionalidades ocorreu de forma estável, sem a ocorrência de falhas críticas, o que evidencia um bom nível de maturidade do protótipo nesta etapa do desenvolvimento. O fluxo de navegação entre as telas também se mostrou coerente em sua maioria, permitindo que os usuários compreendessem a progressão do jogo e realizassem as ações esperadas sem grandes dificuldades.
+Outro ponto positivo importante refere-se à qualidade do design geral do sistema, que foi considerado satisfatório durante os testes. A organização visual das interfaces apresenta boa hierarquia de informação, com elementos bem distribuídos e de fácil identificação. O uso de contraste adequado entre fundo e componentes interativos favorece a legibilidade e contribui para a acessibilidade, enquanto a padronização dos ícones e botões auxilia na construção de uma experiência mais previsível e intuitiva. Esses fatores, em conjunto, indicam que o projeto está alinhado a princípios de design centrado no usuário e acessibilidade digital.
+
+Além disso, a estrutura das telas e o fluxo de interação demonstraram coerência, permitindo que as mecânicas propostas, como seleção de alternativas, navegação entre menus e interação com mapas, fossem executadas de maneira consistente. O sistema também apresentou respostas claras após as ações do usuário, reforçando a sensação de controle e compreensão da interface, elementos fundamentais para a experiência em jogos educacionais.
+No entanto, os testes também evidenciaram pontos que necessitam de ajustes para aprimoramento da usabilidade. O principal deles está relacionado ao botão de “voltar”, que apresentou inconsistências durante a interação. Em alguns momentos, sua área de ativação não se mostrou suficientemente clara ou destacada. Esse comportamento indica a necessidade de revisão do design desse elemento, especialmente no que se refere ao seu tamanho, posicionamento e destaque visual, para garantir maior alinhamento com os demais componentes interativos do sistema.
+
+<img src="../assets/teste-et1.jpg">
+<img src="../assets/teste-et2.jpg">
+<img src="../assets/teste-et3.jpg">
+<img src="../assets/teste-et4.jpg">
+
+
+
 
 ## 4.5. Revisão do MVP (sprint 5)
 
@@ -621,6 +1129,7 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 # <a name="c7"></a>7. Referências (sprint 5)
 **Referências seção 1.1.1.1:**
+
 "The Five Forces:" https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
 
 "Porter's Five Forces Explained and How to Use the Model" disponível em: https://www.investopedia.com/terms/p/porter.asp
@@ -635,7 +1144,13 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 "Iterative User Interface Design" : https://www.nngroup.com/articles/iterative-design/
 
+**Referências seção 1.1.7:**
 
+"Metas SMART: entenda o que são e aprenda a definir as suas" disponível em: https://www.rdstation.com/blog/vendas/metas-smart/
+
+Human-Computer Interaction (campo teórico geral que sustenta métricas como tempo de tarefa, erro e eficiência): https://www.figma.com/resource-library/human-computer-interaction/
+
+"Guia definitivo sobre KPIs": https://www.totvs.com/blog/negocios/o-que-e-kpi/
 
 
 
