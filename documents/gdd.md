@@ -1043,6 +1043,19 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 </div>
 
+---
+
+### TELAS CONFIGURAÇÕES DO JOGO
+
+<div align = "center">
+
+<sup>Tela da configuração de Áudio do jogo.</sup>
+<img src = "assets/Audio.png">
+<sub>Fonte: Material produzido pelos autores (2025). </sub>
+
+</div>
+
+
 ## 4.4.1. Primeiro teste com eye tracker (sprint 4)
 Durante a realização dos testes com o eye tracker, conduzidos pelo grupo , foi possível avaliar de forma detalhada o desempenho do sistema, a eficiência das mecânicas de interação e a adequação das decisões de design adotadas ao longo do projeto. Esses testes tiveram como objetivo validar a viabilidade técnica da proposta, identificar possíveis falhas de usabilidade e verificar a consistência da experiência do usuário em um ambiente controlado.
 
