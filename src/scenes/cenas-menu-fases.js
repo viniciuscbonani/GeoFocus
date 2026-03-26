@@ -54,7 +54,7 @@ class MenuAgricultura extends BaseMenuFases {
      * @description Inicializa o menu de Agricultura com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuAgricultura", "AGRICULTURA", "ReformaAgraria", "ExodoRural", "Monocultura", "EmDesenvolvimento")
+        super("menuAgricultura", "AGRICULTURA", "ReformaAgraria", "ExodoRural", "SelecionarAgrario1")
     }
 }
 
