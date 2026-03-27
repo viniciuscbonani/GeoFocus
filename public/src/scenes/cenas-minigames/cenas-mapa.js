@@ -11,7 +11,7 @@ class CenaCerrado extends BaseMapa {
      */
     constructor() {
         // Passa: Nome da cena, Texto da Pergunta, Faixa de cor (G), Chave da Imagem do Mapa, Caminho para o arquivo do mapa, Chave da próxima cena
-        super("CenaCerrado", "QUAL ÁREA \nREPRESENTA O\nDOMÍNIO \nMORFOCLIMÁTICO \nCERRADO??", { min: 162, max: 170 }, "mapaBrasil", "assets/mapas/mapa-brasil.png", "ResultadoGeofisica");
+        super("CenaCerrado", "QUAL ÁREA \nREPRESENTA O\nDOMÍNIO \nMORFOCLIMÁTICO \nCERRADO?", { min: 162, max: 170 }, "mapaBrasil", "assets/mapas/mapa-brasil.png", "ResultadoGeofisica");
     }
 }
 
@@ -59,7 +59,7 @@ class CenaGeopolitica extends BaseMapa {
      * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaGeopolitica", "QUAL ÁREA \nREPRESENTA A \nREGIÃO DE \nINFLUÊNCIA DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "ADD O MAPA CERTOO", "CenaExemplo");
+        super("CenaGeopolitica", "QUAL ÁREA \nREPRESENTA A \nREGIÃO DE \nINFLUÊNCIA DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "assets/mapas/industrial2.png", "CenaExemplo");
     }
 }
 
@@ -122,4 +122,43 @@ class CenaIndustrial3 extends BaseMapa {
         super("CenaIndustrial3", "QUAL ÁREA\nREPRESENTA A\nREGIÃO COM\nMENOR PRESENÇA\nINDUSTRIAL NO\nBRASIL?", { min: 177, max: 183 }, "mapaIndustrial3", "assets/mapas/industrial3.png", "SelecionarIndustria3");
     }
 }
+
+
+
+//NOVOS MAPAS AQUI RAFARAFA RAFA RAFA RAFA
+// Cotton Belt
+/**
+ * @class CenaCottonBelt
+ * @extends BaseMapa
+ * @description Cena para a fase das Regiões, onde o jogador deve identificar a região do Brasil com maior produção de bovinos.
+ */
+class CenaCottonBelt extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaCottonBelt", "QUAL DAS \nREGIÕES É \nCHAMADA DE \nCOTTON BELT?", { min: 46, max: 50 }, "mapaCottonBelt", "assets/mapas/eua.png", "CenaExemplo");
+    }
+}
+
+
+// Água Doce
+/**
+ * @class CenaAguaDoce
+ * @extends BaseMapa
+ * @description Cena para a fase das Regiões, onde o jogador deve identificar a região do Brasil com maior produção de bovinos.
+ */
+class CenaAguaDoce extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaAguaDoce", "ONDE ESTÁ A \nREGIÃO DE \nMAIOR RESERVA DE \nÁGUA DOCE \nNO BRASIL?", { min: 46, max: 50 }, "mapaAguaDoce", "assets/mapas/reservadagua.png", "CenaExemplo");
+    }
+}
+
+
+
 
