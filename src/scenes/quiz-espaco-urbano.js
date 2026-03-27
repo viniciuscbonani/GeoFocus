@@ -30,7 +30,7 @@ class MobilidadeSustentavel extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "CidadesPortuarias"
+            "CenaEspacoUrbano1"
         );
     }
 }
@@ -67,7 +67,7 @@ class CidadeGlobal extends BaseQuiz {
                 [700,200],
                 [650,180]
             ],
-            "UrbanizacaoIndustrial"
+            "CenaEspacoUrbano2"
         );
     }
 }
@@ -104,7 +104,7 @@ class PlanejamentoUrbano extends BaseQuiz {
                 [700,200],
                 [900,200]
             ],
-            "GrandesCidadesBrasileiras"
+            "CenaEspacoUrbano3"
         );
     }
 }
