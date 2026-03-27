@@ -84,6 +84,6 @@ class MenuMeioAmbiente extends BaseMenuFases {
      * @description Inicializa o menu de Meio Ambiente com cenas em desenvolvimento.
      */
     constructor() {
-                super("menuMeioAmbiente", "MEIO AMBIENTE", "Biodiversidade", "MudancasClimaticas", "DesenvolvimentoSustentavel")
+                super("menuMeioAmbiente", "MEIO AMBIENTE", "Biodiversidade", "MudancasClimaticas", "SelecionarMeioAmbiente3")
     }
 }
