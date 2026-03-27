@@ -62,3 +62,34 @@ class CenaGeopolitica extends BaseMapa {
         super("CenaGeopolitica", "QUAL ÁREA \nREPRESENTA A \nREGIÃO DE \nINFLUÊNCIA DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "ADD O MAPA CERTOO", "CenaExemplo");
     }
 }
+
+class CenaEspacoUrbano1 extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaEspacoUrbano1", "QUAL CIDADE, \nLOCALIZADA NO \nESTADO DO \nAMAZONAS,\n É A MAIOR \nMETRÓPOLE DA\n REGIÃO?", { min: 110, max: 115 }, "mapaEspacoUrbano1", "assets/mapas/mapaUrbano1.png", "CenaEspacoUrbano2");
+    }
+}
+
+class CenaEspacoUrbano2 extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaEspacoUrbano2", "OBSERVE O MAPA \nDO BRASIL. ONDE \nESTÁ A MAIOR \nMETRÓPOLE DO \nPAÍS?", { min: 110, max: 115 }, "mapaEspacoUrbano2", "assets/mapas/mapaUrbano2.png", "CenaEspacoUrbano3");
+    }
+}
+
+class CenaEspacoUrbano3 extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaEspacoUrbano3", "EM QUAL REGIÃO \nDO MAPA SE\nCONCENTRA A \nMAIOR DENSIDADE \nDEMOGRÁFICA?", { min: 110, max: 115 }, "mapaEspacoUrbano3", "assets/mapas/mapaUrbano3.png", "ResultadoEspacoUrbano");
+    }
+}
+
