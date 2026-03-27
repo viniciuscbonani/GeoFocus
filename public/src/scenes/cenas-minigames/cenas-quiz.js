@@ -666,7 +666,7 @@ class Monocultura extends BaseQuiz {
                 [700,200],
                 [500,200]
             ],
-            "CottonBelt"
+            "CenaCottonBelt"
         );
     }
 }
