@@ -13,7 +13,7 @@ class SelecionarGeopolitica1 extends BaseSelecionar {
             "assets/mapas/mapa-metade-mundo-azul.png",
             [[350, 100], [350, 100], [350, 100]],
             [[-106, -146], [188, -195], [-51, 203]],
-            "SelecionarGeopolitica2"
+            "ResultadoGeoPolitica"
         )
     }
 }
@@ -32,7 +32,8 @@ class SelecionarGeopolitica2 extends BaseSelecionar {
             "mapa-mundi-verde",
             "assets/mapas/mapa-mundi-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
-            [[-235, 87], [188, -195], [24, 140], [218, -50], [326, -85]])
+            [[-235, 87], [188, -195], [24, 140], [218, -50], [326, -85]]),
+            "ResultadoGeoPolitica"
     }
 }
 
@@ -49,7 +50,8 @@ class SelecionarGeopolitica3 extends BaseSelecionar {
             "mapa-mundi-verde1",
             "assets/mapas/mapa-mundi-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
-            [[-450, -124], [339, -64], [218, -50], [408, -116]])
+            [[-450, -124], [339, -64], [218, -50], [408, -116]]),
+            "ResultadoGeoPolitica"
     }
 }
 
@@ -128,7 +130,8 @@ class SelecionarGeoFisica1 extends BaseSelecionar {
             "mapa-america-sul",
             "assets/mapas/mapa-america-sul2.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
-            [[-90, -218], [228, 109], [-66, 236], [-21, -16], [215, -295]]
+            [[-90, -218], [228, 109], [-66, 236], [-21, -16], [215, -295]],
+            "ResultadoGeoFisica"
         )
     }
 }
@@ -147,7 +150,8 @@ class SelecionarGeoFisica2 extends BaseSelecionar {
             "mapa-biomas",
             "assets/mapas/mapa-brasil-biomas2.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
-            [[294, -130], [148, 0], [233, 151], [-39, 84], [28, 345]]
+            [[294, -130], [148, 0], [233, 151], [-39, 84], [28, 345]],
+            "ResultadoGeoFisica"
         )
     }
 }
@@ -170,7 +174,8 @@ class SelecionarGeoFisica3 extends BaseSelecionar {
                 [-140, -80],
                 [50, 0],
                 [222, -111],
-                [30, 241]
+                [30, 241],
+                "ResultadoGeoFisica"
             ],
         );
     }
@@ -196,7 +201,7 @@ class SelecionarAgrario1 extends BaseSelecionar {
                 [79, 119],  // Ponto 2 (Centro-Sul)
                 [-149, -173]   // Ponto 3 (Norte)
             ],
-            "SelecionarAgrario2"
+            "ResultadoAgricultura"
         );
     }
 }
@@ -221,7 +226,7 @@ class SelecionarAgrario2 extends BaseSelecionar {
                 [28, 345],   // Pampa
                 [148, 0]    // Cerrado
             ],
-            "SelecionarAgrario3"
+            "ResultadoAgricultura"
         );
     }
 }
@@ -246,7 +251,7 @@ class SelecionarAgrario3 extends BaseSelecionar {
                 [151, 102],  // Algodão (Sudeste - bolinha no preto)
                 [33, 241]   // Uva (Sul - bolinha no amarelo)
             ],
-            "MenuAgricultura" 
+            "ResultadoAgricultura" 
         );
     }
 }
@@ -325,7 +330,7 @@ class SelecionarMeioAmbiente1 extends BaseSelecionar {
                 [30, 248],   // Frentes Frias (Bolinha no Sul - Roxo)
                 [147, 109]    // Estação Seca/Chuvosa (Bolinha no Cerrado - Azul)
             ],
-            "ProximaFase" // Chave da próxima cena (ex: Tela Final)
+            "ResultadoMeioAmbiente" // Chave da próxima cena (ex: Tela Final)
         );
     }
 }
@@ -350,7 +355,7 @@ class SelecionarMeioAmbiente2 extends BaseSelecionar {
                 [24, 249],  
                 [221, -116] 
             ],
-            "ProximaFase" 
+            "QuizMeioAmbiente4" 
         );
     }
 }
@@ -375,7 +380,7 @@ class SelecionarMeioAmbiente3 extends BaseSelecionar {
                 [140, 130],  // Urbana: Rio de Janeiro / São Paulo
                 [221, -116]   // Desertificação: Interior do Ceará / Bahia
             ],
-            "ProximaFase"
+            "QuizMeioAmbiente5"
         );
     }
 }

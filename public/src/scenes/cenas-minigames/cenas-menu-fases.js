@@ -9,7 +9,7 @@ class MenuGeopolitica extends BaseMenuFases {
      * @description Inicializa o menu de Geopolítica com os caminhos para os quizzes.
      */
     constructor() {
-        super("menuGeopolitica", "GEOPOLÍTICA", "GuerraFria", "SancoesEconomicas", "Multipolaridade", "SelecionarGeopolitica1", 1)
+        super("menuGeopolitica", "GEOPOLÍTICA", "GuerraFria", "SancoesEconomicas", "Multipolaridade",)
     }
 }
 
@@ -39,7 +39,7 @@ class MenuGeoFisica extends BaseMenuFases {
      * @description Inicializa o menu de Geofísica com os caminhos para os quizzes.
      */
     constructor() {
-        super("menuGeoFisica", "GEOFÍSICA", "ClimaEquatorial", "Desertos", "CorrentesMaritimas", "QuizGeoFisica4", "QuizGeoFisica5")
+        super("menuGeoFisica", "GEOFÍSICA", "ClimaEquatorial", "Desertos", "CorrentesMaritimas",)
     }
 }
 
@@ -54,7 +54,7 @@ class MenuAgricultura extends BaseMenuFases {
      * @description Inicializa o menu de Agricultura com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuAgricultura", "AGRICULTURA", "ReformaAgraria", "ExodoRural", "SelecionarAgrario1")
+        super("menuAgricultura", "AGRICULTURA", "ReformaAgraria", "ExodoRural", "producaoEmMassa")
     }
 }
 
@@ -84,6 +84,6 @@ class MenuMeioAmbiente extends BaseMenuFases {
      * @description Inicializa o menu de Meio Ambiente com cenas em desenvolvimento.
      */
     constructor() {
-                super("menuMeioAmbiente", "MEIO AMBIENTE", "Biodiversidade", "MudancasClimaticas", "SelecionarMeioAmbiente3")
+                super("menuMeioAmbiente", "MEIO AMBIENTE", "Biodiversidade", "MudancasClimaticas", "DesenvolvimentoSustentavel")
     }
 }
