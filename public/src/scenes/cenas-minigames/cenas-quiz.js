@@ -30,7 +30,7 @@ class MobilidadeSustentavel extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "CenaEspacoUrbano1"
+            "CenaMacrocefalia"
         );
     }
 }
@@ -141,7 +141,7 @@ class ClimaEquatorial extends BaseQuiz {
                 [750,180],
                 [800,180],
             ],
-            "FormacaoBiomas"
+            "CenaCerrado"
         );
     }
 }
@@ -178,7 +178,7 @@ class Desertos extends BaseQuiz {
                 [700,180],
                 [700,180]
             ],
-            "ChuvasOrograficas"
+            "CenaAmazonia"
         );
     }
 }
@@ -215,7 +215,7 @@ class CorrentesMaritimas extends BaseQuiz {
                 [800,180],
                 [600,180]
             ],
-            "DominioMorfoclimatico"
+            "CenaZonaTropical"
         );
     }
 }
@@ -225,76 +225,7 @@ class CorrentesMaritimas extends BaseQuiz {
  * @extends BaseQuiz
  * @description Cena do quiz de Geofísica, pergunta 4: A formação dos biomas depende principalmente de...
  */
-class QuizGeoFisica4 extends BaseQuiz {
 
-    /**
-     * @constructor
-     * @description Inicializa o quiz 4 de Geofísica com pergunta e respostas específicas.
-     */
-    constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
-        super(
-            "QuizGeoFisica4",
-
-            "A FORMAÇÃO DOS BIOMAS\n DEPENDE PRINCIPALMENTE DE:",
-
-            [
-                "CARACTERÍSTICAS DO SOLO E CLIMA",
-                "POPULAÇÃO URBANA",
-                "PRODUÇÃO INDUSTRIAL",
-                "ATIVIDADE TURÍSTICA"
-    
-            ],
-
-            0,
-
-            [
-                [800,180],
-                [700,180],
-                [700,180],
-                [700,180]
-            ],
-            "QuizGeoFisica5"
-        )
-    }
-}
-
-/**
- * @class QuizGeoFisica5
- * @extends BaseQuiz
- * @description Cena do quiz de Geofísica, pergunta 5: Chuvas orográficas ocorrem quando...
- */
-class QuizGeoFisica5 extends BaseQuiz {
-
-    /**
-     * @constructor
-     * @description Inicializa o quiz 5 de Geofísica com pergunta e respostas específicas.
-     */
-    constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
-        super(
-            "QuizGeoFisica5",
-
-            "CHUVAS OROGRÁFICAS \nOCORREM QUANDO:",
-
-            [
-                "O AR SOBE AO ENCONTRAR RELEVO ELEVADO",
-                "O AR DESCE NAS MONTANHAS",
-                "HÁ TERREMOTOS",
-                "O SOLO É ÁRIDO"
-
-            ],
-
-            0,
-
-            [
-                [800,220],
-                [700,220],
-                [700,170],
-                [700,220]
-            ],
-            "menuGeoFisica"
-        )
-    }
-}
 
 /**
  * @class GuerraFria
@@ -328,7 +259,7 @@ class GuerraFria extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "CenaEspacoUrbano3"
+            "CenaGeopolitica"
         );
     }
 }
@@ -365,7 +296,7 @@ class SancoesEconomicas extends BaseQuiz {
                 [500,180],
                 [650,180]
             ],
-            "PolosTecnologicos"
+            "CenaPreSal"
         );
     }
 }
@@ -402,7 +333,7 @@ class Multipolaridade extends BaseQuiz {
                 [700,200],
                 [600,200]
             ],
-            "Brics"
+            "CenaGeoPolitica3"
         );
     }
 }
@@ -550,7 +481,7 @@ class Biodiversidade extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "MaiorReserva"
+            "CenaAguaDoce"
         );
     }
 }
@@ -587,7 +518,7 @@ class MudancasClimaticas extends BaseQuiz {
                 [500,180],
                 [650,180]
             ],
-            "AmeacaAgro"
+            "QuizMeioAmbiente4"
         );
     }
 }
@@ -624,7 +555,7 @@ class DesenvolvimentoSustentavel extends BaseQuiz {
                 [750,250],
                 [500,200]
             ],
-            "Desmatamento"
+            "QuizMeioAmbiente5"
         );
     }
 }
@@ -661,7 +592,7 @@ class ReformaAgraria extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "Matopiba"
+            "CenaRegioes"
         );
     }
 }
@@ -698,7 +629,7 @@ class ExodoRural extends BaseQuiz {
                 [600,200],
                 [650,180]
             ],
-            "MaiorProducao"
+            "CenaCottonBelt"
         );
     }
 }
@@ -740,6 +671,137 @@ class Monocultura extends BaseQuiz {
     }
 }
 
+/**
+ * @class producaoEmMassa
+ * @extends BaseQuiz
+ * @description Cena do quiz de Agricultura, pergunta 3: A monocultura pode causar...
+ */
+class producaoEmMassa extends BaseQuiz {
+
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Agricultura com pergunta e respostas específicas.
+     */
+    constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
+        super(
+            "producaoEmMassa",
+
+            "Modelo industrial caracterizado pela \nprodução em massa e \nutilização de esteiras rolantes:",
+
+            [
+                "MANUFATURA",
+                "TOYOTISMO",
+                "FORDISMO",
+                "TAYLORISMO"
+            ],
+
+            3,
+
+            [
+                [700,200],
+                [600,200],
+                [700,200],
+                [600,200]
+            ],
+            "matopiba"
+        );
+    }
+}
+
+class QuizIndustria4 extends BaseQuiz {
+
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Agricultura com pergunta e respostas específicas.
+     */
+    constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
+        super(
+            "QuizIndustria4",
+
+            "Fábricas de roupas, \ncalçados e alimentos são\n exemplos de indústrias de:",
+
+            [
+                "Bens de Consumo",
+                "Bens de Produção",
+                "Bens de Capital",
+                "Bens de Base"
+            ],
+
+            0,
+
+            [
+                [700,200],
+                [600,200],
+                [700,200],
+                [600,200]
+            ],
+            "ResultadoIndustria"
+        );
+    }
+}
+class QuizMeioAmbiente4 extends BaseQuiz {
+
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Agricultura com pergunta e respostas específicas.
+     */
+    constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
+        super(
+            "QuizMeioAmbiente4",
+
+            "O desenvolvimento \nsustentável \nbusca equilibrar:",
+
+            [
+                "Apenas o lucro\n econômico",
+                "Meio ambiente, \neconomia e \nsociedade",
+                "A produção\n industrial e o\n meio ambiente",
+                "A preservação \ntotal e a\n produção"
+            ],
+
+            1,
+
+            [
+                [700,200],
+                [600,200],
+                [700,200],
+                [600,200]
+            ],
+            "SelecionarMeioAmbiente2"
+        );
+    }
+}
+
+class QuizMeioAmbiente5 extends BaseQuiz {
+
+    /**
+     * @constructor
+     * @description Inicializa o quiz 3 de Agricultura com pergunta e respostas específicas.
+     */
+    constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
+        super(
+            "QuizMeioAmbiente5",
+
+            "Uma das \nprincipais fontes\n de poluição do ar é:",
+
+            [
+                "A queima de \ncombustíveis \nfósseis.",
+                "O uso de \nenergia solar\n e eólica",
+                "A reciclagem \nde resíduos",
+                "O plantio\n de árvores"
+            ],
+
+            0,
+
+            [
+                [700,200],
+                [600,200],
+                [700,200],
+                [600,200]
+            ],
+            "SelecionarMeioAmbiente3"
+        );
+    }
+}
 
 
 
