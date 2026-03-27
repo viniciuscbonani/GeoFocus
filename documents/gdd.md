@@ -97,7 +97,14 @@ Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
-*Descreva brevemente a solução desenvolvida para o parceiro de negócios. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera. Observe a seção 2 e verifique que ali é possível trazer mais detalhes, portanto seja objetivo aqui. Atualize esta descrição até a entrega final, conforme desenvolvimento.*
+A conveniência à educação por meios digitais para estudantes com baixa visão usuária de eye tracker é, atualmente, muito baixa. Isso se deve à limitação de recursos no mercado para solucionar esse problema, e a dificuldade de aprendizagem ao utilizar plataformas de estudo mais populares, que contém muita complexidade visual e textos extensivos, causando cansaço mental e desmotivação para o nosso público-alvo.
+
+Por isso, nós desenvolvemos um jogo educativo no estilo “perguntas e respostas”, abordando o conteúdo da matéria de geografia do Ensino Médio, com muita ênfase em uma identidade visual simples e com integração de ferramentas de eye tracking.
+
+Os textos e botões interativos no jogo (botões), são de tamanho grande e de alto contraste de cores entre eles. Isso faz com que os elementos sejam fáceis de localizar e visualmente distinguidos na tela, para o usuário ser mais capaz de os identificar, e facilitar a interação com o eye tracker.
+
+O nosso jogo age como uma solução para o problema que queremos resolver, pois ele promove o aprendizado, a conveniência e a inclusão para os usuários-alvo; uma ótima ferramenta de ensino pedagógico para escolas e professores; e um projeto inovador e pertencente a um mercado inexplorado para os nossos parceiros e investidores.
+
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
