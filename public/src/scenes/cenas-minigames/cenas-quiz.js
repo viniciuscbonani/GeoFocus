@@ -749,22 +749,22 @@ class QuizMeioAmbiente4 extends BaseQuiz {
         super(
             "QuizMeioAmbiente4",
 
-            "O desenvolvimento \nsustentável \nbusca equilibrar:",
+            "O DESENVOLVIMENTO \nSUSTENTÁVEL \nBUSCA EQUILIBRAR:",
 
             [
-                "Apenas o lucro\n econômico",
-                "Meio ambiente, \neconomia e \nsociedade",
-                "A produção\n industrial e o\n meio ambiente",
-                "A preservação \ntotal e a\n produção"
+            "APENAS O LUCRO\n ECONÔMICO",
+            "MEIO AMBIENTE, \nECONOMIA E \nSOCIEDADE",
+            "A PRODUÇÃO\n INDUSTRIAL E O\n MEIO AMBIENTE",
+            "A PRESERVAÇÃO \nTOTAL E A\n PRODUÇÃO"
             ],
 
             1,
 
             [
                 [700,200],
-                [600,200],
+                [600,250],
                 [700,200],
-                [600,200]
+                [600,250]
             ],
             "SelecionarMeioAmbiente2"
         );
@@ -781,20 +781,20 @@ class QuizMeioAmbiente5 extends BaseQuiz {
         super(
             "QuizMeioAmbiente5",
 
-            "Uma das \nprincipais fontes\n de poluição do ar é:",
+            "UMA DAS \nPRINCIPAIS FONTES\n DE POLUIÇÃO DO AR É:",
 
             [
-                "A queima de \ncombustíveis \nfósseis.",
-                "O uso de \nenergia solar\n e eólica",
-                "A reciclagem \nde resíduos",
-                "O plantio\n de árvores"
+            "A QUEIMA DE \nCOMBUSTÍVEIS \nFÓSSEIS.",
+            "O USO DE \nENERGIA SOLAR\n E EÓLICA",
+            "A RECICLAGEM \nDE RESÍDUOS",
+            "O PLANTIO\n DE ÁRVORES"
             ],
 
             0,
 
             [
                 [700,200],
-                [600,200],
+                [700,200],
                 [700,200],
                 [600,200]
             ],
