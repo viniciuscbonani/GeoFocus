@@ -57,8 +57,8 @@ class BaseMapa extends Phaser.Scene {
         });
 
         // Feedback restaurado para o tamanho original 1.3
-        this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.4).setDepth(100);
-        this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.4).setDepth(100);
+        this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.45).setDepth(100);
+        this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.45).setDepth(100);
 
         this.btVoltar = this.add.image(L/10 + 10, A/10 + 10, 'btvoltar').setScale(0.3).setInteractive();
         
