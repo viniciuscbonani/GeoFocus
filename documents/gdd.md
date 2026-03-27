@@ -658,14 +658,6 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 <div align = "center">
 
 <sup>Tela de Questão 6 da Matéria Geopolítica.</sup>
-<img src = "assets/Geopolitica/8.png">
-<sub>Fonte: Material produzido pelos autores (2025). </sub>
-
-</div>
-
-<div align = "center">
-
-<sup>Tela de Questão 7 da Matéria Geopolítica.</sup>
 <img src = "assets/Geopolitica/9.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -673,7 +665,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 8 da Matéria Geopolítica.</sup>
+<sup>Tela de Questão 7 da Matéria Geopolítica.</sup>
 <img src = "assets/Geopolitica/10.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -681,7 +673,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 9 da Matéria Geopolítica.</sup>
+<sup>Tela de Questão 8 da Matéria Geopolítica.</sup>
 <img src = "assets/Geopolitica/11.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -862,14 +854,6 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 <div align = "center">
 
 <sup>Tela de Questão 6 da Matéria Agrário.</sup>
-<img src = "assets/Agrario/36.png">
-<sub>Fonte: Material produzido pelos autores (2025). </sub>
-
-</div>
-
-<div align = "center">
-
-<sup>Tela de Questão 7 da Matéria Agrário.</sup>
 <img src = "assets/Agrario/37.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -877,7 +861,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 8 da Matéria Agrário.</sup>
+<sup>Tela de Questão 7 da Matéria Agrário.</sup>
 <img src = "assets/Agrario/38.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -885,7 +869,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 9 da Matéria Agrário.</sup>
+<sup>Tela de Questão 8 da Matéria Agrário.</sup>
 <img src = "assets/Agrario/39.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -998,22 +982,6 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 <div align = "center">
 
 <sup>Tela de Questão 4 da Matéria Meio Ambiente.</sup>
-<img src = "assets/Meio Ambiente/54.png">
-<sub>Fonte: Material produzido pelos autores (2025). </sub>
-
-</div>
-
-<div align = "center">
-
-<sup>Tela de Questão 5 da Matéria Meio Ambiente.</sup>
-<img src = "assets/Meio Ambiente/55.png">
-<sub>Fonte: Material produzido pelos autores (2025). </sub>
-
-</div>
-
-<div align = "center">
-
-<sup>Tela de Questão 6 da Matéria Meio Ambiente.</sup>
 <img src = "assets/Meio Ambiente/57.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -1021,7 +989,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 7 da Matéria Meio Ambiente.</sup>
+<sup>Tela de Questão 5 da Matéria Meio Ambiente.</sup>
 <img src = "assets/Meio Ambiente/58.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -1029,7 +997,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 8 da Matéria Meio Ambiente.</sup>
+<sup>Tela de Questão 6 da Matéria Meio Ambiente.</sup>
 <img src = "assets/Meio Ambiente/59.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
