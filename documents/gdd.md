@@ -742,14 +742,6 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 <div align = "center">
 
 <sup>Tela de Questão 7 da Matéria Espaço Urbano.</sup>
-<img src = "assets/Espaco Urbano/19.png">
-<sub>Fonte: Material produzido pelos autores (2025). </sub>
-
-</div>
-
-<div align = "center">
-
-<sup>Tela de Questão 8 da Matéria Espaço Urbano.</sup>
 <img src = "assets/Espaco Urbano/20.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -757,7 +749,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 9 da Matéria Espaço Urbano.</sup>
+<sup>Tela de Questão 8 da Matéria Espaço Urbano.</sup>
 <img src = "assets/Espaco Urbano/21.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
@@ -765,7 +757,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 <div align = "center">
 
-<sup>Tela de Questão 10 da Matéria Espaço Urbano.</sup>
+<sup>Tela de Questão 9 da Matéria Espaço Urbano.</sup>
 <img src = "assets/Espaco Urbano/22.png">
 <sub>Fonte: Material produzido pelos autores (2025). </sub>
 
