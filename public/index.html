@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoFocus</title> <script src="https://cdn.jsdelivr.net/npm/phaser@3.23.0/dist/phaser.js"></script>
+    
+    <script src="src/scenes/welcome.js"></script>
+    <script src="src/scenes/bases-minigames/mapa-base.js"></script>
+    <script src="src/scenes/cenas-minigames/cenas-mapa.js"></script>
+    <script src="src/scenes/bases-minigames/quiz-base.js"></script>
+    <script src="src/scenes/menu-materias1.js"></script>
+    <script src="src/scenes/menu-materias2.js"></script>
+    <script src="src/scenes/bases-minigames/menu-fases-base.js"></script>
+    <script src="src/scenes/cenas-minigames/cenas-menu-fases.js"></script>
+    <script src="src/scenes/em-desenvolvimento.js"></script>
+    <script src="src/scenes/bases-minigames/resultados-base.js"></script>
+    <script src="src/scenes/resultados-materias.js"></script>
+    <script src="src/scenes/configuraçoe-audio.js"></script>
+    <script src="src/scenes/bases-minigames/selecionar-base.js"></script>
+    <script src="src/scenes/cenas-minigames/cenas-selecionar.js"></script>
+    <script src="src/scenes/cenas-minigames/cenas-quiz.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    
+    <div style="font-family: Montserrat; position:absolute; left:-1000px;">
+    preload
+    </div>
+    
+    <style>
+    body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden; /* Remove barras de rolagem */
+        background-color: #f5f5f5; /* Garante que o fundo da página também seja branco */
+    }
+    </style>
+</head>
+<body>
+    <script>
+
+        localStorage.clear()
+
+        // configurações do phaser
+        const config = {
+            // escolha automática entre Canvas ou WebGL
+            type: Phaser.AUTO,
+            width: 1920,
+            height: 1080,
+            backgroundColor: '#f5f5f5',
+            debug: true,
+
+            scale: {
+                mode: Phaser.Scale.FIT, // Ajusta o jogo para caber na tela
+                autoCenter: Phaser.Scale.CENTER_BOTH // Centraliza vertical e horizontalmente
+            },
+
+            scene: [WelcomeScene,
+                MenuMaterias1,
+                MenuMaterias2,
+                CenaCerrado,
+                CenaAmazonia,
+                GuerraFria,
+                SancoesEconomicas,
+                Multipolaridade,
+                SelecionarGeopolitica1,
+                SelecionarGeopolitica2,
+                SelecionarGeopolitica3,
+                SelecionarEspacoUrbano1,
+                SelecionarEspacoUrbano2,
+                SelecionarEspacoUrbano3,
+                SelecionarGeoFisica1,
+                SelecionarGeoFisica2,
+                SelecionarGeoFisica3,
+                SelecionarAgrario1,
+                SelecionarAgrario2,
+                SelecionarAgrario3,
+                SelecionarIndustria1,
+                SelecionarIndustria2,
+                SelecionarMeioAmbiente1,
+                SelecionarMeioAmbiente2,
+                SelecionarMeioAmbiente3,
+                CenaRegioes,
+                DesconcentracaoIndustrial,
+                TerceiraREvolucaoIndustrial,
+                IndustriaBase,
+                Biodiversidade,
+                MudancasClimaticas,
+                DesenvolvimentoSustentavel,
+                ClimaEquatorial,
+                Desertos,
+                CorrentesMaritimas,
+                QuizGeoFisica4,
+                QuizGeoFisica5,
+                MobilidadeSustentavel,
+                CidadeGlobal,
+                PlanejamentoUrbano,
+                ReformaAgraria,
+                ExodoRural,
+                Monocultura,
+                MenuGeopolitica,
+                MenuEspacoUrbano,
+                MenuGeoFisica,
+                MenuAgricultura,
+                MenuIndustria,
+                MenuMeioAmbiente,
+                EmDesenvolvimento,
+                BaseResultados,
+                ResultadoGeofisica,
+                ResultadoGeoPolitica,
+                ResultadoMeioAmbiente,
+                ResultadoIndustria,
+                ResultadoEspacoUrbano,
+                ResultadoAgricultura,
+                TelaConfiguracoes,
+                CenaEspacoUrbano1,
+                CenaEspacoUrbano2,
+                CenaEspacoUrbano3,
+                CenaIndustrial1,
+                CenaIndustrial2,
+                CenaIndustrial3
+            ]
+        };
+
+        var game = new Phaser.Game(config);
+        game.scene.start('WelcomeScene');
+
+    </script>
+    
+</body>
+</html>
