@@ -66,7 +66,7 @@ Referências na seção 7.
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-<img src="../assets/analiseswot.png">
+<img src="assets/assets1/analiseswot.png">
 
 A análise SWOT do projeto GeoFocus permite compreender de forma estruturada os fatores internos e externos que podem influenciar seu desenvolvimento e sua viabilidade. A partir dessa análise, é possível identificar elementos estratégicos que fortalecem a proposta do jogo, bem como limitações e riscos que precisam ser considerados ao longo do processo de desenvolvimento.
 
@@ -316,30 +316,30 @@ As concept arts do nosso projeto englobam não só rascunhos de lousa e ideias i
 Seguem as fotos e descrições:
 
 A primeira imagem apresenta as ideias iniciais para elementos gráficos como os cursores do jogo, ideias para o funcionamento da ferramenta lupa, e setas que havíamos considerado para facilitar a navegação pelos mapas.
-<img src="../assets/concept-elementos.png">
+<img src="assets/assets1/concept-elementos.png">
 
 A segunda imagem é o nosso conceito inicial para o menu de seleção de fases. Sendo uma das primeiras telas criadas, pensamos cuidadosamente na fonte escolhida (Lovelo), destacando os números que representam as fases, no espaçamento entre eles, e nas cores utilizadas. É possível também reconhecer na imagem a ferramenta “lupa” e o botão de voltar. Essa concept também inclui a nossa ideia de como seria a aparência do “modo escuro”.
-<img src="../assets/concept-fases.png">
+<img src="assets/assets1/concept-fases.png">
 
 A imagem abaixo é a nossa primeira representação visual de como a função “lupa” seria aplicada na tela do jogo. Decidimos implementar essa função pela necessidade de garantir acessibilidade no jogo, uma vez que é impossível medir a necessidade de cada usuário e criar um jogo específico para cada um. Nesse sentido, a mecânica ajuda a aumentar ou diminuir o tamanho dos elementos na tela, personalizando ainda mais o jogo e enriquecendo a experiência do jogador.
-<img src="../assets/concept-lupa.png">
+<img src="assets/assets1/concept-lupa.png">
 
 Esse é um rascunho da “tela de seleção de matérias”, criada por nós como um mecanismo para viabilizar a separação das questões, que antes nos pareciam muito soltas no jogo, sem um objetivo bem definido. Assim, as questões são separadas por conteúdos, permitindo um melhor direcionamento do aprendizado pelo usuário.
-<img src="../assets/concept-rascunho-materias.png">
-<img src="../assets/concept-materias.png">
+<img src="assets/assets1/concept-rascunho-materias.png">
+<img src="assets/assets1/concept-materias.png">
 
 A imagem abaixo representa uma ideia criada a partir de uma recomendação feita pelas parceiras. Devido a dificuldade que cerca a utilização do eye tracker, surgiu um problema no projeto quando estávamos desenvolvendo o primeiro diagrama de cenas, já que a partir da seleção de uma alternativa de resposta, o usuário era obrigado a partir para a próxima questão, mesmo que a seleção tivesse sido feita acidentalmente. Por esse motivo, pensamos em uma tela que exija a confirmação da resposta, dando uma segunda chance para que o usuário possa ter certeza ou não de sua escolha.
-<img src="../assets/concept-rascunho-confirmacao.png">
+<img src="assets/assets1/concept-rascunho-confirmacao.png">
 
 Na próxima imagem, é representado a ideia inicial que cerca nosso terceiro mini-game, que acompanhará os mapas com seleção de cores e os quizzes. A ideia é baseada em conteúdos específicos que ligam um mapa, com diferentes características de determinadas regiões. Como no exemplo da imagem, os ícones de massas de ar são “arrastados” até a região que lhe pertence.
-<img src="../assets/concept-rascunho-massasdear.png">
+<img src="assets/assets1/concept-rascunho-massasdear.png">
 
 Assim como a tela de confirmação, as telas de feedback de “correto” e “incorreto” foram pensadas para fornecer ao usuário uma devolutiva clara sobre seu desempenho, devido principalmente às dificuldades que cercam os usuários, essa precisava ser grande e objetiva, assim como as imagens apresentam. É possível reconhecer também o botão “adiante”, que representa o direcionamento para uma próxima questão. 
-<img src="../assets/concept-correto.png">
-<img src="../assets/concept-incorreto.png">
+<img src="assets/assets1/concept-correto.png">
+<img src="assets/assets1/concept-incorreto.png">
 
 Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, característica evidenciada pelas parceiras como positiva segundo os usuários. A competição ou a busca por “prêmios” e resultados visíveis foi apontada como divertida e intrigante, por esse motivo, decidimos utilizar o feedback com estrelas que correspondem ao desempenho em cada questão ou fase dentro da matéria. Sendo a imagem apresentada um primeiro rascunho da tela de finalização de uma matéria, ganhando duas estrelas, o que seria suficiente para avançar.
-<img src="../assets/concept-resultados.png">
+<img src="assets/assets1/concept-resultados.png">
 
 
 ### 3.3.5. Trilha sonora (sprint 4)
@@ -359,7 +359,7 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 *Exemplo de tabela*
 \# | item |  | como obter | função | efeito sonoro
 --- | --- | --- | --- | --- | ---
-1 | moeda | <img src="../assets/estrela.png"> | para obtê-la o jogador depende do seu desempenho individual na fase | será necessário ao mínimo 2 estrelas para o jogador avançar de fase | dependendo do número de estrelas que o jogador ganhar, ele receberá um feedback sonoro diferente
+1 | moeda | <img src="assets/assets1/estrela.png"> | para obtê-la o jogador depende do seu desempenho individual na fase | será necessário ao mínimo 2 estrelas para o jogador avançar de fase | dependendo do número de estrelas que o jogador ganhar, ele receberá um feedback sonoro diferente
 2 | ...
 
 ### 3.4.2. Bestiário
@@ -369,22 +369,22 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 *Exemplo de tabela*
 \# | inimigo |  | ocorrências | função | impacto | efeito sonoro
 --- | --- | --- | --- | --- | --- | ---
-1 | robô terrestre | <img src="../assets/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
-2 | robô voador | <img src="../assets/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
+1 | robô terrestre | <img src="assets/assets1/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
+2 | robô voador | <img src="assets/assets1/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
 3 | ... 
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
 **Imagem representativa do diagrama de cenas:**
-<img src="../assets/diagrama-de-cenas.png">
-<img src="../assets/diagrama_pt1.png">
-<img src="../assets/diagrama_pt2.png">
-<img src="../assets/diagrama_pt3.png">
-<img src="../assets/diagrama_pt4.png">
+<img src="assets/assets1/diagrama-de-cenas.png">
+<img src="assets/assets1/diagrama_pt1.png">
+<img src="assets/assets1/diagrama_pt2.png">
+<img src="assets/assets1/diagrama_pt3.png">
+<img src="assets/assets1/diagrama_pt4.png">
 
 
 **Versão simpificada do diagrama:**
-<img src="../assets/diagrama-simples.png">
+<img src="assets/assets1/diagrama-simples.png">
 
 **Menu principal:** O menu principal possui botões interativos como *Jogar*, que leva a seleção de fases; *Resultados*, para ver seu desempenho; e *Configurações*, onde encontram-se os ajustes, e também a lupa, que configura a interface para maior acessibilidade visual, e o som, que configura o áudio do jogo.
 
@@ -529,7 +529,7 @@ console.log(`Estrela | MUV (Y) -> VelY: ${velocidadeY.toFixed(2)} | PosY: ${novo
 
 Segue abaixo a captura de tela do console do navegador validando as constantes (velocidade em X e aceleração em Y) e a variação da posição durante a execução da cena:
 
-<img src="../assets/terminal_matematica.png" width="900"></img> <br>
+<img src="assets/assets1/terminal_matematica.png" width="900"></img> <br>
 
 
 
@@ -544,22 +544,22 @@ Na transição para a segunda semana, com o escopo devidamente delimitado, o pla
 Na etapa de desenvolvimento, a principal dificuldade foi a implementação da região clicável e interativa do mapa, bem como o aparecimento do feedback sobre o acerto ou erro da questão, ambos dentro da função “create”. Para isso, tivemos que aprofundar no conhecimento sobre o framework Phaser e a linguagem Javascript até chegar no seguinte resultado:
 
 Mapa:
-<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-12 201925.png">
+<img src="assets\assets1\Captura de tela 2026-02-12 201925.png">
 Correto:
-<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-12 202016.png">
+<img src="assets\assets1\Captura de tela 2026-02-12 202016.png">
 Incorreto:
-<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-12 202125.png">
+<img src="assets\assets1\Captura de tela 2026-02-12 202125.png">
 Código da função create:
-<img src="C:\Users\Inteli\Documents\projetos\Projeto\g02\assets\Captura de tela 2026-02-11 150210.png">
+<img src="assets\assets1\Captura de tela 2026-02-11 150210.png">
 
 Na documentação, foi feito o preenchimento do GDD (*Game Design Document*) guiado a partir dos requisitos e pesquisas realizadas na primeira semana. Não foi encontrado nenhuma dificuldade no desenvolvimento dessa etapa.
 
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
-<img src="../assets/cod1.png">
-<img src="../assets/cod2.png">
-<img src="../assets/cod3.png">
+<img src="assets/assets1/cod1.png">
+<img src="assets/assets1/cod2.png">
+<img src="assets/assets1/cod3.png">
 
 
 
@@ -594,17 +594,17 @@ Dificuldades Encontradas:
 
 Durante a Sprint 3, foi desenvolvida uma versão intermediária do jogo Geo Focus, focada principalmente na implementação das mecânicas principais das atividades e na expansão do conteúdo visual. Nessa etapa, a equipe trabalhou na estrutura do sistema de quiz e na criação de novos mapas que serão utilizados nas fases interativas do jogo.
 Uma das principais entregas desta sprint foi a implementação da estrutura base do quiz. Foi desenvolvido o sistema que apresenta perguntas ao jogador, exibe as alternativas de resposta e verifica automaticamente se a resposta selecionada está correta ou incorreta. Esse sistema também permite apresentar feedback visual imediato após cada tentativa. Caso o jogador selecione uma alternativa incorreta, a pergunta permanece ativa até que a resposta correta seja escolhida, garantindo que o conteúdo seja compreendido antes da progressão.
-<img src="../assets/exemplos-quiz.png">
+<img src="assets/assets1/exemplos-quiz.png">
 
 Além disso, foram produzidos novos mapas e elementos visuais, que serão utilizados nas fases relacionadas à geografia física e às atividades de associação espacial. Esses mapas foram desenvolvidos com foco em clareza visual, utilizando formas simplificadas e contraste adequado para facilitar a identificação das regiões geográficas e dos elementos interativos.
-<img src="../assets/exemplos-mapas.png">
+<img src="assets/assets1/exemplos-mapas.png">
 
 Também foi trabalhada a organização das telas do jogo, garantindo a integração entre os menus de conteúdo, a seleção de fases e a execução das atividades. Essa estrutura permite que o jogador navegue entre os diferentes temas do jogo e acesse as fases correspondentes de maneira organizada.
-<img src="../assets/materias-1.png">
-<img src="../assets/materias-2.png">
+<img src="assets/assets1/materias-1.png">
+<img src="assets/assets1/materias-2.png">
 
 Durante o desenvolvimento desta versão intermediária, algumas dificuldades foram encontradas, principalmente relacionadas à implementação da lógica de funcionamento do quiz e à organização das perguntas dentro da estrutura do jogo. Também foi necessário ajustar os mapas e elementos visuais para garantir que as áreas selecionáveis fossem claras e bem posicionadas na interface.
-<img src="../assets/pastas-codigo.png">
+<img src="assets/assets1/pastas-codigo.png">
 
 Como próximos passos do projeto, a equipe pretende ampliar o número de perguntas disponíveis no sistema de quiz, adicionar novos mapas temáticos e finalizar a integração completa entre as telas do jogo. Também serão realizados ajustes na interface e na lógica de interação para garantir uma experiência mais fluida e consistente para o jogador.
 
