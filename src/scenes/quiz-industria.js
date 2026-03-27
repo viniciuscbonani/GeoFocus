@@ -30,7 +30,7 @@ class DesconcentracaoIndustrial extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "MaiorIndustrializacao"
+            "CenaIndustrial1"
         );
     }
 }
@@ -67,7 +67,7 @@ class TerceiraREvolucaoIndustrial extends BaseQuiz {
                 [600,220],
                 [650,180]
             ],
-            "ContinenteRevolucaoIndustrial"
+            "CenaIndustrial2"
         );
     }
 }
@@ -104,7 +104,7 @@ class IndustriaBase extends BaseQuiz {
                 [700,200],
                 [700,200]
             ],
-            "MenorPresenca"
+            "CenaIndustrial3"
         );
     }
 }
