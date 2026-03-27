@@ -93,3 +93,33 @@ class CenaEspacoUrbano3 extends BaseMapa {
     }
 }
 
+class CenaIndustrial1 extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaIndustrial1", "QUAL REGIÃO\nAPRESENTA A\nMAIOR\nINDUSTRIALIZAÇÃO?", { min: 110, max: 115 }, "mapaIndustrial1", "assets/mapas/industrial1.png", "CenaIndustrial2");
+    }
+}
+
+class CenaIndustrial2 extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaIndustrial2", "QUAL \nCONTINENTE\nCOMEÇOU A\nREVOLUCÃO\nINDUSTRIAL?", { min: 110, max: 115 }, "mapaIndustrial2", "assets/mapas/industrial2.png", "CenaIndustrial3");
+    }
+}
+
+class CenaIndustrial3 extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaIndustrial3", "QUAL ÁREA\nREPRESENTA A\nREGIÃO COM\nMENOR PRESENÇA\nINDUSTRIAL NO\nBRASIL?", { min: 110, max: 115 }, "mapaIndustrial3", "assets/mapas/industrial3.png", "CenaIndustrial3");
+    }
+}
+
