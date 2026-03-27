@@ -63,15 +63,6 @@ class CenaGeopolitica extends BaseMapa {
     }
 }
 
-class CenaEspacoUrbano1 extends BaseMapa {
-    /**
-     * @constructor
-     * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
-     */
-    constructor() {
-        super("CenaEspacoUrbano1", "QUAL CIDADE, \nLOCALIZADA NO \nESTADO DO \nAMAZONAS,\n É A MAIOR \nMETRÓPOLE DA\n REGIÃO?", { min: 110, max: 115 }, "mapaEspacoUrbano1", "assets/mapas/mapaUrbano1.png", "SelecionarEspacoUrbano1");
-    }
-}
 
 class CenaEspacoUrbano2 extends BaseMapa {
     /**
@@ -138,7 +129,7 @@ class CenaCottonBelt extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaCottonBelt", "QUAL DAS \nREGIÕES É \nCHAMADA DE \nCOTTON BELT?", { min: 46, max: 50 }, "mapaCottonBelt", "assets/mapas/eua.png", "CenaExemplo");
+        super("CenaCottonBelt", "NOS EUA \nQUAL DAS \nREGIÕES É \nCHAMADA \nDE \nCOTTON \nBELT?", { min: 46, max: 50 }, "mapaCottonBelt", "assets/mapas/eua.png", "CenaExemplo");
     }
 }
 
@@ -161,4 +152,54 @@ class CenaAguaDoce extends BaseMapa {
 
 
 
+// MaToPiBa
+/**
+ * @class matopiba
+ * @extends BaseMapa
+ * @description Cena para a fase das Regiões, onde o jogador deve identificar a região do Brasil com maior produção de bovinos.
+ */
+class matopiba extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("matopiba", "EM QUAL REGIÃO \nBRASILEIRA OCORRE A \nMAIOR EXPANSÃO \nRECENTE DA \nFRONTEIRA AGRÍCOLA \nNO MATOPIBA?", { min: 46, max: 50 }, "mapaMatopiba", "assets/mapas/industrial3.png", "CenaExemplo");
+    }
+}
 
+
+
+// zonatropical
+/**
+ * @class CenaZonaTropical
+ * @extends BaseMapa
+ * @description Cena para a fase das Regiões, onde o jogador deve identificar a região do Brasil com maior produção de bovinos.
+ */
+class CenaZonaTropical extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaZonaTropical", "QUAL \nÉ \nA ZONA \nTROPICAL?", { min: 46, max: 50 }, "mapaZonaTropical", "assets/mapas/zonatropical.png", "CenaExemplo");
+    }
+}
+
+
+
+// macrocefalia
+/**
+ * @class CenaMacrocefalia
+ * @extends BaseMapa
+ * @description Cena para a fase das Regiões, onde o jogador deve identificar a região do Brasil com maior produção de bovinos.
+ */
+class CenaMacrocefalia extends BaseMapa {
+    /**
+     * @constructor
+     * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
+     */
+    constructor() {
+        super("CenaMacrocefalia", "EM QUAL REGIÃO É \nMAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: 46, max: 50 }, "mapaMacrocefalia", "assets/mapas/industrial3.png", "CenaExemplo");
+    }
+}
