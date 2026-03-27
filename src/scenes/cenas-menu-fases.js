@@ -69,7 +69,7 @@ class MenuIndustria extends BaseMenuFases {
      * @description Inicializa o menu de Indústria com cenas em desenvolvimento.
      */
     constructor() {
-        super("menuIndustria", "INDÚSTRIA", "DesconcentracaoIndustrial", "TerceiraREvolucaoIndustrial", "IndustriaBase",)
+        super("menuIndustria", "INDÚSTRIA", "DesconcentracaoIndustrial", "TerceiraREvolucaoIndustrial", "SelecionarIndustria2",)
     }
 }
 
