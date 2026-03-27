@@ -173,6 +173,8 @@ class SelecionarGeoFisica3 extends BaseSelecionar {
     }
 }
 
+// AGRO
+
 class SelecionarAgrario1 extends BaseSelecionar {
     constructor() {
         super(
@@ -242,6 +244,57 @@ class SelecionarAgrario3 extends BaseSelecionar {
                 [33, 241]   // Uva (Sul - bolinha no amarelo)
             ],
             "MenuAgricultura" 
+        );
+    }
+}
+
+// INDÚSTRIA
+
+class SelecionarIndustria1 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarIndustria1",
+            "ASSOCIE AS INDÚSTRIAS ÀS\nREGIÕES:",
+            [
+                "AUTOMOBILÍSTICA",      // Ponto no Sudeste (Amarelo)
+                "TÊXTIL",    // Ponto no Nordeste (Preto)
+                "AGROINDÚSTRIA",          // Ponto no  Centro-Oeste 
+                "CALÇADISTA"  // Ponto no SUL
+            ],
+            "mapa-industrias",
+            "assets/mapas/mapa-brasil-regioes-politicas.png",
+            [[450, 100], [450, 100], [450, 100], [450, 100]],
+            [
+                [140, 130],  
+                [221, -116],   
+                [-29, 21],  
+                [24, 249]    
+            ],
+        );
+    }
+}
+
+class SelecionarIndustria2 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarIndustria2",
+            "ASSOCIE O PERFIL INDUSTRIAL\nÀ SUA RESPECTIVA REGIÃO",
+            [
+                "CONCENTRAÇÃO E TECNOLOGIA", // Sudeste 
+                "AGROINDÚSTRIA E EXPORTAÇÃO", // Centro-Oeste
+                "PÓLO MOVELEIRO E TÊXTIL",    // Sul
+                "ZONA DE INCENTIVOS"   // Norte (Manaus)
+            ],
+            "mapa-industria-regioes",
+            "assets/mapas/mapa-brasil-regioes-politicas.png",
+            [[450, 100], [450, 100], [450, 100], [450, 100]],
+            [
+                [140, 130],  // Sudeste: Onde a indústria é mais diversa e tecnológica.
+                [-29, 21],   // Centro-Oeste: Foco no processamento de grãos (soja/milho).
+                [24, 249],  // Sul: Forte em calçados, móveis e tecidos.
+                [-120, -150] // Norte: Zona Franca de Manaus (eletrônicos).
+            ],
+            "ProximaFase" 
         );
     }
 }
