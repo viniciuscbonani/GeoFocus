@@ -219,3 +219,5 @@ class BaseMapa extends Phaser.Scene {
     }
 
 }
+
+

@@ -68,7 +68,8 @@ class SelecionarEspacoUrbano1 extends BaseSelecionar {
             "mapa-brasil",
             "assets/mapas/mapa-brasil-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
-            [[101, 175], [330, -135], [259, -31], [177, 135]]
+            [[101, 175], [330, -135], [259, -31], [177, 135]],
+            "ResultadoEspacoUrbano"
         )
     }
 }
@@ -86,7 +87,8 @@ class SelecionarEspacoUrbano2 extends BaseSelecionar {
             "mapa-brasil",
             "assets/mapas/mapa-brasil-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
-            [[101, 175], [107, -2], [176, 71], [33, 309]]
+            [[101, 175], [107, -2], [176, 71], [33, 309]],
+            "ResultadoEspacoUrbano"
         )
     }
 }
@@ -104,7 +106,8 @@ class SelecionarEspacoUrbano3 extends BaseSelecionar {
             "mapa-brasil",
             "assets/mapas/mapa-brasil-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
-            [[101, 175], [107, -2], [259, -203], [177, 135]]
+            [[101, 175], [107, -2], [259, -203], [177, 135]],
+            "ResultadoEspacoUrbano"
         )
     }
 }
@@ -270,6 +273,7 @@ class SelecionarIndustria1 extends BaseSelecionar {
                 [-29, 21],  
                 [24, 249]    
             ],
+            "ResultadoIndustria"
         );
     }
 }
@@ -294,7 +298,7 @@ class SelecionarIndustria2 extends BaseSelecionar {
                 [24, 249],  // Sul: Forte em calçados, móveis e tecidos.
                 [-120, -150] // Norte: Zona Franca de Manaus (eletrônicos).
             ],
-            "ProximaFase" 
+            "ResultadoIndustria" 
         );
     }
 }
