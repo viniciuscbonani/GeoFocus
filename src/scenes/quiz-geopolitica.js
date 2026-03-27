@@ -30,7 +30,7 @@ class GuerraFria extends BaseQuiz {
                 [650,180],
                 [800,180],
             ],
-            "SedesInternacionais"
+            "CenaEspacoUrbano3"
         );
     }
 }
