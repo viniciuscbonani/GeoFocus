@@ -298,3 +298,80 @@ class SelecionarIndustria2 extends BaseSelecionar {
         );
     }
 }
+
+// Meio Ambiente
+
+class SelecionarMeioAmbiente1 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarMeioAmbiente1", // Chave única da cena
+            "ASSOCIE CADA TIPO DE CLIMA AO\nFENÔMENO AMBIENTAL PREDOMINANTE", // Pergunta
+            [
+                "CHUVAS INTENSAS",      // Corresponde ao Clima Equatorial (Rosa/Norte)
+                "SECAS PROLONGADAS",    // Corresponde ao Semiárido (Verde claro/Nordeste)
+                "FRENTES FRIAS",        // Corresponde ao Subtropical (Roxo/Sul)
+                "ESTAÇÃO SECA E CHUVOSA" // Corresponde ao Tropical (Azul/Centro)
+            ],
+            "mapa-climas-impactos", // Chave da imagem
+            "assets/mapas/mapa-brasil-zonas-climaticas.png", // Usamos o mesmo mapa de climas
+            [[500, 100], [500, 100], [500, 100], [500, 100]], // Aumentei a largura para os textos longos
+            [
+                [-120, -100], // Chuvas Intensas (Bolinha na Amazônia - Rosa)
+                [222, -111],   // Secas Prolongadas (Bolinha no Semiárido - Verde Claro)
+                [30, 248],   // Frentes Frias (Bolinha no Sul - Roxo)
+                [147, 109]    // Estação Seca/Chuvosa (Bolinha no Cerrado - Azul)
+            ],
+            "ProximaFase" // Chave da próxima cena (ex: Tela Final)
+        );
+    }
+}
+
+class SelecionarMeioAmbiente2 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarMeioAmbiente2",
+            "ASSOCIE O PERFIL INDUSTRIAL\nÀ SUA RESPECTIVA REGIÃO",
+            [
+                "ROMPIMENTO DE BARRAGEM", // Sudeste 
+                "QUEIMADAS INTENSAS", // Centro-Oeste
+                "INUNDAÇÕES SEVERAS",    // Sul
+                "MANCHAS DE ÓLEO"   // Nordeste
+            ],
+            "mapa-industria-regioes",
+            "assets/mapas/mapa-brasil-regioes-politicas.png",
+            [[450, 100], [450, 100], [450, 100], [450, 100]],
+            [
+                [144, 66],  
+                [-29, 21],   
+                [24, 249],  
+                [221, -116] 
+            ],
+            "ProximaFase" 
+        );
+    }
+}
+
+class SelecionarMeioAmbiente3 extends BaseSelecionar {
+    constructor() {
+        super(
+            "SelecionarMeioAmbiente3",
+            "ASSOCIE O BIOMA AO SEU\nMAIOR DESAFIO AMBIENTAL",
+            [
+                "AVANÇO DA SOJA",    // Centro-Oeste (Cerrado)
+                "GARIMPO ILEGAL",    // Norte (Amazônia)
+                "EXPANSÃO URBANA",   // Litoral/Sudeste (Mata Atlântica)
+                "DESERTIFICAÇÃO"     // Nordeste (Caatinga)
+            ],
+            "mapa-brasil-simples",
+            "assets/mapas/mapa-brasil-regioes-politicas.png",
+            [[450, 100], [450, 100], [450, 100], [450, 100]],
+            [
+                [-29, 21],   // Soja: Mato Grosso / Goiás
+                [-120, -150], // Garimpo: Roraima / Pará
+                [140, 130],  // Urbana: Rio de Janeiro / São Paulo
+                [221, -116]   // Desertificação: Interior do Ceará / Bahia
+            ],
+            "ProximaFase"
+        );
+    }
+}
