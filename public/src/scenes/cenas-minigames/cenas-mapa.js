@@ -80,7 +80,7 @@ class CenaEspacoUrbano3 extends BaseMapa {
      * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaEspacoUrbano3", "EM QUAL REGIÃO \nDO MAPA SE\nCONCENTRA A \nMAIOR DENSIDADE \nDEMOGRÁFICA?", { min: 110, max: 115 }, "mapaEspacoUrbano3", "assets/mapas/mapaUrbano3OK.png", "SelecionarEspacoUrbano3");
+        super("CenaEspacoUrbano3", "EM QUAL REGIÃO \nDO MAPA SE\nCONCENTRA A \nMAIOR DENSIDADE \nDEMOGRÁFICA?", { min: 0, max: 2 }, "mapaEspacoUrbano3", "assets/mapas/mapaUrbano3OK.png", "SelecionarEspacoUrbano3");
     }
 }
 
@@ -129,7 +129,7 @@ class CenaCottonBelt extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaCottonBelt", "NOS EUA \nQUAL DAS \nREGIÕES É \nCHAMADA \nDE \nCOTTON \nBELT?", { min: 46, max: 50 }, "mapaCottonBelt", "assets/mapas/eua.png", "SelecionarAgrario2");
+        super("CenaCottonBelt", "NOS EUA \nQUAL DAS \nREGIÕES É \nCHAMADA \nDE \nCOTTON \nBELT?", { min: 23, max: 27 }, "mapaCottonBelt", "assets/mapas/eua.png", "SelecionarAgrario2");
     }
 }
 
@@ -164,7 +164,7 @@ class matopiba extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("matopiba", "EM QUAL REGIÃO \nBRASILEIRA OCORRE A \nMAIOR EXPANSÃO \nRECENTE DA \nFRONTEIRA AGRÍCOLA \nNO MATOPIBA?", { min: 46, max: 50 }, "mapaMatopiba", "assets/mapas/industrial3OK.png", "SelecionarAgrario3");
+        super("matopiba", "EM QUAL REGIÃO \nBRASILEIRA OCORRE A \nMAIOR EXPANSÃO \nRECENTE DA \nFRONTEIRA AGRÍCOLA \nNO MATOPIBA?", { min: 42, max: 46 }, "mapaMatopiba", "assets/mapas/industrial3OK.png", "SelecionarAgrario3");
     }
 }
 
@@ -200,7 +200,7 @@ class CenaMacrocefalia extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaMacrocefalia", "EM QUAL REGIÃO É \nMAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: 46, max: 50 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano3");
+        super("CenaMacrocefalia", "EM QUAL REGIÃO É \nMAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: 0, max: 2 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano3");
     }
 }
 
@@ -216,7 +216,7 @@ class CenaPreSal extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaPreSal", "QUAL REGIÃO POSSUI A \nMAIOR INFUÊNCIA NA \nGEOPOLÍTICA DO \nPETRÓLEO BRASILEIRO \n DEVIDO A EXPLORAÇÃO \n NO PRÉ-SAL?", { min: 46, max: 50 }, "mapaPreSal", "assets/mapas/industrial3OK.png", "SelecionarGeoPolitica2");
+        super("CenaPreSal", "QUAL REGIÃO POSSUI A \nMAIOR INFUÊNCIA NA \nGEOPOLÍTICA DO \nPETRÓLEO BRASILEIRO \n DEVIDO A EXPLORAÇÃO \n NO PRÉ-SAL?", { min: 46, max: 50 }, "mapaPreSal", "assets/mapas/industrial3OK.png", "SelecionarGeopolitica2");
     }
 }
 
@@ -226,7 +226,7 @@ class CenaGeoPolitica3 extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaGeoPolitica3", "QUAL\n REGIÃO\n É \n HISTORICAMENTE \nCONHECIDA \nCOMO O \n 'VELHO MUNDO??", { min: 46, max: 50 }, "mapaPreSal", "assets/mapas/industrial2oK.png", "SelecionarGeoPolitica3");
+        super("CenaGeoPolitica3", "QUAL\n REGIÃO\n É \n HISTORICAMENTE \nCONHECIDA \nCOMO O \n 'VELHO MUNDO??", { min: 1, max: 5 }, "mapaPreSal", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica3");
     }
 }
 
