@@ -43,7 +43,7 @@ class CenaRegioes extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaRegioes", "EM QUAL \nREGIÃO DO \nBRASIL SE \nCONCENTRA A \nMAIOR \nPRODUÇÃO DE\n BOVINOS DO \nPAÍS?", { min: 46, max: 50 }, "mapaRegioes", "assets/mapas/br-regioes.png", "CenaExemplo");
+        super("CenaRegioes", "EM QUAL \nREGIÃO DO \nBRASIL SE \nCONCENTRA A \nMAIOR \nPRODUÇÃO DE\n BOVINOS DO \nPAÍS?", { min: 46, max: 50 }, "mapaRegioes", "assets/mapas/industrial3.png", "CenaExemplo");
     }
 }
 
