@@ -355,7 +355,7 @@ class SelecionarMeioAmbiente2 extends BaseSelecionar {
                 [24, 249],  
                 [221, -116] 
             ],
-            "QuizMeioAmbiente4" 
+            "ResultadoMeioAmbiente" 
         );
     }
 }
@@ -380,7 +380,7 @@ class SelecionarMeioAmbiente3 extends BaseSelecionar {
                 [140, 130],  // Urbana: Rio de Janeiro / São Paulo
                 [221, -116]   // Desertificação: Interior do Ceará / Bahia
             ],
-            "QuizMeioAmbiente5"
+            "ResultadoMeioAmbiente"
         );
     }
 }
