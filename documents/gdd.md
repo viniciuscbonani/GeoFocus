@@ -1,4 +1,4 @@
-<img src="../assets/logointeli.png">
+<img src="assets/assets1/logointeli.png">
 
 
 
