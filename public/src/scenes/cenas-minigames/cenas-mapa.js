@@ -200,7 +200,7 @@ class CenaMacrocefalia extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaMacrocefalia", "EM QUAL REGIÃO É \nMAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: -1, max: 2 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano3");
+        super("CenaMacrocefalia", "EM QUAL REGIÃO É \nMAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: -1, max: 2 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano1");
     }
 }
 
