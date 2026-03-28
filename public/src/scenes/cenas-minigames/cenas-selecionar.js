@@ -19,7 +19,7 @@ class SelecionarGeopolitica1 extends BaseSelecionar {
 }
 
 class SelecionarGeopolitica2 extends BaseSelecionar {
-    constructor(chaveCena, perguntaTexto, opcoesTexto, chaveMapa, caminhoArquivo, tamanhos, pontosPos, proximaFase) {
+    constructor(chaveCena, perguntaTexto, opcoesTexto, chaveMapa, caminhoArquivo, tamanhos, pontosPos, proximaFase,) {
         super("SelecionarGeopolitica2",
             "ASSOCIE PAÍES AOS BRICS",
             [
@@ -32,8 +32,8 @@ class SelecionarGeopolitica2 extends BaseSelecionar {
             "mapa-mundi-verde",
             "assets/mapas/mapa-mundi-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
-            [[-235, 87], [188, -195], [24, 140], [218, -50], [326, -85]]),
-            "ResultadoGeoPolitica"
+            [[-235, 87], [188, -195], [24, 140], [218, -50], [326, -85]],
+            "ResultadoGeoPolitica")
     }
 }
 
@@ -50,8 +50,8 @@ class SelecionarGeopolitica3 extends BaseSelecionar {
             "mapa-mundi-verde1",
             "assets/mapas/mapa-mundi-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
-            [[-450, -124], [339, -64], [218, -50], [408, -116]]),
-            "ResultadoGeoPolitica"
+            [[-450, -124], [339, -64], [218, -50], [408, -116]],
+            "ResultadoGeoPolitica")
     }
 }
 
@@ -131,7 +131,7 @@ class SelecionarGeoFisica1 extends BaseSelecionar {
             "assets/mapas/mapa-america-sul2.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
             [[-90, -218], [228, 109], [-66, 236], [-21, -16], [215, -295]],
-            "ResultadoGeoFisica"
+            "ResultadoGeofisica"
         )
     }
 }
@@ -143,7 +143,7 @@ class SelecionarGeoFisica2 extends BaseSelecionar {
             [
                 "CAATINGA",
                 "CERRADO",
-                "MATA ATLÂNTICA",
+                "MATA ATLANTICA",
                 "PANTANAL",
                 "PAMPA",
             ],
@@ -151,7 +151,7 @@ class SelecionarGeoFisica2 extends BaseSelecionar {
             "assets/mapas/mapa-brasil-biomas2.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
             [[294, -130], [148, 0], [233, 151], [-39, 84], [28, 345]],
-            "ResultadoGeoFisica"
+            "ResultadoGeofisica"
         )
     }
 }
@@ -175,7 +175,7 @@ class SelecionarGeoFisica3 extends BaseSelecionar {
                 [50, 0],
                 [222, -111],
                 [30, 241],
-                "ResultadoGeoFisica"
+                "ResultadoGeofisica"
             ],
         );
     }
