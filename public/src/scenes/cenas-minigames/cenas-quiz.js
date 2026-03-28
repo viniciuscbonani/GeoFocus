@@ -686,7 +686,7 @@ class producaoEmMassa extends BaseQuiz {
         super(
             "producaoEmMassa",
 
-            "Modelo industrial caracterizado pela \nprodução em massa e \nutilização de esteiras rolantes:",
+            "MODELO INDUSTRIAL CARACTERIZADO \nPELA PRODUÇÃO EM MASSA E \nUTILIZAÇÃO DE ESTEIRAS ROLANTES:",
 
             [
                 "MANUFATURA",
@@ -695,7 +695,7 @@ class producaoEmMassa extends BaseQuiz {
                 "TAYLORISMO"
             ],
 
-            3,
+            2,
 
             [
                 [700,200],
@@ -718,13 +718,13 @@ class QuizIndustria4 extends BaseQuiz {
         super(
             "QuizIndustria4",
 
-            "Fábricas de roupas, \ncalçados e alimentos são\n exemplos de indústrias de:",
+            "FÁBRICAS DE ROUPAS, \nCALÇADOS E ALIMENTOS SÃO\n EXEMPLOS DE INDÚSTRIAS DE:",
 
             [
-                "Bens de Consumo",
-                "Bens de Produção",
-                "Bens de Capital",
-                "Bens de Base"
+                "BENS DE CONSUMO",
+                "BENS DE PRODUÇÃO",
+                "BENS DE CAPITAL",
+                "BENS DE BASE"
             ],
 
             0,
