@@ -93,7 +93,14 @@ Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
-*Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
+<img src="assets/assets1/CanvasPropostadeValor.png">
+
+O Canvas de Proposta de Valor apresentado revela uma sinergia estratégica entre as necessidades de um estudante do 1º ano do Ensino Médio e uma solução tecnológica de acessibilidade. No lado direito, o perfil do cliente evidencia que a tarefa de compreender o conteúdo de Geografia (tarefa 1) e realizar atividades digitais com eye tracker (tarefa 2) é frequentemente dificultada pela ausência de foco (tarefa 3). O projeto responde a essa realidade através do Jogo digital (produto 1) e dos quizzes com mapas (produto 3), que transformam o estudo passivo em interação ativa, enquanto a interface amigável (produto 2) serve como o suporte técnico necessário para que o aluno consiga, de fato, executar suas tarefas escolares via rastreio ocular.
+Para mitigar as barreiras sensoriais, o produto atua como um potente aliviador de dores. O destaque em textos e imagens por contraste e tamanho (aliviador 1) ataca diretamente o excesso de esforço para focar em detalhes pequenos (dor 1). Simultaneamente, a redução da carga cognitiva e do número de elementos em tela (aliviador 3) combate a fadiga rápida gerada por telas confusas (dor 3), garantindo que a energia do aluno seja gasta no aprendizado, e não na decifração da interface. Um ponto crucial é a união da acessibilidade com conteúdos desafiadores (aliviador 2), que elimina a frustração de encontrar apenas materiais simplórios (dor 2), validando a capacidade intelectual do estudante.
+No que diz respeito à geração de valor positivo, os criadores de ganho espelham os desejos mais profundos do usuário. A jogabilidade totalmente pensada para eye tracker (criador de ganho 1) entrega a sensação de independência (ganho 1) que o aluno busca ao realizar exercícios sem auxílio constante de terceiros. O aprendizado alinhado ao conteúdo de sala de aula (criador de ganho 2) permite que o estudante atinja a profundidade técnica e acadêmica (ganho 2) necessária para sua formação, enquanto a estrutura de fases e progressão (criador de ganho 3) garante a diversão e entretenimento (ganho 3), tornando o processo educativo recompensador.
+Resumindo, o Canvas demonstra um ajuste preciso onde as funcionalidades do software não são aleatórias, cada elemento do quadrado foi desenhado para "curar" uma dor ou "potencializar" um ganho específico do círculo, resultando em uma ferramenta pedagógica que é, ao mesmo tempo, inclusiva e motivadora.
+
+
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
@@ -107,6 +114,8 @@ O nosso jogo age como uma solução para o problema que queremos resolver, pois 
 
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
+
+<img src="assets/assets1/matriz-de-risco.png">
 
 A Matriz de Riscos do projeto GeoFocus foi estruturada com o objetivo de identificar, analisar e tratar riscos críticos associados ao desenvolvimento do jogo, considerando dimensões tecnológicas, de usabilidade, pedagógicas, de engajamento e de relacionamento com stakeholders. Cada risco foi avaliado com base em sua probabilidade de ocorrência e impacto no projeto, permitindo sua classificação em níveis de criticidade e a definição de planos de resposta alinhados a uma abordagem iterativa de desenvolvimento, baseada em TAPI (Testar, Avaliar, Prototipar e Iterar).
 No âmbito tecnológico, um dos principais riscos identificados é a falha na integração com o eyetracker. Esse risco se refere à baixa precisão na detecção do olhar ou à inconsistência na seleção dos elementos da interface. Apresenta probabilidade média e impacto alto, sendo classificado como risco crítico. Como plano de resposta, são realizados testes contínuos com usuários, ajustes no tempo de permanência do olhar (dwell time), ampliação das áreas interativas e desenvolvimento de protótipos progressivos para validação da interação.
