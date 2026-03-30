@@ -1089,10 +1089,10 @@ Outro ponto positivo importante refere-se à qualidade do design geral do sistem
 Além disso, a estrutura das telas e o fluxo de interação demonstraram coerência, permitindo que as mecânicas propostas, como seleção de alternativas, navegação entre menus e interação com mapas, fossem executadas de maneira consistente. O sistema também apresentou respostas claras após as ações do usuário, reforçando a sensação de controle e compreensão da interface, elementos fundamentais para a experiência em jogos educacionais.
 No entanto, os testes também evidenciaram pontos que necessitam de ajustes para aprimoramento da usabilidade. O principal deles está relacionado ao botão de “voltar”, que apresentou inconsistências durante a interação. Em alguns momentos, sua área de ativação não se mostrou suficientemente clara ou destacada. Esse comportamento indica a necessidade de revisão do design desse elemento, especialmente no que se refere ao seu tamanho, posicionamento e destaque visual, para garantir maior alinhamento com os demais componentes interativos do sistema.
 
-<img src="../assets/teste-et1.jpg">
-<img src="../assets/teste-et2.jpg">
-<img src="../assets/teste-et3.jpg">
-<img src="../assets/teste-et4.jpg">
+<img src="assets/assets1/teste-et1.jpg">
+<img src="assets/assets1/teste-et2.jpg">
+<img src="assets/assets1/teste-et3.jpg">
+<img src="assets/assets1/teste-et4.jpg">
 
 
 
