@@ -53,7 +53,7 @@ class CidadeGlobal extends BaseQuiz {
             "CIDADE GLOBAL É AQUELA \nCOM:",
 
             [
-                "FORTE INFLUÊNCIA ECONÕMICA \nINTERNACIONAL",
+                "FORTE INFLUÊNCIA ECONOMICA \nINTERNACIONAL",
                 "ECONOMIA \nRURAL",
                 "ISOLAMENTO \nCOMERCIAL",
                 "BAIXA \nPOPULAÇÃO",
