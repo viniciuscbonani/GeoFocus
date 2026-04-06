@@ -5,14 +5,42 @@ class BaseResultados extends Phaser.Scene {
     }
 
     init(data) {
+        // 1. Recebendo as estrelas (padrão é 0 se não for passado)
         if (data && data.estrelasAcumuladas !== undefined) {
             this.estrelasAcumuladas = data.estrelasAcumuladas;
         } else {
             this.estrelasAcumuladas = 0; 
         }
 
-        this.chaveFaseInicial = (data && data.chaveFaseInicial) ? data.chaveFaseInicial : "MATÉRIA";
-        this.proximaFase = "MenuMaterias1";
+        // 2. Recebendo o nome da fase para exibir no texto
+        this.chaveFaseInicial = (data && data.chaveFaseInicial) ? data.chaveFaseInicial : "Fase Concluída";
+        
+        // 3. MAPEAMENTO DE MATÉRIAS PARA OS MENUS
+        const menusDasMaterias = {
+            "Geopolitica": "MenuGeopolitica"    ,
+            "EspacoUrbano": "MenuEspacoUrbano",
+            "Geofisica": "MenuGeoFisica",   
+            "Agricultura": "MenuAgricultura",
+            "Industria": "MenuIndustria",
+            "MeioAmbiente": "MenuMeioAmbiente"
+        };
+
+        // 4. LÓGICA DE DIRECIONAMENTO
+        // Captura a matéria passada pela fase anterior
+        let materiaJogada = (data && data.materia) ? data.materia : null;
+
+        // Verifica se a matéria existe no nosso dicionário. Se sim, define a próxima cena.
+        if (materiaJogada && menusDasMaterias[materiaJogada]) {
+            this.proximaFase = menusDasMaterias[materiaJogada];
+        } 
+        // Permite também passar o nome da cena direto, caso precise de uma exceção
+        else if (data && data.cenaMenuMateria) {
+            this.proximaFase = data.cenaMenuMateria;
+        } 
+        // Fallback de segurança caso nada seja passado (evita que o jogo trave)
+        else {
+            this.proximaFase = "MenuGeopolitica"; 
+        }
     }
 
     preload(){
@@ -42,6 +70,7 @@ class BaseResultados extends Phaser.Scene {
             .setInteractive()
             .setScale(0.8)
             .on('pointerdown', () => {
+                // Ao clicar, o jogo carrega a cena do menu da matéria respectiva
                 this.scene.start(this.proximaFase);
             });
     }
@@ -72,16 +101,14 @@ class BaseResultados extends Phaser.Scene {
             .setDisplaySize(size3, size3)
             .setAlpha(0); 
 
-
-        // --- ANIMAÇÕES (DELAYS ZERADOS PARA BATER COM O CRONÔMETRO) ---
-
+        // --- ANIMAÇÕES ---
         this.tweens.add({
             targets: estrela1,
-            x: { value: posicoesFinaisX[0], ease: 'Linear' },     // MU (X Constante)
-            y: { value: posicaoFinalY, ease: 'Quad.easeOut' },    // MUV (Y Freando)
+            x: { value: posicoesFinaisX[0], ease: 'Linear' },     
+            y: { value: posicaoFinalY, ease: 'Quad.easeOut' },    
             alpha: { value: 1, ease: 'Linear' },
             duration: 3000,
-            delay: 0 // Removido para sincronizar perfeitamente
+            delay: 0 
         });
 
         this.tweens.add({
@@ -94,24 +121,23 @@ class BaseResultados extends Phaser.Scene {
 
         this.tweens.add({
             targets: estrela3,
-            x: { value: posicoesFinaisX[2], ease: 'Linear' },     // MU (X Constante)
-            y: { value: posicaoFinalY, ease: 'Quad.easeOut' },    // MUV (Y Freando)
+            x: { value: posicoesFinaisX[2], ease: 'Linear' },     
+            y: { value: posicaoFinalY, ease: 'Quad.easeOut' },    
             alpha: { value: 1, ease: 'Linear' },
             duration: 3000,                                         
             delay: 0 
         });
 
-        // --- CRONÔMETRO DE POSIÇÕES (AJUSTADO PARA 3 SEGUNDOS) ---
+        // --- CRONÔMETRO DE POSIÇÕES ---
         let contadorSegundos = 0;
 
         this.time.addEvent({
             delay: 1000, 
-            repeat: 2,   // Agora repete apenas nos segundos 1, 2 e 3
+            repeat: 2,   
             callback: () => {
                 contadorSegundos++;
                 console.log(`--- Tempo de Animação: ${contadorSegundos} segundo(s) ---`);
                 
-                // Arredondando para ter números cravados no log
                 let x1 = Math.round(estrela1.x);
                 let y1 = Math.round(estrela1.y);
                 
