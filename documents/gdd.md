@@ -38,7 +38,7 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 4)
+# 1. Introdução (sprints 1 a 4) {#c1}
 
 ## 1.1. Plano Estratégico do Projeto
 
@@ -207,7 +207,7 @@ O público-alvo do jogo foi estabelecido com base na proposta do projeto, que fo
 
 Nós implementamos múltiplos elementos do jogo considerando a adaptação de interfaces de usuário comuns para o nosso público-alvo. A nossa decisão de fazer os textos e botões do jogo de tamanho grande, e uma paleta de cores com alto contraste visual não foi por acaso - elas ajudam o usuário conseguir identificar e compreender de forma facilitada o que aparece na sua tela ao olhar para ela, diferente do caso com telas “visualmente poluídas”, que geram a fadiga e dificuldade ao enxergar. O nosso aplicativo possuirá matérias escolares do primeiro ano do ensino médio sobre geografia.
 
-# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
+# 2. Visão Geral do Jogo (sprint 2) {#c2}
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
@@ -240,7 +240,7 @@ Para a nossa “fase do mapa”, utilizamos como referência o *seterra.com* - u
 
 *Ex. cada partida dura até 15 minutos*
 
-# <a name="c3"></a>3. Game Design (sprints 2 e 3)
+# 3. Game Design (sprints 2 e 3) {#c3}
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
@@ -542,7 +542,7 @@ Segue abaixo a captura de tela do console do navegador validando as constantes (
 
 
 
-# <a name="c4"></a>4. Desenvolvimento do Jogo
+# 4. Desenvolvimento do Jogo {#c4}
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
@@ -1101,7 +1101,7 @@ No entanto, os testes também evidenciaram pontos que necessitam de ajustes para
 
 *Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
 
-# <a name="c5"></a>5. Testes
+# 5. Testes {#c5}
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
 
@@ -1143,7 +1143,7 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 *Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
 
-# <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
+# 6. Conclusões e trabalhos futuros (sprint 5) {#c6}
 
 *Escreva de que formas a solução do jogo atingiu os objetivos descritos na seção 1 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
 
@@ -1151,7 +1151,7 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 *Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
 
-# <a name="c7"></a>7. Referências (sprint 5)
+# 7. Referências (sprint 5) {#c7}
 **Referências seção 1.1.1.1:**
 
 "The Five Forces:" https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
@@ -1178,6 +1178,6 @@ Human-Computer Interaction (campo teórico geral que sustenta métricas como tem
 
 
 
-# <a name="c8"></a>Anexos
+# Anexos {#c8}
 
 *Inclua aqui quaisquer complementos para seu projeto, como diagramas, imagens, tabelas etc. Organize em sub-tópicos utilizando headings menores (use ## ou ### para isso)*
