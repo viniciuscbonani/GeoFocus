@@ -9,7 +9,7 @@ class ResultadoGeofisica extends BaseResultados {
 
         // 2. Define o texto e o destino do botão APENAS para Geofísica
         this.chaveFaseInicial = "GEOFÍSICA!";
-        this.proximaFase = "menuGeofisica";
+        this.proximaFase = "menuGeoFisica";
     }
 }
 
