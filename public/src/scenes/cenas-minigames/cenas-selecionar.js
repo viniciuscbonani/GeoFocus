@@ -21,7 +21,7 @@ class SelecionarGeopolitica1 extends BaseSelecionar {
 class SelecionarGeopolitica2 extends BaseSelecionar {
     constructor(chaveCena, perguntaTexto, opcoesTexto, chaveMapa, caminhoArquivo, tamanhos, pontosPos, proximaFase,) {
         super("SelecionarGeopolitica2",
-            "ASSOCIE PAÍES AOS BRICS",
+            "ASSOCIE PAÍSES AOS BRICS",
             [
                 "BRASIL",
                 "RÚSSIA",
