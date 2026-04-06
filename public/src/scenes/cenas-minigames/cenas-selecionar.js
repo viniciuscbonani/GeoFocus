@@ -175,8 +175,8 @@ class SelecionarGeoFisica3 extends BaseSelecionar {
                 [50, 0],
                 [222, -111],
                 [30, 241],
-                "ResultadoGeofisica"
             ],
+            "ResultadoGeofisica"
         );
     }
 }
