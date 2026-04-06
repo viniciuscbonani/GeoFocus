@@ -18,6 +18,8 @@ class BaseMapa extends Phaser.Scene {
     }
 
     init(data) {
+        // Garante que a lupa comece desativada toda vez que a cena for iniciada
+        lupaMapaAtiva = false; 
         this.estrelasAcumuladas = data.estrelasAcumuladas || 0;
         this.chaveFaseInicial = data.chaveFaseInicial || "QuizGeoFisica1";
     }
@@ -51,6 +53,7 @@ class BaseMapa extends Phaser.Scene {
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         }).setOrigin(0, 0.5).setInteractive(); 
 
+        // O texto já podia ser clicado, a funcionalidade é mantida
         this.lerTexto(this.perguntaTexto);
         this.texto.on('pointerdown', () => {
             this.lerTexto(this.perguntaTexto);
@@ -90,7 +93,8 @@ class BaseMapa extends Phaser.Scene {
         });
 
         this.mapa.on("pointerdown", (pointer) => {
-            if (lupaMapaAtiva) return;
+            // Removido 'if (lupaMapaAtiva) return;'
+            // Agora o mapa pode ser clicado e avaliado mesmo com a lupa ligada
             if (!this.mapa.enable) return; 
 
             const xLocal = pointer.x - this.mapa.x + (this.mapa.width * this.mapa.originX);
@@ -108,6 +112,7 @@ class BaseMapa extends Phaser.Scene {
                  localStorage.setItem(this.chaveFaseInicial, novoTotal);
 
                  this.time.delayedCall(1500, () => {
+                     lupaMapaAtiva = false; // Desliga a lupa automaticamente ao passar de fase
                      this.scene.start(this.proximaFase, {
                          estrelasAcumuladas: novoTotal,
                          chaveFaseInicial: this.chaveFaseInicial
@@ -123,9 +128,9 @@ class BaseMapa extends Phaser.Scene {
         });
 
         this.btVoltar.on('pointerdown', () => {
-            if (!lupaMapaAtiva) {
-                this.scene.start('MenuMaterias1');
-            }
+            // Removido o bloqueio 'if (!lupaMapaAtiva)'. Botão sempre funcional!
+            lupaMapaAtiva = false; // Desliga a lupa ao sair para não bugar o menu
+            this.scene.start('MenuMaterias1');
         });
     }
 

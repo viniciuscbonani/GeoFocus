@@ -22,6 +22,8 @@ class BaseSelecionar extends Phaser.Scene {
         this.idSelecionado = null;
         this.acertosAtuais = 0;
         this.errouNestaFase = false; // Controla se perdeu a estrela da fase de arrastar
+        
+        // Garante que a lupa comece desativada
         lupaSelecionarAtiva = false;
 
         this.estrelasAcumuladas = (data && data.estrelasAcumuladas !== undefined) ? data.estrelasAcumuladas : 0;
@@ -112,10 +114,10 @@ class BaseSelecionar extends Phaser.Scene {
 
         this.btVoltar = this.add.image(180, 180, 'btvoltar').setScale(0.3).setInteractive();
         this.btVoltar.on('pointerdown', () => {
-            if (!lupaSelecionarAtiva) {
-                speechSynthesis.cancel(); 
-                this.scene.start('MenuMaterias1');
-            }
+            // Removida a trava. O botão agora funciona sempre.
+            lupaSelecionarAtiva = false; // Desliga a lupa ao sair
+            speechSynthesis.cancel(); 
+            this.scene.start('MenuMaterias1');
         });
 
         this.configurarZoomLupa(this.textoPergunta, 1.0);
@@ -176,7 +178,8 @@ class BaseSelecionar extends Phaser.Scene {
     }
 
     selecionarBotao(indice) {
-        if (lupaSelecionarAtiva) return;
+        // Removido: if (lupaSelecionarAtiva) return;
+        // Botão agora pode ser selecionado com a lupa ativa
 
         this.botoesObjetos.forEach((obj) => {
             if (obj.container.input && obj.container.input.enabled) {
@@ -189,7 +192,9 @@ class BaseSelecionar extends Phaser.Scene {
     }
 
     verificarConexao(indiceBolinha) {
-        if (lupaSelecionarAtiva) return;
+        // Removido: if (lupaSelecionarAtiva) return;
+        // Bolinhas no mapa agora podem ser clicadas com a lupa ativa
+
         if (this.idSelecionado === null) return;
 
         let btnAtivo = this.botoesObjetos[this.idSelecionado];
@@ -238,6 +243,7 @@ class BaseSelecionar extends Phaser.Scene {
 
         // --- PASSA OS DADOS PARA A TELA DE RESULTADOS ---
         this.time.delayedCall(2000, () => {
+            lupaSelecionarAtiva = false; // Desliga a lupa antes de ir para a próxima fase
             this.scene.start(this.proximaFase, {
                 estrelasAcumuladas: novoTotal,
                 chaveFaseInicial: this.chaveFaseInicial
