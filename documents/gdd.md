@@ -207,7 +207,7 @@ O público-alvo do jogo foi estabelecido com base na proposta do projeto, que fo
 
 Nós implementamos múltiplos elementos do jogo considerando a adaptação de interfaces de usuário comuns para o nosso público-alvo. A nossa decisão de fazer os textos e botões do jogo de tamanho grande, e uma paleta de cores com alto contraste visual não foi por acaso - elas ajudam o usuário conseguir identificar e compreender de forma facilitada o que aparece na sua tela ao olhar para ela, diferente do caso com telas “visualmente poluídas”, que geram a fadiga e dificuldade ao enxergar. O nosso aplicativo possuirá matérias escolares do primeiro ano do ensino médio sobre geografia.
 
-# 2. Visão Geral do Jogo (sprint 2) {#c2}
+# 2. Visão Geral do Jogo (sprint 2)
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
@@ -236,11 +236,9 @@ Para a nossa “fase do mapa”, utilizamos como referência o *seterra.com* - u
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
-*Ex. O jogo pode ser concluído em 3 horas passando por todas as fases.*
+Após as sessão de playtests, foi estimado que o jogo dura em média 25 minutos. É válido ressaltar que esse tempo pode aumentar ou dominuir de acordo com o conhecimento de geografia do player e das habilidades com eye tracker que ele possui.
 
-*Ex. cada partida dura até 15 minutos*
-
-# 3. Game Design (sprints 2 e 3) {#c3}
+# 3. Game Design (sprints 2 e 3)
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
