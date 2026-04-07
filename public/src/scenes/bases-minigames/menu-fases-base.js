@@ -9,19 +9,9 @@ let lupaAtiva = false;
 
 class BaseMenuFases extends Phaser.Scene {
 
-    /**
-     * @constructor
-     * @param {string} chaveCena - A chave única da cena no Phaser.
-     * @param {string} tipoMenu - O título do menu a ser exibido.
-     * @param {string} caminhoBt1 - Chave da cena para o botão 1.
-     * @param {string} caminhoBt2 - Chave da cena para o botão 2.
-     * @param {string} caminhoBt3 - Chave da cena para o botão 3.
-     * @param {number} [nPagina] - Número da página (opcional).
-     * @description Inicializa o menu base de fases com parâmetros específicos.
-     */
     constructor(chaveCena, tipoMenu, caminhoBt1, caminhoBt2, caminhoBt3, nPagina) {
         super(chaveCena);
-        this.chaveCena = chaveCena
+        this.chaveCena = chaveCena;
         this.tipoMenu = tipoMenu;
         this.caminhoBt1 = caminhoBt1;
         this.caminhoBt2 = caminhoBt2;
@@ -29,27 +19,15 @@ class BaseMenuFases extends Phaser.Scene {
         this.nPagina = nPagina;
     }
 
-    /**
-     * @method preload
-     * @description Carrega as imagens dos botões, estrelas e lupa.
-     */
     preload() {
         this.load.image('bot1', 'assets/botoes/bot-1.png');
         this.load.image('bot2', 'assets/botoes/bot-2.png');
         this.load.image('bot3', 'assets/botoes/bot-3.png');
-        
-        // LUPA
         this.load.image('lupa', 'assets/mapas/lupa.png');
-
-        // ESTRELAS
-        this.load.image('estrela', 'assets/estrelas/estrela.png'); 
+        this.load.image('estrela', 'assets/estrelas/estrela.png');
         this.load.image('estrela-vazia', 'assets/estrelas/estrela-vazia.png');
     }
 
-    /**
-     * @method create
-     * @description Cria os elementos do menu, incluindo texto do título, botões, sistema de estrelas e lógica da lupa.
-     */
     create() {
         const largura = this.cameras.main.width;
         const altura = this.cameras.main.height;
@@ -64,13 +42,13 @@ class BaseMenuFases extends Phaser.Scene {
             fontWeight: '600',
             align: 'center',
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
-        }
+        };
 
         // --- ELEMENTOS E BOTÕES INTERATIVOS ---
         this.tituloText = this.add.text(largura / 2, altura / 10, this.tipoMenu, this.styleText)
             .setOrigin(0.5)
             .setInteractive();
-            
+
         this.btVoltar = this.add.image(largura / 10 + 10, altura / 10 + 10, 'btvoltar')
             .setScale(0.3)
             .setInteractive();
@@ -78,40 +56,51 @@ class BaseMenuFases extends Phaser.Scene {
         const posBt1X = largura / 6;
         const posBt2X = 3 * largura / 6;
         const posBt3X = 5 * largura / 6;
-        const posBtsY = altura / 2;
+        const posBtsY = altura / 1.75;
 
         this.bt1 = this.add.image(posBt1X, posBtsY, 'bot1').setScale(0.8).setInteractive();
         this.bt2 = this.add.image(posBt2X, posBtsY, 'bot2').setScale(0.8).setInteractive();
         this.bt3 = this.add.image(posBt3X, posBtsY, 'bot3').setScale(0.8).setInteractive();
 
 
+        // --- VERIFICAÇÃO DE DESBLOQUEIO ---
+        const estrelasF1 = parseInt(localStorage.getItem(this.caminhoBt1)) || 0;
+        const estrelasF2 = parseInt(localStorage.getItem(this.caminhoBt2)) || 0;
+
+        const fase2Bloqueada = estrelasF1 < 2;
+        const fase3Bloqueada = estrelasF1 < 2 || estrelasF2 < 2;
+
+        const aplicarBloqueio = (botao, posX, posY, bloqueado) => {
+            if (bloqueado) {
+                botao.setTint(0x555555);
+                // O emoji de cadeado foi removido daqui para manter apenas o escurecimento visual
+            }
+        };
+
+        aplicarBloqueio(this.bt2, posBt2X, posBtsY, fase2Bloqueada);
+        aplicarBloqueio(this.bt3, posBt3X, posBtsY, fase3Bloqueada);
+
+
         // --- SISTEMA DE ESTRELAS ---
-        // Função interna para desenhar as estrelas embaixo de cada botão
         const desenharEstrelas = (x, y, idFase) => {
-            // Busca no navegador quantas estrelas tem salva para essa fase. Se não tiver, é 0.
             const estrelasGanhas = parseInt(localStorage.getItem(idFase)) || 0;
-            
-            const espacamento = 150; // Distância horizontal entre uma estrela e outra
-            const inicioX = x - espacamento; // Ponto de partida para centralizar as 3
-            const posicaoYEstrelas = y - 200; // Distância das estrelas acima do botão
+
+            const espacamento = 150;
+            const inicioX = x - espacamento;
+            const posicaoYEstrelas = y - 200;
 
             for (let i = 0; i < 3; i++) {
-                // Se o índice da estrela for menor que as estrelas ganhas, ela é cheia. Senão, vazia.
                 let tipoEstrela = (i < estrelasGanhas) ? 'estrela' : 'estrela-vazia';
-                
-                // Cria a imagem
                 let imagemEstrela = this.add.image(inicioX + (i * espacamento), posicaoYEstrelas, tipoEstrela);
-                
-                // Ajusta o tamanho dependendo de qual for
+
                 if (tipoEstrela === 'estrela') {
-                    imagemEstrela.setScale(0.08); // <-- AJUSTE AQUI SE AINDA FICAR GRANDE (0.2, 0.3, etc)
+                    imagemEstrela.setScale(0.08);
                 } else {
-                    imagemEstrela.setScale(0.6); // Mantém a vazia no tamanho atual
+                    imagemEstrela.setScale(0.6);
                 }
             }
         };
 
-        // Chama a função para desenhar as estrelas debaixo de cada botão usando o caminho como ID de salvamento
         desenharEstrelas(posBt1X, posBtsY, this.caminhoBt1);
         desenharEstrelas(posBt2X, posBtsY, this.caminhoBt2);
         desenharEstrelas(posBt3X, posBtsY, this.caminhoBt3);
@@ -121,18 +110,14 @@ class BaseMenuFases extends Phaser.Scene {
         const configurarZoomLupa = (objeto, escalaOriginal) => {
             objeto.on('pointerover', () => {
                 if (lupaAtiva) {
-                    // Multiplica a escala original por 1.2 (aumento de 20%)
-                    objeto.setScale(escalaOriginal * 1.2); 
+                    objeto.setScale(escalaOriginal * 1.2);
                 }
             });
-
             objeto.on('pointerout', () => {
-                // Quando o mouse sai, ou se a lupa for desligada, volta ao normal
-                objeto.setScale(escalaOriginal); 
+                objeto.setScale(escalaOriginal);
             });
         };
 
-        // Aplica o efeito visual da lupa nos botões e título
         configurarZoomLupa(this.bt1, 0.8);
         configurarZoomLupa(this.bt2, 0.8);
         configurarZoomLupa(this.bt3, 0.8);
@@ -140,20 +125,16 @@ class BaseMenuFases extends Phaser.Scene {
         configurarZoomLupa(this.tituloText, 1.0);
 
 
-        // --- CONTROLE DA LUPA E CLIQUES ---
+        // --- CONTROLE DA LUPA ---
         let botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
 
-        // Muda cor da lupa e estado quando clicada
         botaoLupa.on('pointerdown', () => {
-            // inverte o estado da lupa on/off
-            lupaAtiva = !lupaAtiva; 
-    
+            lupaAtiva = !lupaAtiva;
+
             if (lupaAtiva) {
-                botaoLupa.setAlpha(0.5); // Fica transparente para indicar que tá ligado
+                botaoLupa.setAlpha(0.5);
             } else {
-                botaoLupa.setAlpha(1); // Volta ao normal
-                
-                // lupa desligada = volta tudo ao tamanho normal
+                botaoLupa.setAlpha(1);
                 this.bt1.setScale(0.8);
                 this.bt2.setScale(0.8);
                 this.bt3.setScale(0.8);
@@ -162,7 +143,8 @@ class BaseMenuFases extends Phaser.Scene {
             }
         });
 
-        // Eventos de clique para mudar de cena (bloqueados se a lupa estiver ativa)
+
+        // --- CLIQUES NOS BOTÕES ---
         this.bt1.on('pointerdown', () => {
             if (!lupaAtiva) {
                 this.scene.start(this.caminhoBt1);
@@ -170,13 +152,15 @@ class BaseMenuFases extends Phaser.Scene {
         });
 
         this.bt2.on('pointerdown', () => {
-            if (!lupaAtiva) {
+            // Se bloqueada ou lupa ativa, não faz nada
+            if (!lupaAtiva && !fase2Bloqueada) {
                 this.scene.start(this.caminhoBt2);
             }
         });
 
         this.bt3.on('pointerdown', () => {
-            if (!lupaAtiva) {
+            // Se bloqueada ou lupa ativa, não faz nada
+            if (!lupaAtiva && !fase3Bloqueada) {
                 this.scene.start(this.caminhoBt3);
             }
         });
@@ -189,13 +173,9 @@ class BaseMenuFases extends Phaser.Scene {
                     this.scene.start("MenuMaterias2");
                 }
             }
-        });      
+        });
     }
 
-    /**
-     * @method update
-     * @description Método de atualização da cena.
-     */
     update() {
 
     }
