@@ -9,7 +9,7 @@ class ResultadoGeofisica extends BaseResultados {
 
         // 2. Define o texto e o destino do botão APENAS para Geofísica
         this.chaveFaseInicial = "GEOFÍSICA!";
-        this.proximaFase = "MenuMaterias1";
+        this.proximaFase = "menuGeoFisica";
     }
 }
 
@@ -24,7 +24,7 @@ class ResultadoGeoPolitica extends BaseResultados {
 
         // 2. Define o texto e o destino do botão APENAS para Geofísica
         this.chaveFaseInicial = "GEOPOLITICA!";
-        this.proximaFase = "MenuMaterias1";
+        this.proximaFase = "menuGeopolitica";
     }
 }
 
@@ -39,7 +39,7 @@ class ResultadoMeioAmbiente extends BaseResultados {
 
         // 2. Define o texto e o destino do botão APENAS para Geofísica
         this.chaveFaseInicial = "Meio Ambiente!";
-        this.proximaFase = "MenuMaterias1";
+        this.proximaFase = "menuMeioAmbiente";
     }
 }
 
@@ -54,7 +54,7 @@ class ResultadoIndustria extends BaseResultados {
 
         // 2. Define o texto e o destino do botão APENAS para Geofísica
         this.chaveFaseInicial = "Industria!";
-        this.proximaFase = "MenuMaterias1";
+        this.proximaFase = "menuIndustria";
     }
 }
 
@@ -69,7 +69,7 @@ class ResultadoEspacoUrbano extends BaseResultados {
 
         // 2. Define o texto e o destino do botão APENAS para Geofísica
         this.chaveFaseInicial = "ESPACO URBANO!";
-        this.proximaFase = "MenuMaterias1";
+        this.proximaFase = "menuEspacoUrbano";
     }
 }
 
@@ -84,7 +84,7 @@ class ResultadoAgricultura extends BaseResultados {
 
         // 2. Define o texto e o destino do botão APENAS para Geofísica
         this.chaveFaseInicial = "AGRICULTURA!";
-        this.proximaFase = "MenuMaterias1";
+        this.proximaFase = "menuAgricultura";
     }
 }
 

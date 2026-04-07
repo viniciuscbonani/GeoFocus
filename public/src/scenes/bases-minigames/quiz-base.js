@@ -21,6 +21,8 @@ class BaseQuiz extends Phaser.Scene {
 
     // --- RECEBE OS DADOS DA CENA ANTERIOR ---
     init(data) {
+        // Garante que a lupa comece desativada toda vez que a cena for iniciada
+        lupaQuizAtiva = false; 
         this.estrelasAcumuladas = data.estrelasAcumuladas || 0;
         this.chaveFaseInicial = data.chaveFaseInicial || this.scene.key;
     }
@@ -119,10 +121,10 @@ class BaseQuiz extends Phaser.Scene {
         this.btVoltar = this.add.image(180, 180, 'btvoltar').setScale(0.3).setInteractive().setDepth(10)
 
         this.btVoltar.on('pointerdown', () => {
-            if (!lupaQuizAtiva) {
-                speechSynthesis.cancel();
-                this.scene.start('MenuMaterias1')
-            }
+            // Removido o bloqueio da lupa
+            lupaQuizAtiva = false; // Desliga a lupa antes de sair
+            speechSynthesis.cancel();
+            this.scene.start('MenuMaterias1');
         })
 
         this.configurarZoomLupa(this.textoPergunta, 1.0);
@@ -164,7 +166,8 @@ class BaseQuiz extends Phaser.Scene {
     }
 
     verificarResposta(indice, objetos){
-        if (lupaQuizAtiva) return; 
+        // Removido o 'if (lupaQuizAtiva) return;'
+        // Agora os botões de resposta podem ser clicados com a lupa ligada
         if (!this.podeClicar) return; 
 
         if(indice === this.respostaCorreta){
@@ -178,6 +181,7 @@ class BaseQuiz extends Phaser.Scene {
             localStorage.setItem(this.chaveFaseInicial, novoTotal);
 
             this.time.delayedCall(1500, () => {
+                lupaQuizAtiva = false; // Desliga a lupa ao avançar de fase
                 this.scene.start(this.proximaFase, { 
                     estrelasAcumuladas: novoTotal, 
                     chaveFaseInicial: this.chaveFaseInicial 
