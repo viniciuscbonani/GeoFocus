@@ -9,6 +9,17 @@ let lupaAtiva = false;
 
 class BaseMenuFases extends Phaser.Scene {
 
+      /**
+     * @constructor
+     * @param {string} chaveCena - A chave única da cena no Phaser.
+     * @param {string} tipoMenu - O título do menu a ser exibido.
+     * @param {string} caminhoBt1 - Chave da cena para o botão 1.
+     * @param {string} caminhoBt2 - Chave da cena para o botão 2.
+     * @param {string} caminhoBt3 - Chave da cena para o botão 3.
+     * @param {number} [nPagina] - Número da página (opcional).
+     * @description Inicializa o menu base de fases com parâmetros específicos.
+     */
+
     constructor(chaveCena, tipoMenu, caminhoBt1, caminhoBt2, caminhoBt3, nPagina) {
         super(chaveCena);
         this.chaveCena = chaveCena;
