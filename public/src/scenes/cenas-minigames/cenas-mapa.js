@@ -59,7 +59,7 @@ class CenaGeopolitica extends BaseMapa {
      * @description Inicializa a cena das Geopolítica com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("CenaGeopolitica", "QUAL ÁREA \nREPRESENTA A \nREGIÃO DE \nINFLUÊNCIA DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica1");
+        super("CenaGeopolitica", "QUAL ÁREA \nREPRESENTA A \nREGIÃO DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica1");
     }
 }
 
