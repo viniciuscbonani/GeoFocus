@@ -44,15 +44,15 @@ class MenuMaterias2 extends Phaser.Scene {
 
         this.add.text(largura/2, altura/10, "MATÉRIAS", this.styleText).setOrigin(0.5);
 
-        this.bt1 = this.add.image(largura/6, altura/2, 'bot-agrario').setScale(1.1).setInteractive();
-        this.bt2 = this.add.image(3*largura/6, altura/2, 'bot-industrial').setScale(1.1).setInteractive();
-        this.bt3 = this.add.image(5*largura/6, altura/2, 'bot-meio-ambiente').setScale(1.1).setInteractive();
+        this.bt1 = this.add.image(largura/6, altura/2.2, 'bot-agrario').setScale(1.1).setInteractive();
+        this.bt2 = this.add.image(3*largura/6, altura/2.2, 'bot-industrial').setScale(1.1).setInteractive();
+        this.bt3 = this.add.image(5*largura/6, altura/2.2, 'bot-meio-ambiente').setScale(1.1).setInteractive();
 
         this.btVoltar = this.add.image(largura/10, altura/10, 'btvoltar').setScale(0.3).setInteractive();
 
-        this.add.text (largura/6, 1.5*altura/2, 'AGRICULTURA', this.styleText).setOrigin(0.5);
-        this.add.text (3*largura/6, 1.5*altura/2, 'INDÚSTRIA', this.styleText).setOrigin(0.5);
-        this.add.text (5*largura/6, 1.5*altura/2, 'MEIO\nAMBIENTE', this.styleText).setOrigin(0.5);
+        this.add.text (largura/6, 1.5*altura/2.2, 'AGRICULTURA', this.styleText).setOrigin(0.5);
+        this.add.text (3*largura/6, 1.5*altura/2.2, 'INDÚSTRIA', this.styleText).setOrigin(0.5);
+        this.add.text (5*largura/6, 1.5*altura/2.2, 'MEIO\nAMBIENTE', this.styleText).setOrigin(0.5);
 
         this.bt1.on('pointerdown', ()=>{
             this.scene.start('menuAgricultura');
@@ -71,7 +71,7 @@ class MenuMaterias2 extends Phaser.Scene {
         })
 
         //this.btNext = this.add.image(9*largura/10, 9*altura/10, 'btnext').setScale(0.9);
-        this.btAnt = this.add.image(1*largura/10, 9*altura/10, 'btnext').setScale(0.9).setFlip(true, false).setInteractive();
+        this.btAnt = this.add.image(1*largura/10, 9*altura/10, 'btvoltar').setScale(0.4).setInteractive();
 
         this.btAnt.on('pointerdown', () => {
             this.scene.start("MenuMaterias1")
