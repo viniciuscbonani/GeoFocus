@@ -57,7 +57,7 @@ class WelcomeScene extends Phaser.Scene {
             .setScale(1.0);
 
         botaoConfiguracao.on("pointerdown", () => {
-            this.scene.start('TelaConfiguracoes');
+            this.scene.start('CenaConfiguracoes'); //Ao clicar em "configurações", é direcionado para a cena de configurações
         })
 
         const logo = this.add.image(largura / 12, altura / 7, "logo").setScale(0.5); // Adiciona o logo e define a posição
