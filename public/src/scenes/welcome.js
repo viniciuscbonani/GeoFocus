@@ -23,6 +23,7 @@ class WelcomeScene extends Phaser.Scene {
         this.load.image("configuracao", "assets/configuracao.png");
         this.load.image("lupa", "assets/lupa.png");
         this.load.image("voltar", "assets/botoes/btvoltar.png");
+        this.load.image("logo", "assets/logo.png");
     }
 
     /**
@@ -37,7 +38,7 @@ class WelcomeScene extends Phaser.Scene {
         const altura = this.sys.game.config.height;
 
         // Botão jogar
-        const botaoJogar = this.add.image(largura / 2, 2 * altura / 6, "jogar") // Adiciona e define a posição do botão
+        const botaoJogar = this.add.image(largura / 2, 2 * altura / 5, "jogar") // Adiciona e define a posição do botão
             .setInteractive() //transforma a imagem em algo clicável
             .setScale(1.0);
 
@@ -58,6 +59,8 @@ class WelcomeScene extends Phaser.Scene {
         botaoConfiguracao.on("pointerdown", () => {
             this.scene.start('TelaConfiguracoes');
         })
+
+        const logo = this.add.image(largura / 12, altura / 7, "logo").setScale(0.5); // Adiciona o logo e define a posição
 
 
         //Botão lupa
