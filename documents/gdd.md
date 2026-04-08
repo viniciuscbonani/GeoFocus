@@ -1145,11 +1145,12 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 # 6. Conclusões e trabalhos futuros (sprint 5) {#c6}
 
-*Escreva de que formas a solução do jogo atingiu os objetivos descritos na seção 1 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
+O projeto GeoFocus apresenta como principais pontos fortes a consistência entre sua proposta e sua execução, especialmente no que diz respeito à acessibilidade e à experiência do usuário. A interface foi desenvolvida com foco claro em usuários de eyetracker, utilizando alto contraste, elementos ampliados e organização visual simples, o que reduz significativamente o esforço cognitivo e facilita a navegação. Além disso, a padronização das mecânicas — quiz, seleção no mapa e associação — contribui para uma experiência mais previsível e intuitiva, permitindo que o usuário compreenda rapidamente como interagir com o sistema. A estrutura pedagógica também se mostra eficiente, já que a progressão condicionada ao acerto reforça o aprendizado e evita avanços sem compreensão do conteúdo.
+Apesar desses pontos positivos, os testes evidenciaram alguns aspectos que precisam ser aprimorados. Um dos principais problemas identificados foi a imprecisão da hitbox, especialmente nas interações com mapas, o que pode dificultar a seleção correta dos elementos pelo usuário. Esse ponto já foi reconhecido pela equipe e está registrado como uma task de ajuste. Outro problema relevante foi a dificuldade de uso do botão “voltar”, que apresentou baixa visibilidade e uma área de interação pouco eficiente, impactando a navegação. Além disso, foi identificada a falha no fluxo ao final da fase de Geopolítica, em que o jogador era direcionado para uma tela em branco, indicando a necessidade de melhor definição dos estados finais do sistema. A mecânica de arrastar com o olhar também apresenta limitações em termos de precisão e controle, o que pode dificultar a execução de determinadas atividades.
+Com base nesses pontos, o plano de ações para melhorias futuras envolve ajustes específicos e aplicáveis. Em relação à hitbox, será realizada a ampliação e melhor definição das áreas interativas, especialmente nos mapas, garantindo maior precisão na seleção por meio do olhar. Para o botão “voltar”, será feita a melhoria do posicionamento, aumento do contraste visual e ampliação da área de interação, além da padronização do elemento em todas as telas. No caso da falha de fluxo, será implementada a correção do redirecionamento ao final das fases, garantindo que o jogador seja sempre direcionado para a tela de conclusão (estrelas), evitando interrupções na experiência. Para a mecânica de arrastar, o plano inclui a simplificação da interação, ampliação das áreas de encaixe e melhoria do feedback visual durante o movimento.
+Além dessas melhorias, o grupo identificou possibilidades de evolução do projeto. Entre elas, destaca-se a inclusão de audiodescrição nas alternativas, que surgiu como um feedback dos testes de guerrilha e representa uma melhoria importante para a acessibilidade. Também há interesse em expandir o banco de questões, implementar níveis de dificuldade adaptativos, desenvolver um sistema de acompanhamento de desempenho para professores e ampliar o conteúdo para outras disciplinas.
+Dessa forma, embora o projeto já apresente resultados consistentes e alinhados aos seus objetivos, as melhorias identificadas indicam um caminho claro de evolução. A continuidade do desenvolvimento de forma iterativa permitirá aprimorar a qualidade da experiência, aumentar a acessibilidade e fortalecer a efetividade pedagógica do sistema.
 
-*Relacione os pontos de melhorias evidenciados nos testes com plano de ações para serem implementadas no jogo. O grupo não precisa implementá-las, pode deixar registrado aqui o plano para futuros desenvolvimentos.*
-
-*Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
 
 # 7. Referências (sprint 5) {#c7}
 **Referências seção 1.1.1.1:**
@@ -1175,6 +1176,11 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 Human-Computer Interaction (campo teórico geral que sustenta métricas como tempo de tarefa, erro e eficiência): https://www.figma.com/resource-library/human-computer-interaction/
 
 "Guia definitivo sobre KPIs": https://www.totvs.com/blog/negocios/o-que-e-kpi/
+
+**Referências seção 6:**
+
+"World report on disability" Disponível em: https://www.who.int/publications/i/item/9789241564182
+
 
 
 
