@@ -73,6 +73,8 @@ class MenuMaterias2 extends Phaser.Scene {
         //this.btNext = this.add.image(9*largura/10, 9*altura/10, 'btnext').setScale(0.9);
         this.btAnt = this.add.image(1*largura/10, 9*altura/10, 'btvoltar').setScale(0.4).setInteractive();
 
+        this.add.image(largura/2, 9*altura/10, 'bolinha-indicadora').setFlip(true, false);
+
         this.btAnt.on('pointerdown', () => {
             this.scene.start("MenuMaterias1")
         })
