@@ -387,6 +387,8 @@ Por fim, a imagem abaixo representa a nossa ideia de feedback de desempenho, car
 2 | feedback de resposta correta | tela de feedback | Freesound: bwg2020
 3 | leitura de textos | todas as telas | própria do phaser
 
+Referências na seção 7.
+
 ## 3.4. Inventário e Bestiário (sprint 3)
 
 ### 3.4.1. Inventário
@@ -1213,6 +1215,9 @@ Human-Computer Interaction (campo teórico geral que sustenta métricas como tem
 
 "Guia definitivo sobre KPIs": https://www.totvs.com/blog/negocios/o-que-e-kpi/
 
+**Referências seção 3.3.5:**
+Som correto: https://freesound.org/s/456162/
+Som incorreto: https://freesound.org/s/572936/
 
 
 # Anexos <a id="c8"></a>
