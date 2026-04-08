@@ -23,7 +23,7 @@ class WelcomeScene extends Phaser.Scene {
         this.load.image("configuracao", "assets/configuracao.png");
         this.load.image("lupa", "assets/lupa.png");
         this.load.image("voltar", "assets/botoes/btvoltar.png");
-        this.load.image("logo", "assets/logo.png");
+        this.load.image("logo", "assets/Logo.png");
     }
 
     /**
