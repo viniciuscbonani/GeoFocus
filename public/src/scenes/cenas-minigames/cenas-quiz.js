@@ -25,7 +25,7 @@ class MobilidadeSustentavel extends BaseQuiz {
             0,
 
             [
-                [800,220],
+                [800,250],
                 [750,150],
                 [650,180],
                 [800,180],
@@ -62,7 +62,7 @@ class CidadeGlobal extends BaseQuiz {
             0,
 
             [
-                [800,220],
+                [800,250],
                 [600,200],
                 [700,200],
                 [650,180]
@@ -138,8 +138,8 @@ class ClimaEquatorial extends BaseQuiz {
             [
                 [650,150],
                 [750,150],
-                [750,180],
-                [800,180],
+                [850,180],
+                [850,180],
             ],
             "CenaCerrado"
         );
@@ -161,7 +161,7 @@ class Desertos extends BaseQuiz {
         super(
             "Desertos",
 
-            "DESERTOS SÃO COMUNS EM ÁREAS DE:",
+            "DESERTOS SÃO COMUNS\n EM ÁREAS DE:",
 
             [
                 "BAIXA PRESSÃO EQUATORIAL",
@@ -198,7 +198,7 @@ class CorrentesMaritimas extends BaseQuiz {
         super(
             "CorrentesMaritimas",
 
-            "CORRENTES MARÍTIMAS FRIAS PODEM:",
+            "CORRENTES MARÍTIMAS \nFRIAS PODEM:",
 
             [
                 "AUMENTAR EVAPORAÇÃO",
@@ -212,7 +212,7 @@ class CorrentesMaritimas extends BaseQuiz {
             [
                 [700,180],
                 [700,180],
-                [800,180],
+                [850,180],
                 [600,180]
             ],
             "CenaZonaTropical"
@@ -329,7 +329,7 @@ class Multipolaridade extends BaseQuiz {
 
             [
                 [700,200],
-                [800,200],
+                [850,200],
                 [700,200],
                 [600,200]
             ],
@@ -365,8 +365,8 @@ class DesconcentracaoIndustrial extends BaseQuiz {
             1,
 
             [
-                [650,150],
-                [800,220],
+                [650,200],
+                [800,250],
                 [650,180],
                 [800,180],
             ],
@@ -404,7 +404,7 @@ class TerceiraREvolucaoIndustrial extends BaseQuiz {
             [
                 [600,180],
                 [600,180],
-                [600,220],
+                [600,250],
                 [650,180]
             ],
             "CenaIndustrial2"
@@ -476,7 +476,7 @@ class Biodiversidade extends BaseQuiz {
             0,
 
             [
-                [650,220],
+                [650,250],
                 [750,130],
                 [650,180],
                 [800,180],
@@ -513,7 +513,7 @@ class MudancasClimaticas extends BaseQuiz {
             0,
 
             [
-                [600,200],
+                [600,250],
                 [600,180],
                 [500,180],
                 [650,180]
@@ -587,8 +587,8 @@ class ReformaAgraria extends BaseQuiz {
         1,
 
             [
-                [650,130],
-                [765,210],
+                [650,180],
+                [800,250],
                 [650,180],
                 [800,180],
             ],
@@ -625,7 +625,7 @@ class ExodoRural extends BaseQuiz {
 
             [
                 [600,180],
-                [600,210],
+                [700,250],
                 [600,200],
                 [650,180]
             ],
@@ -686,7 +686,7 @@ class producaoEmMassa extends BaseQuiz {
         super(
             "producaoEmMassa",
 
-            "MODELO INDUSTRIAL CARACTERIZADO \nPELA PRODUÇÃO EM MASSA E \nUTILIZAÇÃO DE ESTEIRAS ROLANTES:",
+            "MODELO INDUSTRIAL\n PIONEIRO NA UTILIZAÇÃO\n DE ESTEIRAS:",
 
             [
                 "MANUFATURA",
@@ -755,15 +755,15 @@ class QuizMeioAmbiente4 extends BaseQuiz {
             "APENAS O LUCRO\n ECONÔMICO",
             "MEIO AMBIENTE, \nECONOMIA E \nSOCIEDADE",
             "A PRODUÇÃO\n INDUSTRIAL E O\n MEIO AMBIENTE",
-            "A PRESERVAÇÃO \nTOTAL E A\n PRODUÇÃO"
+            "PRESERVAÇÃO \nTOTAL E A\n PRODUÇÃO"
             ],
 
             1,
 
             [
                 [700,200],
-                [600,250],
-                [700,200],
+                [600,300],
+                [700,250],
                 [600,250]
             ],
             "SelecionarMeioAmbiente2"
@@ -793,8 +793,8 @@ class QuizMeioAmbiente5 extends BaseQuiz {
             0,
 
             [
-                [700,200],
-                [700,200],
+                [700,250],
+                [700,250],
                 [700,200],
                 [600,200]
             ],

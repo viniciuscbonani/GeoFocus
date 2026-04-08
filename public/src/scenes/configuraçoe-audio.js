@@ -1,7 +1,7 @@
-class TelaConfiguracoes extends Phaser.Scene {
+class TelaConfiguracoesAudio extends Phaser.Scene {
     
     constructor() {
-        super("TelaConfiguracoes"); 
+        super("TelaConfiguracoesAudio"); 
     }
 
     preload () {
@@ -33,7 +33,7 @@ class TelaConfiguracoes extends Phaser.Scene {
         // Botão de voltar
         let btVoltar = this.add.image(180, 180, 'btvoltar').setScale(0.3).setInteractive();
         btVoltar.on('pointerdown', () => {
-            this.scene.start('WelcomeScene'); // Ajuste para o seu menu correto
+            this.scene.start('CenaConfiguracoes'); // Ajuste para o seu menu correto
         });
 
         // SISTEMA DE VOLUME

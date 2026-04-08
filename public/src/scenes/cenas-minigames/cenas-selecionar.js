@@ -314,7 +314,7 @@ class SelecionarMeioAmbiente1 extends BaseSelecionar {
     constructor() {
         super(
             "SelecionarMeioAmbiente1", // Chave única da cena
-            "ASSOCIE CADA TIPO DE CLIMA AO\nFENÔMENO AMBIENTAL PREDOMINANTE", // Pergunta
+            "ASSOCIE CADA CLIMA AO\nFENÔMENO PREDOMINANTE", // Pergunta
             [
                 "CHUVAS INTENSAS",      // Corresponde ao Clima Equatorial (Rosa/Norte)
                 "SECAS PROLONGADAS",    // Corresponde ao Semiárido (Verde claro/Nordeste)
