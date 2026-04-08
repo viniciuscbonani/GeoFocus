@@ -164,7 +164,7 @@ class matopiba extends BaseMapa {
      * @description Inicializa a cena das Regiões com os parâmetros específicos para a fase.
      */
     constructor() {
-        super("matopiba", "EM QUAL REGIÃO \nBRASILEIRA OCORRE A \nMAIOR EXPANSÃO \nRECENTE DA \nFRONTEIRA AGRÍCOLA \nNO MATOPIBA?", { min: 175, max: 180 }, "mapaMatopiba", "assets/mapas/industrial3OK.png", "SelecionarAgrario3");
+        super("matopiba", "EM QUAL REGIÃO \nOCORRE A \nMAIOR EXPANSÃO \nRECENTE DA \nFRONTEIRA AGRÍCOLA \nNO MATOPIBA?", { min: 175, max: 180 }, "mapaMatopiba", "assets/mapas/industrial3OK.png", "SelecionarAgrario3");
     }
 }
 
