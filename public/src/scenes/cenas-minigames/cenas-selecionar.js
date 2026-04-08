@@ -187,7 +187,7 @@ class SelecionarAgrario1 extends BaseSelecionar {
     constructor() {
         super(
             "SelecionarAgrario1", 
-            "ASSOCIE AS ÁREAS DO MAPA ÀS SUAS\n CARACTERÍSTICAS\nSOBRE À REFORMA AGRÁRIA", 
+            "ASSOCIE AS ÁREAS AOS PONTOS\nDA REFORMA AGRÁRIA", 
             [
                 "DESIGUALDADE DE TERRAS", // Corresponde ao Ponto 1 (Amarelo/Nordeste)
                 "MODERNIZAÇÃO AGRÍCOLA",  // Corresponde ao Ponto 2 (Vermelho/Centro-Sul)
