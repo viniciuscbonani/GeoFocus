@@ -649,6 +649,9 @@ Também foi trabalhada a organização das telas do jogo, garantindo a integra�
 Durante o desenvolvimento desta versão intermediária, algumas dificuldades foram encontradas, principalmente relacionadas à implementação da lógica de funcionamento do quiz e à organização das perguntas dentro da estrutura do jogo. Também foi necessário ajustar os mapas e elementos visuais para garantir que as áreas selecionáveis fossem claras e bem posicionadas na interface.
 <img src="assets/assets1/pastas-codigo.png">
 
+---
+**MELHORIAS**
+
 Como próximos passos do projeto, a equipe pretende ampliar o número de perguntas disponíveis no sistema de quiz, adicionar novos mapas temáticos e finalizar a integração completa entre as telas do jogo. Também serão realizados ajustes na interface e na lógica de interação para garantir uma experiência mais fluida e consistente para o jogador.
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
@@ -663,7 +666,7 @@ Para o desenvolvimento final do MVP (Minimum Viable Product), pontos a respeito 
 
 A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 sprint:
 
-- GEOPOLÍTICA
+**- GEOPOLÍTICA**
 <div align = "center">
 
 <sup>Tela de Questão 1 da Matéria Geopolítica.</sup>
@@ -736,7 +739,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 </div>
 
-- ESPAÇO URBANO
+**- ESPAÇO URBANO**
 <div align = "center">
 
 <sup>Tela de Questão 1 da Matéria Espaço Urbano.</sup>
@@ -809,7 +812,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 </div>
 
-- GEOFÍSICA
+**- GEOFÍSICA**
 <div align = "center">
 
 <sup>Tela de Questão 1 da Matéria Geofísica.</sup>
@@ -882,7 +885,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 </div>
 
-- AGRÁRIO
+**- AGRÁRIO**
 <div align = "center">
 
 <sup>Tela de Questão 1 da Matéria Agrário.</sup>
@@ -955,7 +958,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 </div>
 
-- INDUSTRIAL
+**- INDUSTRIAL**
 <div align = "center">
 
 <sup>Tela de Questão 1 da Matéria Industrial.</sup>
@@ -1028,7 +1031,7 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 
 </div>
 
-- MEIO AMBIENTE
+**- MEIO AMBIENTE**
 <div align = "center">
 
 <sup>Tela de Questão 1 da Matéria Meio Ambiente.</sup>
@@ -1104,16 +1107,60 @@ A seguir estão as telas adicionadas ou personalizadas durante o processo da 4 s
 ---
 
 ### TELAS CONFIGURAÇÕES DO JOGO
+A partir dos botões nas laterais, o som pode ser aumentado e reduzido por meio de "cliques", ou até mesmo desativado, considerando uma situação em que o jogo será utilizado em sala de aula por exemplo.
 
 <div align = "center">
 
 <sup>Tela da configuração de Áudio do jogo.</sup>
 <img src = "assets/Audio.png">
 <sub>Fonte: Material produzido pelos autores (2026). </sub>
-
 </div>
 
 
+### SISTEMA DE RESULTADOS
+
+**TELA DE RESULTADOS**
+A tela abaixo aparece ao fim de uma fase, ou da finalização de uma matéria. Nota-se que é possível obter 3 estrelas, isso ocorre devido a organização de questões dentro do nosso jogo: Cada fase contém 3 questões, cada estrela corresponde a uma questão correta ou não. Nesse sentido, cada matéria contém três fases, e a quantidade de estrelas corresponde ao desempenho em cada uma das fases (1,2,3).
+
+<div align = "center">
+
+<sup>Tela de resultados do jogo.</sup>
+<img src = "assets\assets1\tela-resultados.png">
+<sub>Fonte: Material produzido pelos autores (2026). </sub>
+</div>
+
+
+<div align = "center">
+
+**TELA DE FASES**
+Nota-se agora que a tela de fases acompanha três estrelas acima de cada uma das fases, assim, realiza-se o mapeamento de resultados por fase da maneira explicada anteriormente. 
+Além disso, devido a divisão de questões por dificuldade, pensamos na implementação de um sistema onde só é possível passar para a fase 2 caso receba 2 ou mais estrelas na fase 1, e assim por diante.
+
+<sup>Tela de fases com feedback de pontuação.</sup>
+<img src = "assets\assets1\fases-resultados.png">
+<sub>Fonte: Material produzido pelos autores (2026). </sub>
+</div>
+
+**REFINAMENTO DE MAPAS**
+Devido a necessidade de criar interfaces e ícones extremamente acessíveis, a escolha e alteração dos mapas usados no jogo são de importãncia inerente ao sucesso do projeto. Nessa sprint, focamos em analisar perfeitamente os mapas implementados, melhorar todos aqueles que não cumpriam com os requesitos do projeto ou nem sequer haviam sido encontrados para ser integrados ao jogo. Alguns exemplos do processo de refinamento estão abaixo:
+
+<img src="assets/assets1/B&A-mapa1.jpg">
+<img src="assets/assets1/B&A-mapa2.jpg">
+<img src="assets/assets1/B&A-mapa3.jpg">
+
+
+**MINIGAME DE ASSOCIAÇÃO**
+Como dito anteriormente, a implementação de um novo estilo de minigame foi realizado nessa sprint, abaixo estão alguns exemplos de questões onde é possível associar uma resposta com uma determinada região do mapa.
+
+<img src="assets/assets1/questões-associar.jpg">
+
+
+---
+### MELHORIAS PARA A SPRINT 5
+Como próximos passos do projeto, a equipe pretende focar em revisão e refinamentos do projeto, visto que essa foi a entrega do MVP. Dentre esses planos evidencia-se a implementação da mecânica de bloqueio de fases, ou seja, bloquear a fase 2 caso não tenha adquirido +2 estrelas na fase 1. Além disso, refinamentos em ferramentas como o botão lupa e botão next, e revisão nos conteúdos, mapas, textos, áudios e documentação do jogo.
+
+
+---
 ## 4.4.1. Primeiro teste com eye tracker (sprint 4)
 Durante a realização dos testes com o eye tracker, conduzidos pelo grupo , foi possível avaliar de forma detalhada o desempenho do sistema, a eficiência das mecânicas de interação e a adequação das decisões de design adotadas ao longo do projeto. Esses testes tiveram como objetivo validar a viabilidade técnica da proposta, identificar possíveis falhas de usabilidade e verificar a consistência da experiência do usuário em um ambiente controlado.
 
