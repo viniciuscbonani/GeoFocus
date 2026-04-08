@@ -18,7 +18,6 @@ class BaseMapa extends Phaser.Scene {
     }
 
     init(data) {
-        // Garante que a lupa comece desativada toda vez que a cena for iniciada
         lupaMapaAtiva = false; 
         this.estrelasAcumuladas = data.estrelasAcumuladas || 0;
         this.chaveFaseInicial = data.chaveFaseInicial || "QuizGeoFisica1";
@@ -39,6 +38,7 @@ class BaseMapa extends Phaser.Scene {
 
         this.somCorreto = this.sound.add("somCorreto");
         this.somErro = this.sound.add("somErro");
+        this.feedback = false
 
         const L = this.scale.width; 
         const A = this.scale.height; 
@@ -53,13 +53,11 @@ class BaseMapa extends Phaser.Scene {
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         }).setOrigin(0, 0.5).setInteractive(); 
 
-        // O texto já podia ser clicado, a funcionalidade é mantida
         this.lerTexto(this.perguntaTexto);
         this.texto.on('pointerdown', () => {
             this.lerTexto(this.perguntaTexto);
         });
 
-        // Feedback restaurado para o tamanho original 1.3
         this.correto = this.add.image(L / 2, A / 2, "correto").setVisible(false).setScale(1.45).setDepth(100);
         this.errado = this.add.image(L / 2, A / 2, "incorreto").setVisible(false).setScale(1.45).setDepth(100);
 
@@ -93,55 +91,75 @@ class BaseMapa extends Phaser.Scene {
         });
 
         this.mapa.on("pointerdown", (pointer) => {
-            // Removido 'if (lupaMapaAtiva) return;'
-            // Agora o mapa pode ser clicado e avaliado mesmo com a lupa ligada
-            if (!this.mapa.enable) return; 
+            // Se o feedback estiver ativo, bloqueia qualquer clique
+            if (this.feedback) return;
+            if (!this.mapa.enable) return;
 
-            const xLocal = pointer.x - this.mapa.x + (this.mapa.width * this.mapa.originX);
-            const yLocal = pointer.y - this.mapa.y + (this.mapa.height * this.mapa.originY);
+            // Pega a escala atual do mapa (muda quando a lupa faz zoom)
+            const escalaAtual = this.mapa.scaleX;
+
+            // Calcula o tamanho real da imagem com a escala aplicada
+            const larguraReal = this.mapa.width * escalaAtual;
+            const alturaReal = this.mapa.height * escalaAtual;
+
+            // Calcula o offset do canto superior esquerdo do mapa escalado
+            const mapaEsquerda = this.mapa.x - (larguraReal * this.mapa.originX);
+            const mapaTopo = this.mapa.y - (alturaReal * this.mapa.originY);
+
+            // Converte a posição do clique para coordenadas locais da textura original
+            const xLocal = (pointer.x - mapaEsquerda) / escalaAtual;
+            const yLocal = (pointer.y - mapaTopo) / escalaAtual;
+
             const cor = this.textures.getPixel(xLocal, yLocal, this.chaveMapa);
 
             if (cor && cor.g > this.alvoCor.min && cor.g < this.alvoCor.max) {
-                 this.somCorreto.play();
-                 this.mapa.enable = false; 
-                 this.correto.setVisible(true);
+                this.somCorreto.play();
+                this.mapa.enable = false; 
+                this.correto.setVisible(true);
+                this.feedback = true;
 
-                 let ganhouNesta = this.errouNestaFase ? 0 : 1;
-                 let novoTotal = this.estrelasAcumuladas + ganhouNesta;
+                let ganhouNesta = this.errouNestaFase ? 0 : 1;
+                let novoTotal = this.estrelasAcumuladas + ganhouNesta;
 
-                 localStorage.setItem(this.chaveFaseInicial, novoTotal);
+                localStorage.setItem(this.chaveFaseInicial, novoTotal);
 
-                 this.time.delayedCall(1500, () => {
-                     lupaMapaAtiva = false; // Desliga a lupa automaticamente ao passar de fase
-                     this.scene.start(this.proximaFase, {
-                         estrelasAcumuladas: novoTotal,
-                         chaveFaseInicial: this.chaveFaseInicial
-                     });
-                 });
+                this.time.delayedCall(1500, () => {
+                    lupaMapaAtiva = false;
+                    this.feedback = false;
+                    this.scene.start(this.proximaFase, {
+                        estrelasAcumuladas: novoTotal,
+                        chaveFaseInicial: this.chaveFaseInicial
+                    });
+                });
 
             } else {
-                 this.somErro.play();
-                 this.errouNestaFase = true; 
-                 this.errado.setVisible(true);
-                 this.time.delayedCall(1500, () => this.errado.setVisible(false)); 
+                this.somErro.play();
+                this.errouNestaFase = true; 
+                this.errado.setVisible(true);
+                this.feedback = true;
+                
+                // Correção: colocar o feedback = false apenas DEPOIS que o tempo acabar
+                this.time.delayedCall(1500, () => {
+                    this.errado.setVisible(false);
+                    this.feedback = false;
+                }); 
             }
         });
 
         this.btVoltar.on('pointerdown', () => {
-            // Removido o bloqueio 'if (!lupaMapaAtiva)'. Botão sempre funcional!
-            lupaMapaAtiva = false; // Desliga a lupa ao sair para não bugar o menu
+            lupaMapaAtiva = false;
             this.scene.start('MenuMaterias1');
         });
     }
 
     lerTexto(texto){
-        speechSynthesis.cancel()
-        texto = texto.replace(/\n/g, " ").replace(/\s+/g, " ")
-        let fala = new SpeechSynthesisUtterance(texto)
-        fala.lang = "pt-BR"
-        fala.rate = 1.3
-        fala.pitch = 1
+        speechSynthesis.cancel();
+        texto = texto.replace(/\n/g, " ").replace(/\s+/g, " ");
+        let fala = new SpeechSynthesisUtterance(texto);
+        fala.lang = "pt-BR";
+        fala.rate = 1.3;
+        fala.pitch = 1;
         fala.volume = this.sound.volume !== undefined ? this.sound.volume : 1;
-        speechSynthesis.speak(fala)
+        speechSynthesis.speak(fala);
     }
 }

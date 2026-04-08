@@ -47,15 +47,18 @@ class BaseQuiz extends Phaser.Scene {
         const larguraDaTela = this.scale.width;
         const alturaDaTela = this.scale.height;
 
-        // Feedback restaurado para o tamanho original
+        // Adicionado .setInteractive() para bloquear os cliques atrás do feedback
         this.Correto = this.add.image(larguraDaTela/2, alturaDaTela/2, "correto")
             .setDisplaySize(larguraDaTela, alturaDaTela)
             .setDepth(30)
+            .setInteractive() 
             .setVisible(false);
 
+        // Adicionado .setInteractive() para bloquear os cliques atrás do feedback
         this.incorreto = this.add.image(larguraDaTela/2, alturaDaTela/2, "incorreto")
             .setDisplaySize(larguraDaTela, alturaDaTela)
             .setDepth(30)
+            .setInteractive() 
             .setVisible(false);
 
         const quizTextStyle = {
@@ -78,6 +81,7 @@ class BaseQuiz extends Phaser.Scene {
 
         this.lerTexto(this.perguntaTexto);
         this.textoPergunta.on('pointerdown', () => {
+            if (!this.podeClicar) return; // Evita leitura de texto se o feedback estiver na tela
             this.lerTexto(this.perguntaTexto);
         });
             
@@ -121,7 +125,7 @@ class BaseQuiz extends Phaser.Scene {
         this.btVoltar = this.add.image(180, 180, 'btvoltar').setScale(0.3).setInteractive().setDepth(10)
 
         this.btVoltar.on('pointerdown', () => {
-            // Removido o bloqueio da lupa
+            if (!this.podeClicar) return; // Impede voltar enquanto o feedback estiver ativo
             lupaQuizAtiva = false; // Desliga a lupa antes de sair
             speechSynthesis.cancel();
             this.scene.start('MenuMaterias1');
@@ -133,6 +137,7 @@ class BaseQuiz extends Phaser.Scene {
         this.botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
 
         this.botaoLupa.on('pointerdown', () => {
+             if (!this.podeClicar) return; // Bloqueia ativação da lupa durante o feedback
              lupaQuizAtiva = !lupaQuizAtiva; 
              if (lupaQuizAtiva) {
                  this.botaoLupa.setAlpha(0.5);
@@ -166,7 +171,6 @@ class BaseQuiz extends Phaser.Scene {
     }
 
     verificarResposta(indice, objetos){
-        // Removido o 'if (lupaQuizAtiva) return;'
         // Agora os botões de resposta podem ser clicados com a lupa ligada
         if (!this.podeClicar) return; 
 

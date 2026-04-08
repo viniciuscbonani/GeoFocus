@@ -42,6 +42,9 @@ class BaseSelecionar extends Phaser.Scene {
     }
 
     create() {
+        // Variável de controle de cliques (segurança extra)
+        this.podeClicar = true;
+
         const largura = this.scale.width;
         const altura = this.scale.height;
 
@@ -50,9 +53,9 @@ class BaseSelecionar extends Phaser.Scene {
         this.mapaImg = this.add.image(0, 0, this.chaveMapa).setScale(0.9).setInteractive();
         this.mapaContainer.add(this.mapaImg);
 
-        // Feedback restaurado para o tamanho original (setDisplaySize tela cheia)
+        // Feedback restaurado para o tamanho original e adicionado setInteractive() para bloquear cliques atrás
         this.imgVitoria = this.add.image(largura / 2, altura / 2, "corretoFinal")
-            .setDisplaySize(largura, altura).setDepth(100).setVisible(false);
+            .setDisplaySize(largura, altura).setDepth(100).setInteractive().setVisible(false);
 
         const stylePergunta = {
             fontFamily: 'Montserrat', fontSize: '66px', fontStyle: 'bold',
@@ -73,6 +76,7 @@ class BaseSelecionar extends Phaser.Scene {
 
         this.lerTexto(this.perguntaTexto);
         this.textoPergunta.on('pointerdown', () => {
+            if (!this.podeClicar) return; // Evita clicar se a tela de vitória estiver ativa
             this.lerTexto(this.perguntaTexto);
         });
 
@@ -114,7 +118,7 @@ class BaseSelecionar extends Phaser.Scene {
 
         this.btVoltar = this.add.image(180, 180, 'btvoltar').setScale(0.3).setInteractive();
         this.btVoltar.on('pointerdown', () => {
-            // Removida a trava. O botão agora funciona sempre.
+            if (!this.podeClicar) return; // Trava o botão de voltar no fim do jogo
             lupaSelecionarAtiva = false; // Desliga a lupa ao sair
             speechSynthesis.cancel(); 
             this.scene.start('MenuMaterias1');
@@ -127,6 +131,7 @@ class BaseSelecionar extends Phaser.Scene {
         this.botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
 
         this.botaoLupa.on('pointerdown', () => {
+            if (!this.podeClicar) return; // Trava a lupa no fim do jogo
             lupaSelecionarAtiva = !lupaSelecionarAtiva; 
             
             if (lupaSelecionarAtiva) {
@@ -178,8 +183,7 @@ class BaseSelecionar extends Phaser.Scene {
     }
 
     selecionarBotao(indice) {
-        // Removido: if (lupaSelecionarAtiva) return;
-        // Botão agora pode ser selecionado com a lupa ativa
+        if (!this.podeClicar) return; // Trava interações
 
         this.botoesObjetos.forEach((obj) => {
             if (obj.container.input && obj.container.input.enabled) {
@@ -192,8 +196,7 @@ class BaseSelecionar extends Phaser.Scene {
     }
 
     verificarConexao(indiceBolinha) {
-        // Removido: if (lupaSelecionarAtiva) return;
-        // Bolinhas no mapa agora podem ser clicadas com a lupa ativa
+        if (!this.podeClicar) return; // Trava interações
 
         if (this.idSelecionado === null) return;
 
@@ -232,6 +235,7 @@ class BaseSelecionar extends Phaser.Scene {
     }
 
     finalizar() {
+        this.podeClicar = false; // Desativa qualquer clique do usuário no final
         speechSynthesis.cancel(); 
         
         let ganhouNesta = this.errouNestaFase ? 0 : 1;
