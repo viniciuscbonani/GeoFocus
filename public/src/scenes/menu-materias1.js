@@ -22,6 +22,7 @@ class MenuMaterias1 extends Phaser.Scene {
         this.load.image('bot-espaco-urbano', 'assets/botoes/bt-espaco-urbano.png');
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
         this.load.image('btnext', 'assets/botoes/bt-next.png')
+        this.load.image('bolinha-indicadora', 'assets/bolinha-indicadora-materia.png')
     }
 
     /**
@@ -74,8 +75,9 @@ class MenuMaterias1 extends Phaser.Scene {
         this.btNext = this.add.image(9*largura/10, 9*altura/10, 'btvoltar').setScale(0.4).setFlip(true, false).setInteractive();
         //this.btAnt = this.add.image(1*largura/10, 9*altura/10, 'btnext').setScale(0.9).setFlip(true, false);
 
+        this.add.image(largura/2, 9*altura/10, 'bolinha-indicadora');
+
         this.btNext.on('pointerdown', () => {
-            console.log("a")
             this.scene.start("MenuMaterias2")
         })
 
