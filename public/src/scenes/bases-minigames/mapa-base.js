@@ -112,6 +112,8 @@ class BaseMapa extends Phaser.Scene {
 
             const cor = this.textures.getPixel(xLocal, yLocal, this.chaveMapa);
 
+            if (!cor || cor.a < 50) return;
+
             if (cor && cor.g > this.alvoCor.min && cor.g < this.alvoCor.max) {
                 this.somCorreto.play();
                 this.mapa.enable = false; 
