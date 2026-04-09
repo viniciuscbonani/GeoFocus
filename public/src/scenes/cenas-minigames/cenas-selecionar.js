@@ -33,7 +33,7 @@ class SelecionarGeopolitica2 extends BaseSelecionar {
             "assets/mapas/mapa-mundi-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
             [[-235, 87], [188, -195], [24, 140], [218, -50], [326, -85]],
-            "ResultadoGeoPolitica")
+            "ResultadoGeoPolitica2")
     }
 }
 
@@ -51,7 +51,7 @@ class SelecionarGeopolitica3 extends BaseSelecionar {
             "assets/mapas/mapa-mundi-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
             [[-450, -124], [339, -64], [218, -50], [408, -116]],
-            "ResultadoGeoPolitica")
+            "ResultadoGeoPolitica3")
     }
 }
 
@@ -90,7 +90,7 @@ class SelecionarEspacoUrbano2 extends BaseSelecionar {
             "assets/mapas/mapa-brasil-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
             [[101, 175], [107, -2], [176, 71], [33, 309]],
-            "ResultadoEspacoUrbano"
+            "ResultadoEspacoUrbano2"
         )
     }
 }
@@ -109,7 +109,7 @@ class SelecionarEspacoUrbano3 extends BaseSelecionar {
             "assets/mapas/mapa-brasil-verde.png",
             [[350, 100], [350, 100], [350, 100], [350, 100]],
             [[101, 175], [107, -2], [259, -203], [177, 135]],
-            "ResultadoEspacoUrbano"
+            "ResultadoEspacoUrbano3"
         )
     }
 }
@@ -151,7 +151,7 @@ class SelecionarGeoFisica2 extends BaseSelecionar {
             "assets/mapas/mapa-brasil-biomas2.png",
             [[350, 100], [350, 100], [350, 100], [350, 100], [350, 100]],
             [[294, -130], [148, 0], [233, 151], [-39, 84], [28, 345]],
-            "ResultadoGeofisica"
+            "ResultadoGeofisica2"
         )
     }
 }
@@ -176,7 +176,7 @@ class SelecionarGeoFisica3 extends BaseSelecionar {
                 [222, -111],
                 [30, 241],
             ],
-            "ResultadoGeofisica"
+            "ResultadoGeofisica3"
         );
     }
 }
@@ -226,7 +226,7 @@ class SelecionarAgrario2 extends BaseSelecionar {
                 [28, 345],   // Pampa
                 [148, 0]    // Cerrado
             ],
-            "ResultadoAgricultura"
+            "ResultadoAgricultura2"
         );
     }
 }
@@ -251,7 +251,7 @@ class SelecionarAgrario3 extends BaseSelecionar {
                 [151, 102],  // Algodão (Sudeste - bolinha no preto)
                 [33, 241]   // Uva (Sul - bolinha no amarelo)
             ],
-            "ResultadoAgricultura" 
+            "ResultadoAgricultura3" 
         );
     }
 }
@@ -303,7 +303,7 @@ class SelecionarIndustria2 extends BaseSelecionar {
                 [24, 249],  // Sul: Forte em calçados, móveis e tecidos.
                 [-120, -150] // Norte: Zona Franca de Manaus (eletrônicos).
             ],
-            "ResultadoIndustria" 
+            "ResultadoIndustria2" 
         );
     }
 }
@@ -355,7 +355,7 @@ class SelecionarMeioAmbiente2 extends BaseSelecionar {
                 [24, 249],  
                 [221, -116] 
             ],
-            "ResultadoMeioAmbiente" 
+            "ResultadoMeioAmbiente2" 
         );
     }
 }
@@ -380,7 +380,7 @@ class SelecionarMeioAmbiente3 extends BaseSelecionar {
                 [140, 130],  // Urbana: Rio de Janeiro / São Paulo
                 [221, -116]   // Desertificação: Interior do Ceará / Bahia
             ],
-            "ResultadoMeioAmbiente"
+            "ResultadoMeioAmbiente3"
         );
     }
 }
