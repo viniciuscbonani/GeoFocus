@@ -1,18 +1,18 @@
 # Inteli - Instituto de Tecnologia e Liderança 
 
 <p align="center">
-<a href= "https://www.inteli.edu.br/"><img src="assets/inteli.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=40% height=40%></a>
+<a href= "https://www.inteli.edu.br/"><img src="documents/assets/assets1/inteli.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=40% height=40%></a>
 </p>
 
 <br>
 
-# Nome do projeto
+# GeoFocus
 
-## Nome do grupo
+## Mundo ao Olhar
 
 ## 👨‍🎓 Integrantes: 
-- <a href="https://www.linkedin.com/in/ana-clara-pelegrini-5855303b3//">Ana Pelegrini</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Augusto Cadena</a>
+- <a href="https://www.linkedin.com/in/ana-clara-pelegrini-5855303b3/">Ana Pelegrini</a>
+- <a href="https://www.linkedin.com/in/augusto-de-castro-cadena-259555401/">Augusto Cadena</a>
 - <a href="https://www.linkedin.com/in/felipedreifus/">Felipe Dreifus</a> 
 - <a href="https://www.linkedin.com/in/gabriel-gregory/">Gabriel Gregory</a> 
 - <a href="https://www.linkedin.com/in/rafael-yto-00b5453b0/">Rafael Yto</a>
