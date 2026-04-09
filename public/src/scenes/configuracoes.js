@@ -91,8 +91,8 @@ class CenaConfiguracoes extends Phaser.Scene {
             ), Phaser.Geom.Rectangle.Contains
         );
 
-        // Adiciona o texto "AUDIO" sobre o botão
-        let txtAudio = this.add.text(posAudioX, posAudioY, 'AUDIO', quizTextStyle)
+        // Adiciona o texto "ÁUDIO" sobre o botão
+        let txtAudio = this.add.text(posAudioX, posAudioY, 'ÁUDIO', quizTextStyle)
             .setOrigin(0.5) // Centraliza o texto
             .setInteractive();
 
