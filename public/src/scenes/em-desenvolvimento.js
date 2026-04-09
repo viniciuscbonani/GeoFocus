@@ -1,3 +1,5 @@
+// Cena usada para indicar que uma funcionalidade ou fase está em desenvolvimento, com um botão para retornar ao menu principal.
+
 /**
  * @class EmDesenvolvimento
  * @extends Phaser.Scene
