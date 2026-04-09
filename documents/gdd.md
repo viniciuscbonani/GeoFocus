@@ -1318,7 +1318,56 @@ Já os pontos negativos foram diversos, porém quase todos eles apontam um mesmo
 
 ### 5.2.2 Melhorias
 
-*Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
+Com base nos testes de jogabilidade realizados, foi possível identificar padrões claros nos feedbacks dos usuários, permitindo a elaboração de um plano de melhorias focado principalmente em usabilidade, clareza de interface e experiência do usuário (UX).
+
+**1. Problema: Baixa clareza dos elementos interativos**
+
+Diversos usuários relataram dificuldade em identificar elementos clicáveis e entender ações básicas, como clicar no mapa ou trocar de telas. Isso pode gerar confusão inicial, prejudicar a imersão e aumentar a frustração do jogador, especialmente no início da experiência.
+
+Possíveis melhorias:
+Padronizar botões com cores mais contrastantes, implementar um cursor diferenciado que garanta o entendimento do usuário. Além disso, a adição de ícones indicativos da passagem de telas, como no menu matérias, onde o objetivo é adicionar ícones que representem a posição do usuário em relação as telas.
+
+**2. Problema: Botão “Próximo” pouco visível**
+
+Múltiplos usuários relataram dificuldade em localizar o botão. Isso interrompe o fluxo do jogo e gera incerteza após completar uma ação.
+
+Possíveis melhorias:
+Refazer o design do botão, padronizando e aumentando o contraste. Ademais, evidencia-se a necessidade de reajustar a posição dos ícones na tela para que seja possível aumentar o tamanho do botão.
+
+**3. Problema: Função da “lupa” não compreendida ou pouco efetiva**
+
+Vários usuários não entenderam o propósito da ferramenta ou acharam a mecânica pouco efetiva. Como impacto nota-se a funcionalidade subutilizada, reduzindo acessibilidade e compreensão dos ícones quando necessário.
+
+Possíveis melhorias:
+Inserir explicação direta no tutorial de como a ferramenta funciona, além de melhorar a dinâmica da lupa, como aumentar o zoom implementado e tornar os ícones cliáveis enquanto essa estiver acionada.
+
+
+**4. Problema: Falta de onboarding (explicação inicial do jogo)**
+
+Usuários não entenderam mecânicas como uso da lupa ou sistema de progressão. Isso dificulta o aprendizado inicial e pode afastar jogadores menos experientes.
+
+Possíveis melhorias:
+Criar um tutorial inicial guiado (onboarding) com instruções passo a passo, incluindo a explicação de dinâmicas específicas como a lupa, que gerou diversas dúvidas.
+
+
+
+**5. Problema: Falta de feedback pedagógico com a explicação do conteúdo**
+
+Usuários sugeriram melhorias no retorno das ações e explicações de conteúdo. Isso reduz engajamento e valor educativo do jogo.
+
+Possíveis melhorias: 
+Tornar claro o objetivo de concretizar e testar o conhecimento adquirido por meio de aulas, uma vez que o jogo funciona por intermédio de questões de geografia baseado no conteúdo já estudado, ou seja, apenas coloca sob teste o conhecimento adquirido.
+
+
+**Conclusão do Plano**
+
+Os testes evidenciaram que o jogo possui uma base sólida em termos de conteúdo e proposta, porém necessita melhorias significativas na experiência do usuário, principalmente na clareza das interações. Dessa forma, as prioridades de desenvolvimento devem focar em:
+
+- Tutorial do jogo com instruções claras.
+- Melhoria da interface e identificação de elementos interativos
+- Aprimoramento das mecânicas (arrastar, lupa, navegação)
+
+A implementação dessas melhorias tende a aumentar significativamente a usabilidade, acessibilidade e satisfação geral dos jogadores, elevando o potencial do projeto GeoFocus.
 
 # 6. Conclusões e trabalhos futuros (sprint 5) <a id="c6"></a>
 
