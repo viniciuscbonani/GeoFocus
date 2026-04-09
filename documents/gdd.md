@@ -1176,7 +1176,58 @@ No entanto, os testes também evidenciaram um ponto que necessita de ajuste para
 
 ## 4.5. Revisão do MVP (sprint 5)
 
-*Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
+   Neste estágio de aprimoramento, otimizamos diversos aspectos do projeto, incluindo a 
+   estética, a experiência do jogador (UX) e a estabilidade das mecânicas, como a adição da Logo na Tela Inicial, e a remoção da Lupa no menu de fases, que agora conta com uma lógica de desbloqueio progressivo, de modo que faz-se necessário conseguir ao menos 2 estrelas antes de acessar a próxima fase.
+
+   Sendo assim, segue abaixo a lista dos refinamentos do MVP(Produto Mínimo Viável) que o time realizou, com a representação visual dessas mudanças
+
+   - Adição do ícone do logo na tela inicial
+   - Adição de um sistema de bloqueamento de fases
+   - Implementação visual de um mecanismo de identificação da página atual com pontos de navegação na parte inferior da tela
+   - Alteração do botão de próximo e voltar da pagina menu de matérias
+   - Adição de uma nova tela de configurações
+   - Implementação de uma página de tutoriais
+   - Nova página 2 dos tutoriais
+   - Organização do Flow de cenas
+
+   <div align = 'center'>
+<p align = 'center'> Logo na tela inicial do jogo.</p>
+	<img src ="assets/assets1/logoo.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
+   <div align = 'center'>
+<p align = 'center'> Bloqueamento de fases.</p>
+	<img src ="assets/assets1/bloqueamento.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
+   <div align = 'center'>
+<p align = 'center'> Identificação da pagina atual.</p>
+	<img src ="assets/assets1/identificação.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
+
+   <div align = 'center'>
+<p align = 'center'> Botão voltar.</p>
+	<img src ="assets/assets1/bvoltar.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
+   <div align = 'center'>
+<p align = 'center'> Botão próximo.</p>
+	<img src ="assets/assets1/proximo.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
+   <div align = 'center'>
+<p align = 'center'> Tela nova configurações.</p>
+	<img src ="assets/assets1/telaconfig.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
+
 
 # 5. Testes <a id="c5"></a>
 
