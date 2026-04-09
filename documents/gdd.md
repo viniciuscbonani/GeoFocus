@@ -4,18 +4,17 @@
 
 # GDD - Game Design Document - Módulo 1 - Inteli
 
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
 
-## Nome do Grupo
+## Mundo ao Olhar
 
 #### Nomes dos integrantes do grupo
 
-- Ana Clara Tenório Pelegrini
-- Augusto de Castro Cadena
-- Felipe Dreifus
-- Gabriel Gandia Gregory
-- Rafael Seiji Yto
-- Vinícius Corrêa Bonani
+- <a href="https://www.linkedin.com/in/ana-clara-pelegrini-5855303b3/">Ana Pelegrini</a>
+- <a href="https://www.linkedin.com/in/augusto-de-castro-cadena-259555401/">Augusto Cadena</a>
+- <a href="https://www.linkedin.com/in/felipedreifus/">Felipe Dreifus</a> 
+- <a href="https://www.linkedin.com/in/gabriel-gregory/">Gabriel Gregory</a> 
+- <a href="https://www.linkedin.com/in/rafael-yto-00b5453b0/">Rafael Yto</a>
+- <a href="https://www.linkedin.com/in/vinicius-correa-bonani/">Vinicius Bonani</a> 
 
 ## Sumário
 
@@ -32,8 +31,6 @@
 [6. Conclusões e trabalhos futuros](#c6)
 
 [7. Referências](#c7)
-
-[Anexos](#c8)
 
 <br>
 
@@ -79,6 +76,7 @@ Em relação às oportunidades externas, o contexto educacional contemporâneo a
 Por outro lado, também existem ameaças externas que podem impactar o potencial de implementação e disseminação do projeto. Um dos principais desafios é a possibilidade de resistência ou dificuldade de adoção em instituições educacionais que ainda não priorizam políticas de inclusão e acessibilidade em suas práticas pedagógicas. Além disso, projetos que dependem, direta ou indiretamente, de políticas públicas ou financiamento institucional podem sofrer impactos decorrentes de mudanças no cenário político ou na distribuição de recursos voltados à educação e à inovação. Dessa forma, a continuidade e expansão de iniciativas como o GeoFocus podem estar sujeitas a fatores externos que não estão diretamente sob o controle da equipe de desenvolvimento.
 
 De maneira geral, a análise SWOT indica que o projeto apresenta bases conceituais sólidas e um posicionamento inovador no campo da educação digital acessível. Entretanto, sua consolidação dependerá da capacidade de aproveitar as oportunidades existentes no cenário educacional contemporâneo, ao mesmo tempo em que busca mitigar limitações estruturais e possíveis barreiras institucionais.
+
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
 **Missão:**
@@ -88,7 +86,7 @@ A missão da GeoFocus é democratizar o acesso à educação em Geografia por me
 Por meio da GeoFocus, busca-se tornar a educação verdadeiramente acessível, promovendo a inclusão de pessoas com diferentes deficiências através da implementação da solução no maior número possível de instituições de ensino.
 
 **Valores:**
-Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e aprendizado. Fatores que representam perfeitamente nosso desejo de implementar de forma divertida a acessibilidade adequada na vida acadêmica do nosso público alvo.
+Os valores da Geofocus são a inclusão, inovação, integração de mecânicas e aprendizado. Fatores que representam perfeitamente nosso desejo de implementar de forma divertida a acessibilidade adequada na vida acadêmica do nosso público alvo.
 
 
 ### 1.1.4. Proposta de Valor (sprint 4)
@@ -142,88 +140,69 @@ Referências na seção 7
 
 **1. Objetivos Estratégicos**
 
-• Promover aprendizagem de Geografia de forma acessível para estudantes do Ensino Médio com baixa visão, utilizando interação via eye tracker.
+- Promover aprendizagem de Geografia de forma acessível para estudantes do Ensino Médio com baixa visão, utilizando interação via eye tracker.
 
-• Reduzir o esforço cognitivo e visual no processo de aprendizagem por meio de uma interface simplificada, com alto contraste e organização visual adequada.
+- Reduzir o esforço cognitivo e visual no processo de aprendizagem por meio de uma interface simplificada, com alto contraste e organização visual adequada.
 
-• Garantir uma experiência educacional inclusiva, interativa e centrada no usuário, alinhada aos princípios de acessibilidade e design universal.
+- Garantir uma experiência educacional inclusiva, interativa e centrada no usuário, alinhada aos princípios de acessibilidade e design universal.
 
-• Desenvolver um recurso pedagógico digital que auxilie professores no ensino de conteúdos geográficos de forma mais engajadora e eficaz.
+- Desenvolver um recurso pedagógico digital que auxilie professores no ensino de conteúdos geográficos de forma mais engajadora e eficaz.
 
 **2. Metas SMART**
 
+- Alcançar taxa de conclusão de atividades ≥ 80% no protótipo funcional do jogo até o fim do primeiro mês de uso.
 
-• Alcançar taxa de conclusão de atividades ≥ 80% no protótipo funcional do jogo até o fim do primeiro mês de uso.
+- Garantir que pelo menos 90% dos usuários consigam navegar entre telas e iniciar atividades utilizando exclusivamente o eye tracker após o primeiro uso.
 
+- Garantir que 100% dos usuários consigam navegar entre telas e iniciar atividades utilizando exclusivamente o eye tracker, sem ajuda externa, no produto final.
 
+- Desenvolver e integrar um banco com no mínimo 50 questões de Geografia, distribuídas em diferentes níveis de dificuldade, no sistema do MVP.
 
+- Assegurar que 100% das telas do sistema atendam aos critérios básicos de acessibilidade visual (alto contraste, legibilidade e organização) até a fase final de validação.
 
-• Garantir que pelo menos 90% dos usuários consigam navegar entre telas e iniciar atividades utilizando exclusivamente o eye tracker após o primeiro uso.
-
-
-
-
-• Garantir que 100% dos usuários consigam navegar entre telas e iniciar atividades utilizando exclusivamente o eye tracker, sem ajuda externa, no produto final.
-
-
-
-
-• Desenvolver e integrar um banco com no mínimo 50 questões de Geografia, distribuídas em diferentes níveis de dificuldade, no sistema do MVP.
-
-
-
-
-• Assegurar que 100% das telas do sistema atendam aos critérios básicos de acessibilidade visual (alto contraste, legibilidade e organização) até a fase final de validação.
-
-
-• Implementar 3 mecânicas jogáveis distintas (quiz, mapas interativos e atividades de associação) totalmente funcionais e integradas ao sistema até a sprint 4.
+- Implementar 3 mecânicas jogáveis distintas (quiz, mapas interativos e atividades de associação) totalmente funcionais e integradas ao sistema até a sprint 4.
 
 
 **3. Indicadores (KPIs) e metas associadas.**
 
 
-• Taxa de conclusão de atividades (%). \
- -≥ 80% de conclusão no protótipo final.
+- Taxa de conclusão de atividades (%). \
+≥ 80% de conclusão no protótipo final.
 
 
-• Taxa de sucesso na navegação do MVP (%). \
- -≥ 90% dos usuários navegando sem auxílio após o primeiro uso do MVP
+- Taxa de sucesso na navegação do MVP (%). \
+≥ 90% dos usuários navegando sem auxílio após o primeiro uso do MVP
 
 
-• Taxa de sucesso na navegação do Produto final (%). \
--100% dos usuários navegando sem auxílio no Produto final (após refinamentos).
+- Taxa de sucesso na navegação do Produto final (%). \
+100% dos usuários navegando sem auxílio no Produto final (após refinamentos).
 
-• Quantidade de questões implementadas (n). \
--≥ 50 questões inseridas no sistema do MVP.
+- Quantidade de questões implementadas (n). \
+≥ 50 questões inseridas no sistema do MVP.
 
 
-• Nível de conformidade com acessibilidade (%). \
--100% das telas atendendo aos critérios de acessibilidade visual desde a primeira sprint.
+- Nível de conformidade com acessibilidade (%). \
+100% das telas atendendo aos critérios de acessibilidade visual desde a primeira sprint.
 
-• Cobertura de mecânicas implementadas. (%) \
- -100% das mecânicas planejadas e implementadas até a sprint 4.
+- Cobertura de mecânicas implementadas. (%) \
+100% das mecânicas planejadas e implementadas até a sprint 4.
 
-• Taxa de erro na interação (%).\
- -≤ 5% de erros durante a interação com eyetracker no MVP.
+- Taxa de erro na interação (%).\
+≤ 5% de erros durante a interação com eyetracker no MVP.
 
-• Tempo médio para conclusão das atividades (minutos). \
--≤ 3 minutos por atividade.
+- Tempo médio para conclusão das atividades (minutos). \
+≤ 3 minutos por atividade.
 
-• Estabilidade do sistema (nº de falhas críticas). \
--≤ 5 falhas críticas no fluxo completo do MVP e 0 falhas após refinamento.
+- Estabilidade do sistema (nº de falhas críticas). \
+≤ 5 falhas críticas no fluxo completo do MVP e 0 falhas após refinamento.
 
-• Nível de satisfação dos usuários (%). \
--≥ 95% de avaliação positiva em testes com usuários.
+- Nível de satisfação dos usuários (%). \
+≥ 95% de avaliação positiva em testes com usuários.
 
 
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
-*Posicione aqui a lista de requisitos levantados para o projeto, sejam pedidos do parceiro ou invenções do grupo. Descreva-os de forma objetiva, de modo que seja possível entender claramente como implementá-los tecnicamente.*
-
-*ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUM REQUISITO MUDAR EM SEU PROJETO*
-
-*Exemplo de tabela de requisitos*
 \# | Requisitos  
 --- | ---
 1 | O jogo deve apresentar alto contraste, possibilidade de ajuste de cores e elementos gráficos ampliados e simplificados para crianças com baixa visão. 
@@ -296,7 +275,7 @@ A substituição de um avatar por uma interface funcional reduz a complexidade p
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-*\<opcional\> Se existirem coadjuvantes ou vilões, aqui é o local para descrevê-los e ilustrá-los. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes. Caso não existam NPCs, remova esta seção.*
+Não se aplica.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
@@ -310,35 +289,35 @@ A verdadeira representatividade do projeto reside no fato de sua concepção ser
 
 No nosso projeto existem as telas essenciais para o funcionamento do jogo, que podem ser apresentadas detalhadamente e respectivamente no diagrama de cenas (seção 3.5). No entanto, evidenciamos abaixo como as locações principais possíveis no jogo:
 
-    - Tela inicial 
+- Tela inicial 
 
-    - Tela de configurações
+- Tela de configurações
 
-    - Cena com a divisão de conteúdos
+- Cena com a divisão de conteúdos
 
-    - Cena das fases dentro de um conteúdo específico
+- Cena das fases dentro de um conteúdo específico
 
-    - Mini-games (quizzes e mapas detalhados abaixo)
+- Mini-games (quizzes e mapas detalhados abaixo)
 
-    - Tela de confirmação
+- Tela de confirmação
 
-    - Tela com o feedback de correto ou incorreto
+- Tela com o feedback de correto ou incorreto
 
-    - Cena que apresenta a quantidade de estrelas recebida na fase ou no conteúdo inteiro.
+- Cena que apresenta a quantidade de estrelas recebida na fase ou no conteúdo inteiro.
 
 Como dito acima, é possível reconhecer dentro do nosso projeto completo, em alguns mini-games específicos, mapas que contam com alto contraste, contornos detalhados e poucos elementos visuais que não sobrecarreguem o jogador, permitindo navegação por eyetracker. Abaixo destacamos alguns desses mapas e o que contemplam.
 
-    - Continentes: Américas, África, Europa, Ásia, Oceania e Antártida.
+- Continentes: Américas, África, Europa, Ásia, Oceania e Antártida.
 
-    - Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar).
+- Mapas Temáticos: Mapa de climas (equatorial, tropical, desértico, temperado e polar).
 
-    - Mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias).
+- Mapa de biomas (florestas tropicais, savanas, desertos, tundras, taigas e pradarias).
 
-    - Atividade que utiliza um mapa para relacionar as massas de ar que atuam no Brasil com sua posição expecífica.
+- Atividade que utiliza um mapa para relacionar as massas de ar que atuam no Brasil com sua posição expecífica.
 
-    - Mapa político simplificado: Divisão por países e continentes com visual acessível.
+- Mapa político simplificado: Divisão por países e continentes com visual acessível.
 
-    - Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência. Utilizados, principalmente, na disciplina geopolítica.
+- Mapas de apoio: Blocos econômicos, organizações internacionais, áreas de conflito e regiões de influência. Utilizados, principalmente, na disciplina geopolítica.
 
 Dentro dos quizzes, não há a implementação de imagens. Optamos por deixar a tela completamente visível no que diz respeito à acessibilidade devido a dificuldade de vários usuários do nosso público-alvo. Assim, padronizamos todas as questões de quiz por meio de recomendações das parceiras, como manter 4 alternativas, design simples e contraste entre os ícones. 
     
@@ -349,9 +328,7 @@ No jogo Geo Focus, não há movimentação de personagens dentro de um ambiente
 
 ### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
 
-*\<opcional\> Descreva diferentes condições de clima que podem afetar o mundo e as fases, se aplicável*
-
-*Caso seja relevante, descreva como o tempo passa, se ele é um fator limitante ao jogo (ex. contagem de tempo para terminar uma fase)*
+Não se aplica.
 
 ### 3.3.4. Concept Art (sprint 2)
 
@@ -399,24 +376,13 @@ Referências na seção 7.
 
 ### 3.4.1. Inventário
 
-*\<opcional\> Caso seu jogo utilize itens ou poderes para os personagens obterem, descreva-os aqui, indicando títulos, imagens, meios de obtenção e funções no jogo. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
-
-*Exemplo de tabela*
 \# | item |  | como obter | função | efeito sonoro
 --- | --- | --- | --- | --- | ---
 1 | moeda | <img src="assets/assets1/estrela.png"> | para obtê-la o jogador depende do seu desempenho individual na fase | será necessário ao mínimo 2 estrelas para o jogador avançar de fase | dependendo do número de estrelas que o jogador ganhar, ele receberá um feedback sonoro diferente
-2 | ...
 
 ### 3.4.2. Bestiário
 
-*\<opcional\> Caso seu jogo tenha inimigos, descreva-os aqui, indicando nomes, imagens, momentos de aparição, funções e impactos no jogo. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
-
-*Exemplo de tabela*
-\# | inimigo |  | ocorrências | função | impacto | efeito sonoro
---- | --- | --- | --- | --- | --- | ---
-1 | robô terrestre | <img src="assets/assets1/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
-2 | robô voador | <img src="assets/assets1/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
-3 | ... 
+Não se aplica.
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
@@ -467,12 +433,12 @@ Cada pergunta é apresentada de forma clara e objetiva, com quatro alternativas.
 O sistema fornece feedback imediato após cada resposta. Em caso de erro, o jogador permanece na mesma questão até acertar, reforçando o conteúdo.
 Ao concluir todas as perguntas da fase, o sistema direciona o jogador para uma tela de finalização, com opções de continuar para novas fases ou retornar ao menu principal, garantindo continuidade da experiência e evitando falhas de fluxo identificadas anteriormente.
 
-Jogo 3 – Associação Geográfica no Mapa (Arrastar com o Olhar)
+Jogo 3 – Associação Geográfica no Mapa (Associar com o Olhar)
 Este jogo tem como objetivo desenvolver o reconhecimento espacial por meio da associação entre elementos geográficos e suas localizações no mapa.
-Durante a atividade, o jogador deve posicionar corretamente elementos (como nomes de regiões, países ou biomas) em áreas específicas do mapa. A interação ocorre por meio de um sistema de “arrastar e soltar” utilizando o olhar: o jogador fixa o olhar no elemento, “seleciona” e direciona até a área correspondente.
-Após o posicionamento, o sistema valida automaticamente a ação. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente. A fase avança apenas após o acerto.
+Durante a atividade, o jogador deve conectar corretamente elementos (como nomes de regiões, países ou biomas) em áreas específicas do mapa. A interação ocorre por meio de um sistema de seleção: o jogador fixa o olhar no elemento, "marca" e depois seleciona a área correspondente.
+Após a conexão, o sistema valida automaticamente a ação. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente. A fase avança apenas após o acerto.
 O design prioriza acessibilidade, com elementos grandes, contraste elevado e baixa poluição visual. Ao concluir todos os itens, o jogador avança para novas fases ou níveis com maior complexidade.
-Considerações gerais sobre as regras: As regras do jogo foram estruturadas para garantir três pilares principais: acessibilidade, clareza e aprendizagem progressiva. A ausência de penalização por erro e a exigência de acerto para progressão reforçam o caráter educativo da proposta.
+Considerações gerais sobre as regras: As regras do jogo foram estruturadas para garantir três pilares principais: acessibilidade, clareza e aprendizagem progressiva. 
 Além disso, a padronização das interações entre os diferentes jogos contribui para a previsibilidade da experiência, reduzindo a curva de aprendizado da interface.
 Por fim, o sistema de navegação foi ajustado para garantir continuidade da experiência, evitando interrupções e assegurando que todas as ações do jogador resultem em respostas claras do sistema.
 
@@ -487,7 +453,7 @@ O funcionamento do jogo é estruturado a partir de três tipos principais de int
 O fluxo do jogo segue uma sequência linear e organizada, iniciando na tela principal, passando pelo menu de temas, pela seleção de fases e, em seguida, pela execução da atividade escolhida. Após a conclusão de cada fase, o jogador é direcionado para uma tela de avaliação baseada em estrelas, que representa de forma visual o seu desempenho. Essa tela funciona como um elemento fundamental de continuidade da navegação, oferecendo opções claras, como avançar para a próxima fase ou retornar ao menu de conteúdos, evitando interrupções no fluxo e garantindo uma experiência contínua.
 Na mecânica de quiz, o jogador recebe uma pergunta relacionada ao conteúdo do tema selecionado, apresentada no centro da tela, acompanhada de até quatro alternativas. A seleção da resposta é realizada por meio da fixação do olhar sobre a alternativa desejada. Após o tempo de dwell, o sistema confirma automaticamente a escolha e apresenta feedback imediato. Caso a resposta esteja incorreta, o jogador permanece na mesma pergunta e pode tentar novamente, sendo permitido avançar apenas após o acerto. Essa lógica reforça o processo de aprendizagem, garantindo que o conteúdo seja compreendido antes da progressão.
 Na mecânica de seleção no mapa, o jogador deve identificar corretamente uma área geográfica a partir de um mapa simplificado. O mapa é apresentado com regiões amplas e bem definidas, facilitando a interação por meio do eyetracker. O jogador observa a pergunta e seleciona a área correspondente fixando o olhar sobre a região. O sistema valida a resposta imediatamente e, em caso de erro, permite novas tentativas até que a seleção correta seja realizada. Essa mecânica contribui para o desenvolvimento do reconhecimento espacial e da associação entre conceitos e localização geográfica.
-Já na mecânica de associação espacial, o jogador precisa relacionar elementos geográficos às suas posições corretas no mapa. Os elementos são apresentados em áreas laterais e selecionados por meio da fixação do olhar. Em seguida, o jogador direciona o olhar até a área correspondente no mapa, simulando um movimento de arrastar e soltar. Após o posicionamento, o sistema verifica automaticamente se a ação está correta. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente, sendo permitido avançar apenas após o acerto. Essa mecânica estimula a compreensão espacial e a relação entre diferentes informações geográficas.
+Já na mecânica de associação espacial, o jogador precisa relacionar elementos geográficos às suas posições corretas no mapa. Os elementos são apresentados em áreas laterais e selecionados por meio da fixação do olhar. Em seguida, o jogador direciona o olhar até a área correspondente no mapa e a escolhe. Após a conexão, o sistema verifica automaticamente se a ação está correta. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente, sendo permitido avançar apenas após o acerto. Essa mecânica estimula a compreensão espacial e a relação entre diferentes informações geográficas.
 O comando principal do sistema é a fixação do olhar, não sendo necessário o uso de combinações de comandos ou interações complexas. Essa decisão foi tomada para garantir simplicidade, acessibilidade e menor esforço visual. Além disso, o sistema oferece feedback visual e sonoro imediato para todas as ações, permitindo que o jogador compreenda claramente o resultado de suas interações.
 De forma geral, as mecânicas do jogo foram projetadas para equilibrar acessibilidade, clareza e aprendizagem. A padronização das interações, aliada à estrutura linear de navegação, contribui para uma experiência mais intuitiva e consistente, garantindo que o jogador possa focar no conteúdo sem dificuldades relacionadas ao uso da interface.
 
@@ -1365,8 +1331,3 @@ Human-Computer Interaction (campo teórico geral que sustenta métricas como tem
 **Referências seção 3.3.5:**
 Som correto: https://freesound.org/s/456162/
 Som incorreto: https://freesound.org/s/572936/
-
-
-# Anexos <a id="c8"></a>
-
-*Inclua aqui quaisquer complementos para seu projeto, como diagramas, imagens, tabelas etc. Organize em sub-tópicos utilizando headings menores (use ## ou ### para isso)*
