@@ -1209,18 +1209,112 @@ No entanto, os testes também evidenciaram um ponto que necessita de ajuste para
 
 ### 5.2.1 Registros de testes
 
-*Descreva nesta seção as sessões de teste/entrevista com diferentes jogadores. Registre cada teste conforme o template a seguir.*
+Os testadores estão apresentados na tabela com nomes fictícios, para manter a privacidade das suas identidades.
 
-Nome | João Jonas (use nomes fictícios)
+
+Nome | Isadora Nassandra
 --- | ---
-Já possuía experiência prévia com games? | sim, é um jogador casual
-Conseguiu iniciar o jogo? | sim
-Entendeu as regras e mecânicas do jogo? | entendeu as regras, mas sobre as mecânicas, apenas as essenciais, não explorou os comandos complexos
-Conseguiu progredir no jogo? | sim, sem dificuldades  
-Apresentou dificuldades? | Não, conseguiu jogar com facilidade e afirmou ser fácil
-Que nota deu ao jogo? | 9.0
-O que gostou no jogo? | Gostou  de como o jogo vai ficando mais difícil ao longo do tempo sem deixar de ser divertido
-O que poderia melhorar no jogo? | A responsividade do personagem aos controles, disse que havia um pouco de atraso desde o momento do comando até a resposta do personagem
+Já possuía experiência prévia com games? | Sim
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Não
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 6/10
+O que gostou no jogo? | Gostou das matérias abordadas nas questões.
+O que poderia melhorar no jogo? | Facilitar a identificação do que é clicável e explicar que o jogador deve clicar no mapa.
+
+
+Nome | Ferdinando Eduardo
+--- | ---
+Já possuía experiência prévia com games? | Sim
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Sim
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 9/10
+O que gostou no jogo? | Gostou do assunto abordado nas questões.
+O que poderia melhorar no jogo? | Facilitar a identificação do botão "próximo".
+
+
+Nome | Heitor Belmont
+--- | ---
+Já possuía experiência prévia com games? | Sim
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Sim
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 10/10
+O que gostou no jogo? | A dinâmica dos quizes.
+O que poderia melhorar no jogo? | Facilitar a identificação do botão "próximo" e explicar o botão "lupa" no jogo.
+
+
+Nome | Daniel Tenêncio
+--- | ---
+Já possuía experiência prévia com games? | Sim
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Sim
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 7/10
+O que gostou no jogo? | Os efeitos sonoros.
+O que poderia melhorar no jogo? | Facilitar o uso da mecânica de "arrastar".
+
+
+Nome | Bernardo Ezequiel
+--- | ---
+Já possuía experiência prévia com games? | Um pouco
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Sim, exceto a "lupa"
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 8/10
+O que gostou no jogo? | Uma dinâmica divertida.
+O que poderia melhorar no jogo? | O jogo deveria explicar o conteúdo.
+
+
+Nome | Maurício Fabiano
+--- | ---
+Já possuía experiência prévia com games? | Sim
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Sim
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 8/10
+O que gostou no jogo? | Do design minimalista e ícones.
+O que poderia melhorar no jogo? | A lupa, o feedback de áudio e do feedback de matéria.
+
+
+Nome | Rogério Ligma
+--- | ---
+Já possuía experiência prévia com games? | Um pouco
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Sim
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 8/10
+O que gostou no jogo? | Do design minimalista, do quiz e da dinâmica de jogo.
+O que poderia melhorar no jogo? | As palavras serem maiores, a lupa precisa aumentar muito mais os elementos e as perguntas serem mais difíceis.
+
+
+Nome | Austin Arivaldo
+--- | ---
+Já possuía experiência prévia com games? | Um pouco
+Conseguiu iniciar o jogo? | Sim
+Conseguiu identificar claramente os principais elementos do jogo? | Sim
+Conseguiu progredir no jogo? | Sim
+Achou que as fases condizem com o conteúdo de Ensino Médio? | Sim
+Que nota deu ao jogo? | 9/10
+O que gostou no jogo? | Do feedback de "estrelas" e das cores.
+O que poderia melhorar no jogo? | O botão de próxima matéria e o jogo de arrastar não é tão intuitivo.
+
+
+Após os playtests realizados por estudantes do INTELI não pertencentes ao nosso grupo, conseguimos adquirir feedbacks muito úteis sobre diversos aspectos do nosso projeto.
+É importante ressaltar que os testadores experienciaram o jogo sem um contexto prévio; ou seja, eles não foram informados sobre o propósito do projeto e seu público-alvo.
+
+Os elogios mais prevalentes que recebemos tratam-se da dinâmica geral do jogo (estrutura de fases, flow ou dinâmica das fases, por exemplo), dos conteúdos pedagógicos que abordamos (as 6 matérias de geografia) e da identidade visual (design minimalista e uso das cores).
+
+Já os pontos negativos foram diversos, porém quase todos eles apontam um mesmo problema em comum, que é a clareza e identificação de elementos do jogo. Isso se deu pela falta de indicações de onde alguns botões estão localizados na tela e a ausência de explicações sobre o propósito de alguns elementos, como o funcionamento da “lupa” e a mecânica de “arrastar” presente em fases que utilizam o mapa.
+
 
 ### 5.2.2 Melhorias
 
