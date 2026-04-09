@@ -20,7 +20,7 @@ class SelecionarGeopolitica1 extends BaseSelecionar {
      */
     constructor(chaveCena, perguntaTexto, opcoesTexto, chaveMapa, caminhoArquivo, tamanhos, pontosPos, proximaFase,) {
         super("SelecionarGeopolitica1",
-            "ASSOCIE AS ORGANIZAÇÕES \nINTERNACIONAIS ÀS SUAS SEDES", // Pergunta da atividade
+            "ASSOCIE AS ORGANIZAÇÕES \nINTERNACIONAIS ÀS SEDES", // Pergunta da atividade
             [ // Opções a serem associadas (botões arrastáveis)
                 "ONU", // Organização das Nações Unidas
                 "OTAN", // Organização do Tratado do Atlântico Norte
@@ -115,7 +115,7 @@ class SelecionarEspacoUrbano1 extends BaseSelecionar {
      */
     constructor(chaveCena, perguntaTexto, opcoesTexto, chaveMapa, caminhoArquivo, tamanhos, pontosPos, proximaFase) {
         super("SelecionarEspacoUrbano1",
-            "ASSOCIE AS CIDADES PORTUÁRIAS", // Pergunta da atividade
+            "ASSOCIE AS CIDADES \nPORTUÁRIAS", // Pergunta da atividade
             [ // Cidades portuárias brasileiras
                 "SANTOS", // Porto de Santos, SP
                 "RECIFE", // Porto de Recife, PE
@@ -242,7 +242,7 @@ class SelecionarGeoFisica2 extends BaseSelecionar {
      */
     constructor(chaveCena, perguntaTexto, opcoesTexto, chaveMapa, caminhoArquivo, tamanhos, pontosPos, proximaFase) {
         super("SelecionarGeoFisica2",
-            "ASSOCIE OS BIOMAS DO BRASIL", // Pergunta da atividade
+            "ASSOCIE OS BIOMAS\n DO BRASIL", // Pergunta da atividade
             [ // Biomas brasileiros
                 "CAATINGA", // Bioma do Nordeste
                 "CERRADO", // Bioma do Centro-Oeste
