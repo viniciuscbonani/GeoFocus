@@ -1110,7 +1110,7 @@ Além disso, devido a divisão de questões por dificuldade, pensamos na impleme
 </div>
 
 **REFINAMENTO DE MAPAS**
-Devido a necessidade de criar interfaces e ícones extremamente acessíveis, a escolha e alteração dos mapas usados no jogo são de importãncia inerente ao sucesso do projeto. Nessa sprint, focamos em analisar perfeitamente os mapas implementados, melhorar todos aqueles que não cumpriam com os requesitos do projeto ou nem sequer haviam sido encontrados para ser integrados ao jogo. Alguns exemplos do processo de refinamento estão abaixo:
+Devido a necessidade de criar interfaces e ícones extremamente acessíveis, a escolha e alteração dos mapas usados no jogo são de importância inerente ao sucesso do projeto. Nessa sprint, focamos em analisar perfeitamente os mapas implementados, melhorar todos aqueles que não cumpriam com os requisitos do projeto ou nem sequer haviam sido encontrados para ser integrados ao jogo. Alguns exemplos do processo de refinamento estão abaixo:
 
 <img src="assets/assets1/B&A-mapa1.jpg">
 <img src="assets/assets1/B&A-mapa2.jpg">
@@ -1290,7 +1290,7 @@ Já os pontos negativos foram diversos, porém quase todos eles apontam um mesmo
 
 O projeto GeoFocus apresentou como principais pontos fortes a consistência entre sua proposta e sua execução, especialmente no que diz respeito à acessibilidade e à experiência do usuário. 
 
-Na seção 1 deste documento, foi desenvolvido um plano estratégico para o Geofocus com base no entendimento da proposta e da indústria. Nesse contexto, é possível reconhecer nossas expectativas e desejos para o projeto, como em 1.1.3 e 1.1.7, e quais ferramentas e estratégias usaríamos para alcançar esses obejetivos, que podem ser analisados nas seções 1.1.2, 1.1.4 e 1.1.6 por exemplo. De acordo com essas expecificações e análises, conclui-se que a execução do projeto cumpriu as expectativas de seu planejamento, mesmo encontrando dificuldades.
+Na seção 1 deste documento, foi desenvolvido um plano estratégico para o Geofocus com base no entendimento da proposta e da indústria. Nesse contexto, é possível reconhecer nossas expectativas e desejos para o projeto, como em 1.1.3 e 1.1.7, e quais ferramentas e estratégias usaríamos para alcançar esses obejetivos, que podem ser analisados nas seções 1.1.2, 1.1.4 e 1.1.6 por exemplo. De acordo com essas especificações e análises, conclui-se que a execução do projeto cumpriu as expectativas de seu planejamento, mesmo encontrando dificuldades.
 
 
 A interface foi desenvolvida com foco claro em usuários de eyetracker, utilizando alto contraste, elementos ampliados e organização visual simples, o que reduz significativamente o esforço cognitivo e facilita a navegação. Além disso, a padronização das mecânicas — quiz, seleção no mapa e associação — contribui para uma experiência mais previsível e intuitiva, permitindo que o usuário compreenda rapidamente como interagir com o sistema. A estrutura pedagógica também se mostra eficiente, já que a progressão condicionada ao acerto reforça o aprendizado e evita avanços sem compreensão do conteúdo.
