@@ -258,7 +258,7 @@ class GuerraFria extends BaseQuiz {
         super(
             "GuerraFria",
 
-            "QUAIS ERAM OS DOIS PAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
+            "QUAIS ERAM OS DOIS \nPAÍSES MAIS\nENVOLVIDOS NA GUERRA FRIA?",
 
             [
                 "ISRAEL E CHINA",
@@ -455,8 +455,8 @@ class IndustriaBase extends BaseQuiz {
             1,
 
             [
-                [700,200],
-                [700,200],
+                [750,200],
+                [700,250],
                 [700,200],
                 [700,200]
             ],
@@ -751,7 +751,7 @@ class QuizIndustria4 extends BaseQuiz {
                 [700,200],
                 [600,200]
             ],
-            "ResultadoIndustria"
+            "ResultadoIndustria3"
         );
     }
 }
@@ -783,7 +783,7 @@ class QuizMeioAmbiente4 extends BaseQuiz {
 
             [
                 [700,200],
-                [600,300],
+                [600,325],
                 [700,250],
                 [600,250]
             ],
