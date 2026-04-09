@@ -10,13 +10,21 @@ let lupaMapaAtiva = false;
 class BaseMapa extends Phaser.Scene {
     /**
      * Construtor da classe BaseMapa.
-     * @param {string} chaveCena - Chave única da cena no Phaser.
-     * @param {string} perguntaTexto - Texto da pergunta a ser exibida.
-     * @param {object} alvoCor - Objeto com valores min e max para a cor alvo (verde).
-     * @param {string} chaveMapa - Chave da imagem do mapa.
-     * @param {string} caminhoArquivo - Caminho do arquivo da imagem do mapa.
-     * @param {string} proximaFase - Chave da próxima cena/fase.
-     * @param {string} menuFases - Chave do menu de fases.
+     * @param {string} chaveCena - Identificador único da cena no Phaser (ex: "CenaCerrado", "CenaAmazonia").
+     *                            Usado para ativar/desativar e referenciar a cena em todo o jogo.
+     * @param {string} perguntaTexto - Pergunta exibida em tela para guiar o aluno (ex: "CLIQUE NA REGIÃO DO CERRADO").
+     *                                Lido em voz alta via síntese de fala (text-to-speech).
+     * @param {object} alvoCor - Objeto contendo o intervalo de cor verde alvo: {min: número, max: número}.
+     *                          Define qual tom de verde (0-255) é considerado resposta correta no mapa.
+     *                          Exemplo: {min: 100, max: 150} aceita tons de verde nesse intervalo.
+     * @param {string} chaveMapa - Chave identificadora da imagem do mapa no gerenciador de texturas do Phaser.
+     *                            Usada para referenciar a imagem carregada (ex: "mapa-brasil-verde").
+     * @param {string} caminhoArquivo - Caminho completo da imagem do mapa (ex: "assets/mapas/mapa-brasil.png").
+     *                                 Deve estar relativizado à pasta "public/" do projeto.
+     * @param {string} proximaFase - Chave da cena seguinte após acerto (ex: "ResultadoGeofisica1").
+     *                              Define para onde o jogador vai após responder corretamente.
+     * @param {string} menuFases - Chave do menu de fases para voltar (ex: "MenuGeofisica").
+     *                            Usado pelo botão voltar para retornar ao mesmo menu de origem.
      */
     constructor(chaveCena, perguntaTexto, alvoCor, chaveMapa, caminhoArquivo, proximaFase, menuFases) {
         super(chaveCena);
