@@ -158,9 +158,9 @@ class BaseSelecionar extends Phaser.Scene {
             bolinha.on('pointerdown', () => this.verificarConexao(i));
 
             // Configura zoom da lupa para botão (escala dinâmica baseada em seleção)
-            this.configurarZoomLupa(btnContainer, () => (this.idSelecionado === i ? 1.2 : 1.0));
+            this.configurarZoomLupa(btnContainer, () => (this.idSelecionado === i ? 1.2 : 1.0), 1.3);
             // Configura zoom para bolinha
-            this.configurarZoomLupa(bolinha, 1.0, 1.5);
+            this.configurarZoomLupa(bolinha, 1.0, 1.3);
         }
 
         // Adiciona botão voltar
@@ -173,8 +173,8 @@ class BaseSelecionar extends Phaser.Scene {
         });
 
         // Configura zoom da lupa para elementos fixos
-        this.configurarZoomLupa(this.textoPergunta, 1.0);
-        this.configurarZoomLupa(this.btVoltar, 0.3);
+        this.configurarZoomLupa(this.textoPergunta, 1.0, 1.3);
+        this.configurarZoomLupa(this.btVoltar, 0.3, 1.3);
         this.configurarZoomLupa(this.mapaImg, 0.9, 1.1);
 
         // Adiciona botão da lupa para acessibilidade

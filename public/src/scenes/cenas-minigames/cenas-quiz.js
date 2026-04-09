@@ -114,9 +114,9 @@ class PlanejamentoUrbano extends BaseQuiz {
 
             [
                 [700,200],
-                [800,250],
+                [750,250],
                 [700,200],
-                [900,200]
+                [850,200]
             ],
             "CenaEspacoUrbano3"
         );
@@ -139,7 +139,7 @@ class ClimaEquatorial extends BaseQuiz {
         super(
             "ClimaEquatorial",
 
-            "CLIMA EQUATORIAL APRESENTA:",
+            "CLIMA EQUATORIAL \n APRESENTA:",
 
             [
                 "CHUVAS ESCASSAS",
@@ -153,8 +153,8 @@ class ClimaEquatorial extends BaseQuiz {
             [
                 [650,150],
                 [750,150],
-                [850,180],
-                [850,180],
+                [750,180],
+                [770,180],
             ],
             "CenaCerrado"
         );
@@ -369,7 +369,7 @@ class DesconcentracaoIndustrial extends BaseQuiz {
         super(
             "DesconcentracaoIndustrial",
 
-            "A DESCONCENTRAÇÃO\nINDUSTRIAL OCORRE QUANDO:",
+            "A DESCONCENTRAÇÃO\nINDUSTRIAL OCORRE \nQUANDO:",
 
             [
                 "A PRODUÇÃO DIMINUI",
@@ -783,9 +783,9 @@ class QuizMeioAmbiente4 extends BaseQuiz {
 
             [
                 [700,200],
-                [600,325],
+                [600,280],
                 [700,250],
-                [600,250]
+                [600,230]
             ],
             "SelecionarMeioAmbiente2"
         );

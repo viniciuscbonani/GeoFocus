@@ -69,7 +69,7 @@ class CenaGeopolitica extends BaseMapa {
      */
     constructor() {
         // Fase sobre a região do Mercosul
-        super("CenaGeopolitica", "QUAL ÁREA \nREPRESENTA A \nREGIÃO DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica1");
+        super("CenaGeopolitica", "QUAL É \nA ÁREA \nQUE \nREPRESENTA \nA REGIÃO DO \nMERCOSUL?", { min: 110, max: 115 }, "mapaGeopolitica", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica1");
     }
 }
 
@@ -85,7 +85,7 @@ class CenaEspacoUrbano2 extends BaseMapa {
      */
     constructor() {
         // Fase sobre a maior metrópole do Brasil
-        super("CenaEspacoUrbano2", "OBSERVE \nO MAPA DO BRASIL.\n ONDE ESTÁ A MAIOR \nMETRÓPOLE DO \nPAÍS?", { min: 174, max: 185 }, "mapaEspacoUrbano2", "assets/mapas/mapaUrbano2OK.png", "SelecionarEspacoUrbano2");
+        super("CenaEspacoUrbano2", "ONDE ESTÁ \nA MAIOR \nMETRÓPOLE DO \nPAÍS?", { min: 174, max: 185 }, "mapaEspacoUrbano2", "assets/mapas/mapaUrbano2OK.png", "SelecionarEspacoUrbano2");
     }
 }
 
@@ -101,7 +101,7 @@ class CenaEspacoUrbano3 extends BaseMapa {
      */
     constructor() {
         // Fase sobre densidade demográfica
-        super("CenaEspacoUrbano3", "EM QUAL REGIÃO \nDO MAPA SE\nCONCENTRA A \nMAIOR DENSIDADE \nDEMOGRÁFICA?", { min: -1, max: 2 }, "mapaEspacoUrbano3", "assets/mapas/mapaUrbano3OK.png", "SelecionarEspacoUrbano3");
+        super("CenaEspacoUrbano3", "EM QUAL \nREGIÃO \nDO MAPA SE\nCONCENTRA A \nMAIOR DENSIDADE \nDEMOGRÁFICA?", { min: -1, max: 2 }, "mapaEspacoUrbano3", "assets/mapas/mapaUrbano3OK.png", "SelecionarEspacoUrbano3");
     }
 }
 
@@ -183,7 +183,7 @@ class CenaAguaDoce extends BaseMapa {
      */
     constructor() {
         // Fase sobre reservas de água doce no Brasil
-        super("CenaAguaDoce", "ONDE ESTÁ A \nREGIÃO DE \nMAIOR RESERVA DE \nÁGUA DOCE \nNO BRASIL?", { min: 157, max: 161 }, "mapaAguaDoce", "assets/mapas/reservadagua.png", "SelecionarMeioAmbiente1");
+        super("CenaAguaDoce", "ONDE ESTÁ \nA REGIÃO \n DE MAIOR \nRESERVA DE \nÁGUA DOCE \nNO BRASIL?", { min: 157, max: 161 }, "mapaAguaDoce", "assets/mapas/reservadagua.png", "SelecionarMeioAmbiente1");
     }
 }
 
@@ -231,7 +231,7 @@ class CenaMacrocefalia extends BaseMapa {
      */
     constructor() {
         // Fase sobre macrocefalia urbana
-        super("CenaMacrocefalia", "EM QUAL REGIÃO \nÉ MAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: -1, max: 2 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano1");
+        super("CenaMacrocefalia", "EM QUAL \nREGIÃO \nÉ MAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: -1, max: 2 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano1");
     }
 }
 
@@ -247,7 +247,7 @@ class CenaPreSal extends BaseMapa {
      */
     constructor() {
         // Fase sobre geopolítica do petróleo e pré-sal
-        super("CenaPreSal", "QUAL REGIÃO \nPOSSUI A MAIOR\n INFUÊNCIA NA \nGEOPOLÍTICA DO \nPETRÓLEO BRASILEIRO \n DEVIDO A EXPLORAÇÃO \n NO PRÉ-SAL?", { min: -1, max: 2 }, "mapaPreSal", "assets/mapas/industrial3OK.png", "SelecionarGeopolitica2");
+        super("CenaPreSal", "QUAL REGIÃO \nPOSSUI A \nMAIOR\n INFUÊNCIA NA \nGEOPOLÍTICA DO \nPETRÓLEO BRASILEIRO \n DEVIDO A EXPLORAÇÃO \n NO PRÉ-SAL?", { min: -1, max: 2 }, "mapaPreSal", "assets/mapas/industrial3OK.png", "SelecionarGeopolitica2");
     }
 }
 
@@ -263,7 +263,7 @@ class CenaGeoPolitica3 extends BaseMapa {
      */
     constructor() {
         // Fase sobre o "Velho Mundo"
-        super("CenaGeoPolitica3", "QUAL\n REGIÃO\n É \nCONHECIDA \nHISTORICAMENTE \nCOMO O \n 'VELHO MUNDO??", { min: 1, max: 5 }, "mapaVelhoMundo", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica3");
+        super("CenaGeoPolitica3", "QUAL\n É A\nREGIÃO \nCONHECIDA \n COMO O \n 'VELHO MUNDO??", { min: 1, max: 5 }, "mapaVelhoMundo", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica3");
     }
 }
 

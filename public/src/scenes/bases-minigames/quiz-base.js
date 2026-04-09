@@ -108,7 +108,7 @@ class BaseQuiz extends Phaser.Scene {
             padding: { left: 40, right: 40, top: 30, bottom: 30 }
         };
 
-        // Define estilo de texto para a pergunta (fundo azul escuro, texto branco)
+        // Define estilo de texto para a pergunta (azul escuro)
         const quizTextStyle2 = {
             fontFamily: 'Montserrat', fontSize: '66px', fontStyle: 'bold',
             color: '#283b94', stroke: '#000000', strokeThickness: 2,
@@ -135,44 +135,62 @@ class BaseQuiz extends Phaser.Scene {
         ];
 
         // Arrays para armazenar objetos gráficos e textos
-        let objetos = []; // Para backgrounds e textos
+        let objetos = []; // Para containers
         this.textosRespostas = []; // Apenas os textos das respostas
+        // Guarda containers para restaurar zoom ao desligar a lupa
+        this.botoesRespostas = [];
 
         // Loop para criar os 4 botões de resposta
         for(let i=0; i<4; i++){
-            // Cria background retangular arredondado para cada resposta
+            // Cria um container centralizado na posição do botão
+            // O container agrupa bg + txt e escala os dois juntos pelo centro
+            let container = this.add.container(pos[i][0], pos[i][1]);
+
+            // Cria background com bordas arredondadas usando Graphics
+            // As coordenadas são relativas ao container (centro = 0,0)
             let bg = this.add.graphics();
-            bg.fillStyle(0x283b94,1); // Cor azul
+            bg.fillStyle(0x283b94, 1); // Cor azul
             bg.fillRoundedRect(
-                pos[i][0] - this.tamanhos[i][0]/2, pos[i][1] - this.tamanhos[i][1]/2, // Posição centralizada
-                this.tamanhos[i][0], this.tamanhos[i][1], 30 // Largura, altura, raio dos cantos
+                -this.tamanhos[i][0] / 2, -this.tamanhos[i][1] / 2, // Posição relativa ao centro do container
+                this.tamanhos[i][0], this.tamanhos[i][1], 30 // Largura, altura, raio dos cantos arredondados
             );
 
-            // Torna o background interativo com área retangular
-            bg.setInteractive(
+            // Adiciona texto da resposta relativo ao centro do container
+            let txt = this.add.text(0, 0, this.respostasTexto[i], {
+                ...quizTextStyle, // Estilo base
+                wordWrap: { width: this.tamanhos[i][0] - 60 }, // Quebra de linha
+                fixedWidth: this.tamanhos[i][0] - 60, align: 'center' // Largura fixa
+            }).setOrigin(0.5); // Centralizado dentro do container
+
+            // Adiciona bg e txt ao container
+            container.add([bg, txt]);
+
+            // Torna o container interativo com a área do botão
+            container.setInteractive(
                 new Phaser.Geom.Rectangle(
-                    pos[i][0] - this.tamanhos[i][0]/2, pos[i][1] - this.tamanhos[i][1]/2,
+                    -this.tamanhos[i][0] / 2, -this.tamanhos[i][1] / 2,
                     this.tamanhos[i][0], this.tamanhos[i][1]
                 ), Phaser.Geom.Rectangle.Contains
             );
 
-            // Adiciona texto da resposta sobre o background
-            let txt = this.add.text(pos[i][0], pos[i][1], this.respostasTexto[i], {
-                    ...quizTextStyle, // Estilo base
-                    wordWrap: { width: this.tamanhos[i][0] - 60 }, // Quebra de linha
-                    fixedWidth: this.tamanhos[i][0] - 60, align: 'center' // Largura fixa
-            }).setOrigin(0.5).setInteractive(); // Centralizado e interativo
-
             // Armazena objetos para possível manipulação futura
-            objetos.push(bg);
-            objetos.push(txt);
-            this.textosRespostas.push(txt); // Apenas textos para zoom da lupa
+            objetos.push(container);
+            this.textosRespostas.push(txt); // Apenas textos para referência
+            // Salva o container para restaurar zoom ao desligar a lupa
+            this.botoesRespostas.push(container);
 
-            // Eventos de clique no background e texto: chamam verificarResposta
-            bg.on('pointerdown', () => this.verificarResposta(i, objetos));
-            txt.on('pointerdown', () => this.verificarResposta(i, objetos));
-            // Configura zoom da lupa para o texto
-            this.configurarZoomLupa(txt, 1.0);
+            // Evento de clique no container: chama verificarResposta
+            container.on('pointerdown', () => this.verificarResposta(i, objetos));
+
+            // Zoom da lupa: escala o container inteiro pelo centro, sem sair do lugar
+            // bg e txt escalam juntos pois estão dentro do mesmo container
+            container.on('pointerover', () => {
+                if (!lupaQuizAtiva) return;
+                container.setScale(1.35); // Aumenta container inteiro (bg + txt) pelo centro
+            });
+            container.on('pointerout', () => {
+                container.setScale(1.0); // Restaura tamanho original
+            });
         }
 
         // Adiciona botão de voltar no canto superior esquerdo
@@ -204,7 +222,10 @@ class BaseQuiz extends Phaser.Scene {
                  // Restaura escalas originais de todos os elementos
                  this.textoPergunta.setScale(1.0);
                  this.btVoltar.setScale(0.3);
-                 this.textosRespostas.forEach(texto => texto.setScale(1.0));
+                 // Restaura escala de todos os containers ao desligar a lupa
+                 this.botoesRespostas.forEach(container => {
+                     container.setScale(1.0);
+                 });
              }
         });
     }
@@ -232,7 +253,7 @@ class BaseQuiz extends Phaser.Scene {
     configurarZoomLupa(objeto, escalaOriginal) {
         // Evento ao passar o mouse: aumenta escala se lupa ativa
         objeto.on('pointerover', () => {
-            if (lupaQuizAtiva) objeto.setScale(escalaOriginal * 1.2);
+            if (lupaQuizAtiva) objeto.setScale(escalaOriginal * 1.35);
         });
         // Evento ao tirar o mouse: restaura escala original
         objeto.on('pointerout', () => {
@@ -243,7 +264,7 @@ class BaseQuiz extends Phaser.Scene {
     /**
      * Método verificarResposta: Verifica se a resposta clicada é correta e aplica feedback.
      * @param {number} indice - Índice da resposta clicada (0-3).
-     * @param {Array} objetos - Array com backgrounds e textos (não usado atualmente).
+     * @param {Array} objetos - Array com containers dos botões.
      */
     verificarResposta(indice, objetos){
         // Agora os botões de resposta podem ser clicados com a lupa ligada

@@ -102,7 +102,7 @@ class BaseMapa extends Phaser.Scene {
         // Função para configurar zoom com a lupa
         const configurarZoomLupa = (objeto, escalaOriginal) => {
             objeto.on('pointerover', () => {
-                if (lupaMapaAtiva) objeto.setScale(escalaOriginal * 1.2); // Aumenta escala ao passar o mouse se lupa ativa
+                if (lupaMapaAtiva) objeto.setScale(escalaOriginal * 1.30); // Aumenta escala ao passar o mouse se lupa ativa
             });
             objeto.on('pointerout', () => {
                 objeto.setScale(escalaOriginal); // Restaura escala original
