@@ -8,7 +8,10 @@
 /**
  * @class SelecionarGeopolitica1
  * @extends BaseSelecionar
- * @description Cena de seleção para Geopolítica 1: Associação de organizações internacionais às suas sedes.
+ * @description Atividade de drag-and-drop (arrastar e soltar) para Geopolítica 1.
+ * Objetivo: Ensinar ao aluno as sedes das principais organizações internacionais (ONU, OTAN, MERCOSUL).
+ * Tipo: Seleção/Associação - O aluno arrasta as opções até os pontos corretos no mapa-múndi.
+ * Conceito: Compreensão de geopolítica através da identificação de polos de poder mundial.
  */
 class SelecionarGeopolitica1 extends BaseSelecionar {
     /**
@@ -35,7 +38,10 @@ class SelecionarGeopolitica1 extends BaseSelecionar {
 /**
  * @class SelecionarGeopolitica2
  * @extends BaseSelecionar
- * @description Cena de seleção para Geopolítica 2: Associação de países aos BRICS.
+ * @description Atividade de drag-and-drop para Geopolítica 2.
+ * Objetivo: Identificar os 5 países componentes do bloco econômico BRICS (Brasil, Rússia, Índia, China, África do Sul).
+ * Tipo: Seleção/Associação - O aluno posiciona cada país no mapa-múndi com base na organização geopolítica.
+ * Conceito: Noção de blocos econômicos emergentes e poder geopolítico no século XXI.
  */
 class SelecionarGeopolitica2 extends BaseSelecionar {
     /**
@@ -64,7 +70,10 @@ class SelecionarGeopolitica2 extends BaseSelecionar {
 /**
  * @class SelecionarGeopolitica3
  * @extends BaseSelecionar
- * @description Cena de seleção para Geopolítica 3: Associação de polos tecnológicos.
+ * @description Atividade de drag-and-drop para Geopolítica 3.
+ * Objetivo: Localizar os principais polos tecnológicos mundiais (Vale do Silício, Shenzhen, Bangalore, Seul).
+ * Tipo: Seleção/Associação - O aluno arrasta cada polo até sua localização correta no mapa.
+ * Conceito: Compreensão da distribuição da inovação tecnológica e centros de poder digital globais.
  */
 class SelecionarGeopolitica3 extends BaseSelecionar {
     /**
@@ -94,7 +103,10 @@ class SelecionarGeopolitica3 extends BaseSelecionar {
 /**
  * @class SelecionarEspacoUrbano1
  * @extends BaseSelecionar
- * @description Cena de seleção para Espaço Urbano 1: Associação de cidades portuárias.
+ * @description Atividade de drag-and-drop para Espaço Urbano 1.
+ * Objetivo: Identificar as principais cidades portuárias brasileiras (Santos, Recife, Salvador, Rio de Janeiro).
+ * Tipo: Seleção/Associação - O aluno posiciona cada cidade portuária no mapa do Brasil.
+ * Conceito: Compreensão da importância econômica e geográfica dos portos brasileiros no comércio nacional.
  */
 class SelecionarEspacoUrbano1 extends BaseSelecionar {
     /**
@@ -122,7 +134,10 @@ class SelecionarEspacoUrbano1 extends BaseSelecionar {
 /**
  * @class SelecionarEspacoUrbano2
  * @extends BaseSelecionar
- * @description Cena de seleção para Espaço Urbano 2: Associação de cidades mais industrializadas.
+ * @description Atividade de drag-and-drop para Espaço Urbano 2.
+ * Objetivo: Localizar as grandes cidades industrializadas brasileiras (São Paulo, Brasília, Belo Horizonte, Porto Alegre).
+ * Tipo: Seleção/Associação - O aluno arrasta cada cidade até sua posição correta no mapa.
+ * Conceito: Compreensão da concentração industrial regional e sua relação com o desenvolvimento urbano.
  */
 class SelecionarEspacoUrbano2 extends BaseSelecionar {
     /**
@@ -150,7 +165,10 @@ class SelecionarEspacoUrbano2 extends BaseSelecionar {
 /**
  * @class SelecionarEspacoUrbano3
  * @extends BaseSelecionar
- * @description Cena de seleção para Espaço Urbano 3: Associação das grandes cidades brasileiras.
+ * @description Atividade de drag-and-drop para Espaço Urbano 3.
+ * Objetivo: Identificar as grandes metrópoles brasileiras (São Paulo, Brasília, Fortaleza, Rio de Janeiro).
+ * Tipo: Seleção/Associação - O aluno posiciona cada metrópole no mapa brasileiro.
+ * Conceito: Reconhecimento das principais cidades e sua importância na urbanização do Brasil.
  */
 class SelecionarEspacoUrbano3 extends BaseSelecionar {
     /**
@@ -180,7 +198,10 @@ class SelecionarEspacoUrbano3 extends BaseSelecionar {
 /**
  * @class SelecionarGeoFisica1
  * @extends BaseSelecionar
- * @description Cena de seleção para Geofísica 1: Posicionamento das massas de ar.
+ * @description Atividade de drag-and-drop para Geofísica 1.
+ * Objetivo: Posicionar corretamente as 5 massas de ar da América do Sul (mEc, mTa, mPa, mTc, mEa).
+ * Tipo: Seleção/Associação - O aluno arrasta cada massa de ar até sua zona de influência climática.
+ * Conceito: Compreensão dos sistemas climáticos e massas de ar que influenciam o clima da região.
  */
 class SelecionarGeoFisica1 extends BaseSelecionar {
     /**
@@ -209,7 +230,10 @@ class SelecionarGeoFisica1 extends BaseSelecionar {
 /**
  * @class SelecionarGeoFisica2
  * @extends BaseSelecionar
- * @description Cena de seleção para Geofísica 2: Associação dos biomas do Brasil.
+ * @description Atividade de drag-and-drop para Geofísica 2.
+ * Objetivo: Localizar os 5 biomas brasileiros (Caatinga, Cerrado, Mata Atlântica, Pantanal, Pampa).
+ * Tipo: Seleção/Associação - O aluno arrasta cada bioma até sua região correspondente no mapa.
+ * Conceito: Compreensão da biodiversidade brasileira e distribuição espacial dos diferentes ecossistemas.
  */
 class SelecionarGeoFisica2 extends BaseSelecionar {
     /**
@@ -238,7 +262,10 @@ class SelecionarGeoFisica2 extends BaseSelecionar {
 /**
  * @class SelecionarGeoFisica3
  * @extends BaseSelecionar
- * @description Cena de seleção para Geofísica 3: Conexão das zonas climáticas com os locais.
+ * @description Atividade de drag-and-drop para Geofísica 3.
+ * Objetivo: Conectar as 4 zonas climáticas brasileiras (Equatorial, Tropical, Semiárido, Subtropical) às suas regiões.
+ * Tipo: Seleção/Associação - O aluno arrasta cada zona climática até o ponto correto no mapa de climas.
+ * Conceito: Compreensão das variações climáticas do Brasil de acordo com latitude e fatores geográficos.
  */
 class SelecionarGeoFisica3 extends BaseSelecionar {
     /**
@@ -274,7 +301,10 @@ class SelecionarGeoFisica3 extends BaseSelecionar {
 /**
  * @class SelecionarAgrario1
  * @extends BaseSelecionar
- * @description Cena de seleção para Agrário 1: Associação das áreas aos pontos da reforma agrária.
+ * @description Atividade de drag-and-drop para Agrário 1.
+ * Objetivo: Associar problemas da reforma agrária (Desigualdade de Terras, Modernização Agrícola, Grilagem) às regiões.
+ * Tipo: Seleção/Associação - O aluno arrasta cada problema até sua região predominante no Brasil.
+ * Conceito: Compreensão das questões fundiárias e agrícolas distribuídas nas diferentes regiões brasileiras.
  */
 class SelecionarAgrario1 extends BaseSelecionar {
     /**
@@ -306,7 +336,10 @@ class SelecionarAgrario1 extends BaseSelecionar {
 /**
  * @class SelecionarAgrario2
  * @extends BaseSelecionar
- * @description Cena de seleção para Agrário 2: Associação de atividades pecuárias ao bioma predominante.
+ * @description Atividade de drag-and-drop para Agrário 2.
+ * Objetivo: Conectar atividades pecuárias (Extensiva, Caprinos, Tradicional, em Expansão) aos biomas principais.
+ * Tipo: Seleção/Associação - O aluno arrasta cada atividade até seu bioma predominante no mapa.
+ * Conceito: Compreensão da adaptação das atividades pecuárias aos diferentes ecossistemas brasileiros.
  */
 class SelecionarAgrario2 extends BaseSelecionar {
     /**
@@ -340,7 +373,10 @@ class SelecionarAgrario2 extends BaseSelecionar {
 /**
  * @class SelecionarAgrario3
  * @extends BaseSelecionar
- * @description Cena de seleção para Agrário 3: Conexão do produto com sua região de maior produção.
+ * @description Atividade de drag-and-drop para Agrário 3.
+ * Objetivo: Conectar produtos agrícolas (Cana de Açúcar, Soja, Algodão, Uva) às suas regiões de maior produção.
+ * Tipo: Seleção/Associação - O aluno arrasta cada produto até a região onde é mais produzido.
+ * Conceito: Compreensão da distribuição espacial da produção agrícola e especialização regional.
  */
 class SelecionarAgrario3 extends BaseSelecionar {
     /**
@@ -376,7 +412,10 @@ class SelecionarAgrario3 extends BaseSelecionar {
 /**
  * @class SelecionarIndustria1
  * @extends BaseSelecionar
- * @description Cena de seleção para Indústria 1: Associação das indústrias às regiões.
+ * @description Atividade de drag-and-drop para Indústria 1.
+ * Objetivo: Associar tipos de indústria (Automobilística, Têxtil, Agroindústria, Calçadista) às suas regiões.
+ * Tipo: Seleção/Associação - O aluno arrasta cada setor industrial até a região onde predomina.
+ * Conceito: Compreensão da especialização industrial regional no Brasil e sua distribuição geográfica.
  */
 class SelecionarIndustria1 extends BaseSelecionar {
     /**
@@ -410,7 +449,10 @@ class SelecionarIndustria1 extends BaseSelecionar {
 /**
  * @class SelecionarIndustria2
  * @extends BaseSelecionar
- * @description Cena de seleção para Indústria 2: Associação do perfil industrial à respectiva região.
+ * @description Atividade de drag-and-drop para Indústria 2.
+ * Objetivo: Associar perfis industriais regionais (Concentração/Tecnologia, Agroindústria, Pólo Moveleiro, Zona de Incentivos).
+ * Tipo: Seleção/Associação - O aluno arrasta cada perfil até sua região correspondente.
+ * Conceito: Compreensão das características e diferenças entre os polos industriais brasileiros.
  */
 class SelecionarIndustria2 extends BaseSelecionar {
     /**
@@ -446,7 +488,10 @@ class SelecionarIndustria2 extends BaseSelecionar {
 /**
  * @class SelecionarMeioAmbiente1
  * @extends BaseSelecionar
- * @description Cena de seleção para Meio Ambiente 1: Associação de cada clima ao fenômeno predominante.
+ * @description Atividade de drag-and-drop para Meio Ambiente 1.
+ * Objetivo: Conectar fenômenos climáticos (Chuvas Intensas, Secas, Frentes Frias, Estação Seca/Chuvosa) aos climas.
+ * Tipo: Seleção/Associação - O aluno arrasta cada fenômeno até sua zona climática correspondente.
+ * Conceito: Compreensão dos fenômenos climáticos característicos de cada tipo de clima no Brasil.
  */
 class SelecionarMeioAmbiente1 extends BaseSelecionar {
     /**
@@ -480,7 +525,10 @@ class SelecionarMeioAmbiente1 extends BaseSelecionar {
 /**
  * @class SelecionarMeioAmbiente2
  * @extends BaseSelecionar
- * @description Cena de seleção para Meio Ambiente 2: Associação de desastres ambientais às regiões.
+ * @description Atividade de drag-and-drop para Meio Ambiente 2.
+ * Objetivo: Associar desastres ambientais (Rompimento de Barragem, Queimadas, Inundações, Manchas de Óleo) às regiões.
+ * Tipo: Seleção/Associação - O aluno arrasta cada desastre até a região onde ocorre predominantemente.
+ * Conceito: Compreensão dos riscos ambientais regionais e impactos da atividade humana no Brasil.
  */
 class SelecionarMeioAmbiente2 extends BaseSelecionar {
     /**
@@ -514,7 +562,10 @@ class SelecionarMeioAmbiente2 extends BaseSelecionar {
 /**
  * @class SelecionarMeioAmbiente3
  * @extends BaseSelecionar
- * @description Cena de seleção para Meio Ambiente 3: Associação do bioma ao seu maior desafio ambiental.
+ * @description Atividade de drag-and-drop para Meio Ambiente 3.
+ * Objetivo: Conectar biomas (Cerrado, Amazônia, Mata Atlântica, Caatinga) aos seus maiores desafios ambientais.
+ * Tipo: Seleção/Associação - O aluno arrasta cada desafio até o bioma que mais sofre com o problema.
+ * Conceito: Compreensão das ameaças ambientais específicas de cada ecossistema brasileiro.
  */
 class SelecionarMeioAmbiente3 extends BaseSelecionar {
     /**

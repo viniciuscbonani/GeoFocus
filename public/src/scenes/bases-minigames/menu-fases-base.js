@@ -45,36 +45,49 @@ class BaseMenuFases extends Phaser.Scene {
         const altura = this.cameras.main.height; // Altura da câmera/tela
 
         // Define o estilo do texto para o título
+        // fontSize: 66px - tamanho fixo para boa legibilidade em resolução HD (1280x720)
+        // padding: 40px lateral e 30px vertical - espaço interno entre o texto e as bordas
+        // stroke: preto com thickness 2 para melhor contraste e visibilidade
         this.styleText = {
             fontFamily: 'Montserrat',
-            fontSize: '66px',
+            fontSize: '66px', // Altura do texto em pixels
             fontStyle: 'bold',
-            color: '#283b94',
-            stroke: '#000000',
-            strokeThickness: 2,
+            color: '#283b94', // Cor azul escura
+            stroke: '#000000', // Contorno preto para destaque
+            strokeThickness: 2, // Espessura do contorno em pixels
             fontWeight: '600',
             align: 'center',
-            padding: { left: 40, right: 40, top: 30, bottom: 30 }
+            padding: { left: 40, right: 40, top: 30, bottom: 30 } // Espaçamento interno do texto
         };
 
         // --- ELEMENTOS E BOTÕES INTERATIVOS ---
         // Adiciona o texto do título do menu
+        // X: largura/2 = centro horizontal da tela
+        // Y: altura/10 = posicionado no topo (10% da altura)
         this.tituloText = this.add.text(largura / 2, altura / 10, this.tipoMenu, this.styleText)
-            .setOrigin(0.5) // Centraliza o texto
+            .setOrigin(0.5) // Centraliza o texto em ambos os eixos
             .setInteractive(); // Torna interativo (para possível leitura de voz)
 
         // Adiciona botão de voltar
+        // X: largura/10 + 10 = posicionado no canto superior esquerdo (10% + offset)
+        // Y: altura/10 + 10 = topo da tela com pequeno offset
+        // setScale(0.3) = escala reduzida para 30% do tamanho original
         this.btVoltar = this.add.image(largura / 10 + 10, altura / 10 + 10, 'btvoltar')
-            .setScale(0.3) // Escala reduzida
+            .setScale(0.3) // Tamanho reduzido de 30% para não obstruir o título
             .setInteractive(); // Torna clicável
 
         // Define posições dos botões das fases
-        const posBt1X = largura / 6; // Posição X do botão 1
-        const posBt2X = 3 * largura / 6; // Posição X do botão 2
-        const posBt3X = 5 * largura / 6; // Posição X do botão 3
-        const posBtsY = altura / 1.75; // Posição Y comum para todos os botões
+        // Divisão em 3 colunas iguais:
+        // Botão 1: X = largura/6 (coluna esquerda, 1/6 da tela)
+        // Botão 2: X = 3*largura/6 = largura/2 (coluna central, centro da tela)
+        // Botão 3: X = 5*largura/6 (coluna direita, 5/6 da tela)
+        const posBt1X = largura / 6; // Posição X do botão 1 (esquerda)
+        const posBt2X = 3 * largura / 6; // Posição X do botão 2 (centro)
+        const posBt3X = 5 * largura / 6; // Posição X do botão 3 (direita)
+        const posBtsY = altura / 1.75; // Posição Y comum para todos os botões (aproximadamente no meio vertical)
 
         // Adiciona os botões das fases
+        // setScale(0.8) = escala para 80% do tamanho original (ajuste responsivo)
         this.bt1 = this.add.image(posBt1X, posBtsY, 'bot1').setScale(0.8).setInteractive();
         this.bt2 = this.add.image(posBt2X, posBtsY, 'bot2').setScale(0.8).setInteractive();
         this.bt3 = this.add.image(posBt3X, posBtsY, 'bot3').setScale(0.8).setInteractive();
@@ -91,7 +104,9 @@ class BaseMenuFases extends Phaser.Scene {
         // Função para aplicar visual de bloqueio (escurece o botão)
         const aplicarBloqueio = (botao, posX, posY, bloqueado) => {
             if (bloqueado) {
-                botao.setTint(0x555555); // Aplica tom cinza para indicar bloqueio
+                // setTint(0x555555) = aplica tom cinza escuro (80, 80, 80 em RGB)
+                // Visual indica que a fase está bloqueada/indisponível
+                botao.setTint(0x555555); // Tom cinza para indicar bloqueio
                 // Nota: Emoji de cadeado removido para manter apenas visual simples
             }
         };
@@ -105,6 +120,8 @@ class BaseMenuFases extends Phaser.Scene {
         const desenharEstrelas = (x, y, idFase) => {
             const estrelasGanhas = parseInt(localStorage.getItem(idFase)) || 0; // Número de estrelas ganhas na fase
 
+            // Espaçamento entre estrelas = 150px para boa distribuição visual
+            // Posição Y das estrelas = y - 200px (200px acima do botão)
             const espacamento = 150; // Espaçamento entre estrelas
             const inicioX = x - espacamento; // Posição inicial X das estrelas (centralizadas)
             const posicaoYEstrelas = y - 200; // Posição Y das estrelas (acima do botão)
@@ -116,11 +133,13 @@ class BaseMenuFases extends Phaser.Scene {
                 // Adiciona a imagem da estrela
                 let imagemEstrela = this.add.image(inicioX + (i * espacamento), posicaoYEstrelas, tipoEstrela);
 
-                // Ajusta escala: estrelas preenchidas menores, vazias maiores para destaque
+                // Ajusta escala: 
+                // Estrelas preenchidas: setScale(0.08) = 8% para padrão compacto
+                // Estrelas vazias: setScale(0.6) = 60% para destaque visual das não conquistadas
                 if (tipoEstrela === 'estrela') {
-                    imagemEstrela.setScale(0.08);
+                    imagemEstrela.setScale(0.08); // Pequenas para indicar conquista
                 } else {
-                    imagemEstrela.setScale(0.6);
+                    imagemEstrela.setScale(0.6); // Maiores para chamar atenção
                 }
             }
         };

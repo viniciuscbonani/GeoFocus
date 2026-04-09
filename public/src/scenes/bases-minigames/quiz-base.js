@@ -11,12 +11,20 @@ class BaseQuiz extends Phaser.Scene {
 
     /**
      * Construtor da classe BaseQuiz.
-     * @param {string} chaveCena - Chave única da cena no Phaser.
-     * @param {string} perguntaTexto - Texto da pergunta a ser exibida.
-     * @param {Array<string>} respostasTexto - Array com os textos das 4 opções de resposta.
-     * @param {number} respostaCorreta - Índice da resposta correta (0-3).
-     * @param {Array<Array<number>>} tamanhos - Array com tamanhos [largura, altura] para cada botão de resposta.
-     * @param {string} proximaFase - Chave da próxima cena/fase após resposta correta.
+     * @param {string} chaveCena - Identificador único da cena no Phaser (ex: "MobilidadeSustentavel", "ClimaEquatorial").
+     *                            Usado para ativar/desativar e referenciar a cena durante o jogo.
+     * @param {string} perguntaTexto - Pergunta exibida em tela e lida em voz alta via síntese de fala.
+     *                                Exemplo: "QUAL DAS ALTERNATIVAS DEFINE CORRETAMENTE...?"
+     * @param {Array<string>} respostasTexto - Array com exatamente 4 textos de resposta (múltipla escolha).
+     *                                        Exemplo: ["Opção A", "Opção B", "Opção C", "Opção D"]
+     * @param {number} respostaCorreta - Índice (0-3) indicando qual resposta é correta.
+     *                                  0 = primeira resposta, 1 = segunda, 2 = terceira, 3 = quarta.
+     *                                  Exemplo: respostaCorreta = 2 significa que respostasTexto[2] é a resposta certa.
+     * @param {Array<Array<number>>} tamanhos - Array com 4 subarrays [largura, altura] dos botões de resposta.
+     *                                         Exemplo: [[400, 150], [400, 150], [400, 150], [400, 150]]
+     *                                         Define dimensões de cada botão (pode variar por resposta).
+     * @param {string} proximaFase - Chave da cena seguinte após resposta correta (ex: "ResultadoQuizGeoFisica1").
+     *                              Define para onde o jogador vai após acertar a pergunta.
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
         super(chaveCena); // Chama o construtor da classe pai Phaser.Scene
