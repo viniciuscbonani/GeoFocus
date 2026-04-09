@@ -450,7 +450,7 @@ class SelecionarIndustria1 extends BaseSelecionar {
  * @class SelecionarIndustria2
  * @extends BaseSelecionar
  * @description Atividade de drag-and-drop para Indústria 2.
- * Objetivo: Associar perfis industriais regionais (Concentração/Tecnologia, Agroindústria, Pólo Moveleiro, Zona de Incentivos).
+ * Objetivo: Associar perfis industriais regionais (Concentração/Tecnologia, Agroindústria, Polo Moveleiro, Zona de Incentivos).
  * Tipo: Seleção/Associação - O aluno arrasta cada perfil até sua região correspondente.
  * Conceito: Compreensão das características e diferenças entre os polos industriais brasileiros.
  */
@@ -466,7 +466,7 @@ class SelecionarIndustria2 extends BaseSelecionar {
             [ // Perfis industriais por região
                 "CONCENTRAÇÃO E TECNOLOGIA", // Sudeste: Indústria mais diversa e tecnológica
                 "AGROINDÚSTRIA E EXPORTAÇÃO", // Centro-Oeste: Processamento de grãos (soja/milho)
-                "PÓLO MOVELEIRO E TÊXTIL",    // Sul: Forte em calçados, móveis e tecidos
+                "POLO MOVELEIRO E TÊXTIL",    // Sul: Forte em calçados, móveis e tecidos
                 "ZONA DE INCENTIVOS"   // Norte: Zona Franca de Manaus (eletrônicos)
             ],
             "mapa-industria-regioes", // Chave da imagem do mapa industrial regional
