@@ -1139,7 +1139,7 @@ A tela abaixo aparece ao fim de uma fase, ou da finalização de uma matéria. N
 
 **TELA DE FASES**
 Nota-se agora que a tela de fases acompanha três estrelas acima de cada uma das fases, assim, realiza-se o mapeamento de resultados por fase da maneira explicada anteriormente. 
-hAlém disso, devido a divisão de questões por dificuldade, pensamos na implementação de um sistema onde só é possível passar para a fase 2 caso receba 2 ou mais estrelas na fase 1, e assim por diante.
+Além disso, devido a divisão de questões por dificuldade, pensamos na implementação de um sistema onde só é possível passar para a fase 2 caso receba 2 ou mais estrelas na fase 1, e assim por diante.
 
 <sup>Tela de fases com feedback de pontuação.</sup>
 <img src = "assets\assets1\fases-resultados.png">
