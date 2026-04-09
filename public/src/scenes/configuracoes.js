@@ -133,10 +133,10 @@ class CenaConfiguracoes extends Phaser.Scene {
 
         // Eventos de clique para o fundo e texto do botão tutorial
         bgTutorial.on('pointerdown', () => {
-            this.scene.start('TelaTutorial'); // Navega para cena do tutorial
+            this.scene.start('CenaTutorial1'); // Navega para cena do tutorial
         });
         txtTutorial.on('pointerdown', () => {
-            this.scene.start('TelaTutorial'); // Navega para cena do tutorial
+            this.scene.start('CenaTutorial1'); // Navega para cena do tutorial
         });
     }
 
