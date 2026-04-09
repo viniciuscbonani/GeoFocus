@@ -96,8 +96,11 @@ Os valores da Geofocus são a inlusão, inovação, integração de mecânicas e
 <img src="assets/assets1/CanvasPropostadeValor.png">
 
 O Canvas de Proposta de Valor apresentado revela uma sinergia estratégica entre as necessidades de um estudante do 1º ano do Ensino Médio e uma solução tecnológica de acessibilidade. No lado direito, o perfil do cliente evidencia que a tarefa de compreender o conteúdo de Geografia (tarefa 1) e realizar atividades digitais com eye tracker (tarefa 2) é frequentemente dificultada pela ausência de foco (tarefa 3). O projeto responde a essa realidade através do Jogo digital (produto 1) e dos quizzes com mapas (produto 3), que transformam o estudo passivo em interação ativa, enquanto a interface amigável (produto 2) serve como o suporte técnico necessário para que o aluno consiga, de fato, executar suas tarefas escolares via rastreio ocular.
+
 Para mitigar as barreiras sensoriais, o produto atua como um potente aliviador de dores. O destaque em textos e imagens por contraste e tamanho (aliviador 1) ataca diretamente o excesso de esforço para focar em detalhes pequenos (dor 1). Simultaneamente, a redução da carga cognitiva e do número de elementos em tela (aliviador 3) combate a fadiga rápida gerada por telas confusas (dor 3), garantindo que a energia do aluno seja gasta no aprendizado, e não na decifração da interface. Um ponto crucial é a união da acessibilidade com conteúdos desafiadores (aliviador 2), que elimina a frustração de encontrar apenas materiais simplórios (dor 2), validando a capacidade intelectual do estudante.
+
 No que diz respeito à geração de valor positivo, os criadores de ganho espelham os desejos mais profundos do usuário. A jogabilidade totalmente pensada para eye tracker (criador de ganho 1) entrega a sensação de independência (ganho 1) que o aluno busca ao realizar exercícios sem auxílio constante de terceiros. O aprendizado alinhado ao conteúdo de sala de aula (criador de ganho 2) permite que o estudante atinja a profundidade técnica e acadêmica (ganho 2) necessária para sua formação, enquanto a estrutura de fases e progressão (criador de ganho 3) garante a diversão e entretenimento (ganho 3), tornando o processo educativo recompensador.
+
 Resumindo, o Canvas demonstra um ajuste preciso onde as funcionalidades do software não são aleatórias, cada elemento do quadrado foi desenhado para "curar" uma dor ou "potencializar" um ganho específico do círculo, resultando em uma ferramenta pedagógica que é, ao mesmo tempo, inclusiva e motivadora.
 
 
@@ -1136,7 +1139,7 @@ A tela abaixo aparece ao fim de uma fase, ou da finalização de uma matéria. N
 
 **TELA DE FASES**
 Nota-se agora que a tela de fases acompanha três estrelas acima de cada uma das fases, assim, realiza-se o mapeamento de resultados por fase da maneira explicada anteriormente. 
-Além disso, devido a divisão de questões por dificuldade, pensamos na implementação de um sistema onde só é possível passar para a fase 2 caso receba 2 ou mais estrelas na fase 1, e assim por diante.
+hAlém disso, devido a divisão de questões por dificuldade, pensamos na implementação de um sistema onde só é possível passar para a fase 2 caso receba 2 ou mais estrelas na fase 1, e assim por diante.
 
 <sup>Tela de fases com feedback de pontuação.</sup>
 <img src = "assets\assets1\fases-resultados.png">
