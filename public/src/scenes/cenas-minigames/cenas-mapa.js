@@ -85,7 +85,7 @@ class CenaEspacoUrbano2 extends BaseMapa {
      */
     constructor() {
         // Fase sobre a maior metrópole do Brasil
-        super("CenaEspacoUrbano2", "OBSERVE O MAPA \nDO BRASIL. ONDE \nESTÁ A MAIOR \nMETRÓPOLE DO \nPAÍS?", { min: 174, max: 185 }, "mapaEspacoUrbano2", "assets/mapas/mapaUrbano2OK.png", "SelecionarEspacoUrbano2");
+        super("CenaEspacoUrbano2", "OBSERVE \nO MAPA DO BRASIL.\n ONDE ESTÁ A MAIOR \nMETRÓPOLE DO \nPAÍS?", { min: 174, max: 185 }, "mapaEspacoUrbano2", "assets/mapas/mapaUrbano2OK.png", "SelecionarEspacoUrbano2");
     }
 }
 
@@ -231,7 +231,7 @@ class CenaMacrocefalia extends BaseMapa {
      */
     constructor() {
         // Fase sobre macrocefalia urbana
-        super("CenaMacrocefalia", "EM QUAL REGIÃO É \nMAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: -1, max: 2 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano1");
+        super("CenaMacrocefalia", "EM QUAL REGIÃO \nÉ MAIS VISÍVEL O \nFENÔMENO \nMACROCEFALIA URBANA", { min: -1, max: 2 }, "mapaMacrocefalia", "assets/mapas/industrial3OK.png", "SelecionarEspacoUrbano1");
     }
 }
 
@@ -247,7 +247,7 @@ class CenaPreSal extends BaseMapa {
      */
     constructor() {
         // Fase sobre geopolítica do petróleo e pré-sal
-        super("CenaPreSal", "QUAL REGIÃO POSSUI A \nMAIOR INFUÊNCIA NA \nGEOPOLÍTICA DO \nPETRÓLEO BRASILEIRO \n DEVIDO A EXPLORAÇÃO \n NO PRÉ-SAL?", { min: -1, max: 2 }, "mapaPreSal", "assets/mapas/industrial3OK.png", "SelecionarGeopolitica2");
+        super("CenaPreSal", "QUAL REGIÃO \nPOSSUI A MAIOR\n INFUÊNCIA NA \nGEOPOLÍTICA DO \nPETRÓLEO BRASILEIRO \n DEVIDO A EXPLORAÇÃO \n NO PRÉ-SAL?", { min: -1, max: 2 }, "mapaPreSal", "assets/mapas/industrial3OK.png", "SelecionarGeopolitica2");
     }
 }
 
@@ -263,7 +263,7 @@ class CenaGeoPolitica3 extends BaseMapa {
      */
     constructor() {
         // Fase sobre o "Velho Mundo"
-        super("CenaGeoPolitica3", "QUAL\n REGIÃO\n É \n HISTORICAMENTE \nCONHECIDA \nCOMO O \n 'VELHO MUNDO??", { min: 1, max: 5 }, "mapaVelhoMundo", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica3");
+        super("CenaGeoPolitica3", "QUAL\n REGIÃO\n É \nCONHECIDA \nHISTORICAMENTE \nCOMO O \n 'VELHO MUNDO??", { min: 1, max: 5 }, "mapaVelhoMundo", "assets/mapas/industrial2OK.png", "SelecionarGeopolitica3");
     }
 }
 

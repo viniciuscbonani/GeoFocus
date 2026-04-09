@@ -296,7 +296,7 @@ class ResultadoEspacoUrbano2 extends BaseResultados {
      * @description Inicializa a cena de resultado da segunda fase de Espaço Urbano.
      */
     constructor() {
-        super("ResultadoEspacoUrbano 2");
+        super("ResultadoEspacoUrbano2");
     }
 
     init(data) {
@@ -317,7 +317,7 @@ class ResultadoEspacoUrbano3 extends BaseResultados {
      * @description Inicializa a cena de resultado da terceira fase de Espaço Urbano.
      */
     constructor() {
-        super("ResultadoEspacoUrbano 3");
+        super("ResultadoEspacoUrbano3");
     }
 
     init(data) {
