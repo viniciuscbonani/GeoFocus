@@ -419,30 +419,48 @@ Não se aplica.
 ## 3.6. Regras do jogo (sprint 3)
 
 O jogo é estruturado como um conjunto de atividades educacionais interativas voltadas ao ensino de Geografia, organizadas por eixos temáticos. A navegação foi projetada para ser simples, previsível e intuitiva, iniciando na tela principal, onde o jogador pode escolher entre iniciar o jogo (“Jogar”) ou acessar o menu de configurações. Neste menu, é possível ajustar parâmetros relevantes para acessibilidade e usabilidade, como tempo de permanência do olhar (dwell time), contraste visual e volume dos feedbacks sonoros.
+
 Ao selecionar “Jogar”, o sistema direciona o jogador para o menu principal de conteúdos, no qual são apresentados os diferentes temas disponíveis, como Geografia Física, Geopolítica, Indústria, Espaço Agrário, Espaço Urbano e Meio Ambiente. Cada tema funciona como um módulo independente, composto por fases progressivas.
+
 Ao escolher um tema, o jogador acessa a tela de seleção de fases, onde são exibidas as atividades disponíveis. Cada fase apresenta um tipo específico de desafio, como quizzes, identificação espacial ou atividades de associação no mapa. A progressão ocorre de forma guiada: o jogador só avança após concluir corretamente as atividades propostas, garantindo assimilação do conteúdo.
+
 Durante toda a experiência, o sistema fornece feedback imediato (visual e sonoro), reforçando o aprendizado e orientando o usuário. Ao concluir todas as fases de um tema, o jogo direciona o jogador para uma tela de conclusão, onde são exibidos indicadores de desempenho (como acertos) e opções de navegação, como retornar ao menu principal ou iniciar um novo tema, evitando interrupções no fluxo (como telas em branco).
+
 Embora o jogo tenha sido concebido prioritariamente para interação via eyetracker, também foi implementado suporte complementar ao uso do mouse, especialmente para testes e validações. No entanto, o design da interface mantém foco na interação ocular, garantindo acessibilidade como princípio central.
+
 A interface do sistema foi projetada com base em princípios de acessibilidade, utilizando alto contraste, ícones ampliados, baixa densidade de elementos por tela e padronização visual, reduzindo o esforço cognitivo e facilitando a navegação.
 
-Jogo 1 – Geografia Física Mundial (Mapas Interativos
+**Jogo 1** – Geografia Física Mundial (Mapas Interativos)
+
 Este jogo tem como objetivo desenvolver a compreensão da organização espacial dos climas e biomas no mundo, promovendo a relação entre localização geográfica, clima e vegetação.
 A atividade ocorre em um mapa-múndi simplificado, com regiões destacadas visualmente. O jogador deve identificar corretamente o clima ou bioma correspondente à área indicada. As alternativas são apresentadas na tela em formato acessível, com no máximo quatro opções.
+
 A interação ocorre por meio do eyetracker, utilizando a permanência do olhar para selecionar respostas. O sistema confirma automaticamente a escolha após o tempo configurado.
+
 Após cada seleção, o jogador recebe feedback imediato. Em caso de erro, é permitida uma nova tentativa, e a progressão só ocorre após o acerto, garantindo aprendizagem efetiva. Ao concluir todas as perguntas, o jogador é direcionado automaticamente para a próxima fase ou tela de conclusão.
-Jogo 2 – Geopolítica Mundial (Quiz Educacional)
+
+**Jogo 2** – Geopolítica Mundial (Quiz Educacional)
 Este jogo consiste em um quiz de múltipla escolha com foco em temas geopolíticos, como blocos econômicos, relações internacionais e conflitos globais.
+
 Cada pergunta é apresentada de forma clara e objetiva, com quatro alternativas. O jogador seleciona sua resposta por meio da fixação do olhar.
+
 O sistema fornece feedback imediato após cada resposta. Em caso de erro, o jogador permanece na mesma questão até acertar, reforçando o conteúdo.
+
 Ao concluir todas as perguntas da fase, o sistema direciona o jogador para uma tela de finalização, com opções de continuar para novas fases ou retornar ao menu principal, garantindo continuidade da experiência e evitando falhas de fluxo identificadas anteriormente.
 
-Jogo 3 – Associação Geográfica no Mapa (Associar com o Olhar)
+**Jogo 3** – Associação Geográfica no Mapa (Associar com o Olhar)
+
 Este jogo tem como objetivo desenvolver o reconhecimento espacial por meio da associação entre elementos geográficos e suas localizações no mapa.
+
 Durante a atividade, o jogador deve conectar corretamente elementos (como nomes de regiões, países ou biomas) em áreas específicas do mapa. A interação ocorre por meio de um sistema de seleção: o jogador fixa o olhar no elemento, "marca" e depois seleciona a área correspondente.
 Após a conexão, o sistema valida automaticamente a ação. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente. A fase avança apenas após o acerto.
+
 O design prioriza acessibilidade, com elementos grandes, contraste elevado e baixa poluição visual. Ao concluir todos os itens, o jogador avança para novas fases ou níveis com maior complexidade.
+
 Considerações gerais sobre as regras: As regras do jogo foram estruturadas para garantir três pilares principais: acessibilidade, clareza e aprendizagem progressiva. 
+
 Além disso, a padronização das interações entre os diferentes jogos contribui para a previsibilidade da experiência, reduzindo a curva de aprendizado da interface.
+
 Por fim, o sistema de navegação foi ajustado para garantir continuidade da experiência, evitando interrupções e assegurando que todas as ações do jogador resultem em respostas claras do sistema.
 
 
@@ -451,13 +469,20 @@ Por fim, o sistema de navegação foi ajustado para garantir continuidade da exp
 ## 3.7. Mecânicas do jogo (sprint 3)
 
 O jogo foi desenvolvido com base na interação por rastreamento ocular (eyetracker), sendo essa a principal forma de controle do sistema. Todas as ações realizadas pelo jogador ocorrem por meio da fixação do olhar sobre elementos interativos da interface. Quando o jogador mantém o olhar sobre um botão, ícone ou área específica por um determinado tempo, definido como tempo de dwell, a ação é automaticamente executada pelo sistema. Esse modelo elimina a necessidade de dispositivos tradicionais, como mouse ou teclado, tornando a experiência mais acessível e alinhada ao público-alvo do projeto. Ainda assim, o sistema também permite o uso do mouse como forma complementar de interação, principalmente para testes e validações internas, sem comprometer a lógica central da experiência.
+
 A interface foi projetada para ser simples, clara e previsível, utilizando poucos elementos por tela, ícones grandes, textos curtos e alto contraste visual. Essas decisões visam reduzir a carga cognitiva e facilitar a identificação dos elementos interativos, especialmente em um contexto de interação baseada no olhar. A organização visual e a padronização dos componentes contribuem para que o jogador compreenda rapidamente como navegar e interagir com o sistema.
 O funcionamento do jogo é estruturado a partir de três tipos principais de interação, que se repetem ao longo de todos os temas disponíveis. Essas mecânicas consistem em atividades de quiz, seleção de áreas no mapa e associação espacial por meio de arrastar e conectar elementos. A repetição dessas estruturas ao longo das fases permite que o jogador aprenda rapidamente a lógica de funcionamento do sistema, reduzindo a necessidade de adaptação constante e tornando a experiência mais intuitiva.
+
 O fluxo do jogo segue uma sequência linear e organizada, iniciando na tela principal, passando pelo menu de temas, pela seleção de fases e, em seguida, pela execução da atividade escolhida. Após a conclusão de cada fase, o jogador é direcionado para uma tela de avaliação baseada em estrelas, que representa de forma visual o seu desempenho. Essa tela funciona como um elemento fundamental de continuidade da navegação, oferecendo opções claras, como avançar para a próxima fase ou retornar ao menu de conteúdos, evitando interrupções no fluxo e garantindo uma experiência contínua.
+
 Na mecânica de quiz, o jogador recebe uma pergunta relacionada ao conteúdo do tema selecionado, apresentada no centro da tela, acompanhada de até quatro alternativas. A seleção da resposta é realizada por meio da fixação do olhar sobre a alternativa desejada. Após o tempo de dwell, o sistema confirma automaticamente a escolha e apresenta feedback imediato. Caso a resposta esteja incorreta, o jogador permanece na mesma pergunta e pode tentar novamente, sendo permitido avançar apenas após o acerto. Essa lógica reforça o processo de aprendizagem, garantindo que o conteúdo seja compreendido antes da progressão.
+
 Na mecânica de seleção no mapa, o jogador deve identificar corretamente uma área geográfica a partir de um mapa simplificado. O mapa é apresentado com regiões amplas e bem definidas, facilitando a interação por meio do eyetracker. O jogador observa a pergunta e seleciona a área correspondente fixando o olhar sobre a região. O sistema valida a resposta imediatamente e, em caso de erro, permite novas tentativas até que a seleção correta seja realizada. Essa mecânica contribui para o desenvolvimento do reconhecimento espacial e da associação entre conceitos e localização geográfica.
+
 Já na mecânica de associação espacial, o jogador precisa relacionar elementos geográficos às suas posições corretas no mapa. Os elementos são apresentados em áreas laterais e selecionados por meio da fixação do olhar. Em seguida, o jogador direciona o olhar até a área correspondente no mapa e a escolhe. Após a conexão, o sistema verifica automaticamente se a ação está correta. Caso esteja incorreta, o jogador recebe feedback e pode tentar novamente, sendo permitido avançar apenas após o acerto. Essa mecânica estimula a compreensão espacial e a relação entre diferentes informações geográficas.
+
 O comando principal do sistema é a fixação do olhar, não sendo necessário o uso de combinações de comandos ou interações complexas. Essa decisão foi tomada para garantir simplicidade, acessibilidade e menor esforço visual. Além disso, o sistema oferece feedback visual e sonoro imediato para todas as ações, permitindo que o jogador compreenda claramente o resultado de suas interações.
+
 De forma geral, as mecânicas do jogo foram projetadas para equilibrar acessibilidade, clareza e aprendizagem. A padronização das interações, aliada à estrutura linear de navegação, contribui para uma experiência mais intuitiva e consistente, garantindo que o jogador possa focar no conteúdo sem dificuldades relacionadas ao uso da interface.
 
 
