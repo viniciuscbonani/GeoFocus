@@ -1,4 +1,9 @@
 /**
+ * @fileoverview Cena do menu de matérias página 1 do jogo educacional.
+ * Exibe botões para seleção das primeiras três matérias: Geopolítica, Espaço Urbano e Geofísica.
+ */
+
+/**
  * @class MenuMaterias1
  * @extends Phaser.Scene
  * @description Cena do menu de matérias página 1, exibindo opções para Geopolítica, Espaço Urbano e Geofísica.
@@ -14,15 +19,20 @@ class MenuMaterias1 extends Phaser.Scene {
 
     /**
      * @method preload
-     * @description Carrega as imagens dos botões e outros assets necessários.
+     * @description Carrega as imagens dos botões e outros assets necessários para o menu.
      */
     preload(){
+        // Carrega imagens dos botões das matérias
         this.load.image('bot-geopolitica', 'assets/botoes/bt-geopolitica.png');
         this.load.image('bot-geofisica', 'assets/botoes/bt-geofisica.png');
         this.load.image('bot-espaco-urbano', 'assets/botoes/bt-espaco-urbano.png');
+        
+        // Carrega botões de navegação
         this.load.image('btvoltar', 'assets/botoes/btvoltar.png');
-        this.load.image('btnext', 'assets/botoes/bt-next.png')
-        this.load.image('bolinha-indicadora', 'assets/bolinha-indicadora-materia.png')
+        this.load.image('btnext', 'assets/botoes/bt-next.png');
+        
+        // Carrega indicador visual da página atual
+        this.load.image('bolinha-indicadora', 'assets/bolinha-indicadora-materia.png');
     }
 
     /**
@@ -30,64 +40,81 @@ class MenuMaterias1 extends Phaser.Scene {
      * @description Cria os elementos do menu, incluindo botões interativos, textos e lógica de navegação.
      */
     create(){
+        // Obtém as dimensões da tela do jogo para posicionamento responsivo
         const largura = this.sys.game.config.width;
         const altura = this.sys.game.config.height;
 
-        this.styleText = {fontFamily: 'Montserrat', 
+        // Define o estilo do texto usado nos títulos e labels
+        this.styleText = {
+            fontFamily: 'Montserrat', 
             fontSize: '66px',
             fontStyle: 'bold',
-            color: '#283b94',
-            stroke: '#000000',
+            color: '#283b94', // Cor azul escura
+            stroke: '#000000', // Contorno preto
             strokeThickness: 2,
             fontWeight: '600',
             align: 'center',
-            padding: { left: 40, right: 40, top: 30, bottom: 30 }}
+            padding: { left: 40, right: 40, top: 30, bottom: 30 }
+        };
 
+        // Adiciona o título "MATÉRIAS" no topo da tela, centralizado
         this.add.text(largura/2, altura/10, "MATÉRIAS", this.styleText).setOrigin(0.5);
 
+        // Cria os botões das matérias posicionados horizontalmente
+        // Botão Geopolítica (posição esquerda)
         this.bt1 = this.add.image(largura/6, altura/2.2, 'bot-geopolitica').setScale(1.1).setInteractive();
+        // Botão Espaço Urbano (posição central)
         this.bt2 = this.add.image(3*largura/6, altura/2.2, 'bot-espaco-urbano').setScale(1.1).setInteractive();
+        // Botão Geofísica (posição direita)
         this.bt3 = this.add.image(5*largura/6, altura/2.2, 'bot-geofisica').setScale(1.1).setInteractive();
 
+        // Botão voltar posicionado no canto superior esquerdo
         this.btVoltar = this.add.image(largura/10, altura/10, 'btvoltar').setScale(0.3).setInteractive();
 
+        // Adiciona os textos descritivos abaixo de cada botão
+        this.add.text(largura/6, 1.5*altura/2.2, 'GEOPOLÍTICA', this.styleText).setOrigin(0.5);
+        this.add.text(3*largura/6, 1.5*altura/2.2, 'ESPAÇO\nURBANO', this.styleText).setOrigin(0.5);
+        this.add.text(5*largura/6, 1.5*altura/2.2, 'GEOFÍSICA', this.styleText).setOrigin(0.5);
 
-        this.add.text (largura/6, 1.5*altura/2.2, 'GEOPOLÍTICA', this.styleText).setOrigin(0.5);
-        this.add.text (3*largura/6, 1.5*altura/2.2, 'ESPAÇO\nURBANO', this.styleText).setOrigin(0.5);
-        this.add.text (5*largura/6, 1.5*altura/2.2, 'GEOFÍSICA', this.styleText).setOrigin(0.5);
-
+        // Define os eventos de clique para os botões das matérias
+        // Ao clicar em Geopolítica, navega para o menu específico dessa matéria
         this.bt1.on('pointerdown', ()=>{
             this.scene.start('menuGeopolitica');
-        })
+        });
 
+        // Ao clicar em Espaço Urbano, navega para o menu específico dessa matéria
         this.bt2.on('pointerdown', ()=>{
             this.scene.start('menuEspacoUrbano');
-        })
+        });
 
+        // Ao clicar em Geofísica, navega para o menu específico dessa matéria
         this.bt3.on('pointerdown', ()=>{
             this.scene.start('menuGeoFisica');
-        })
+        });
 
+        // Evento do botão voltar: retorna à cena de boas-vindas
         this.btVoltar.on('pointerdown', () => {
-            this.scene.start('WelcomeScene')
-        })
+            this.scene.start('WelcomeScene');
+        });
 
+        // Botão próximo (avançar para página 2) - usa imagem do botão voltar invertido
         this.btNext = this.add.image(9*largura/10, 9*altura/10, 'btvoltar').setScale(0.4).setFlip(true, false).setInteractive();
-        //this.btAnt = this.add.image(1*largura/10, 9*altura/10, 'btnext').setScale(0.9).setFlip(true, false);
-
+        
+        // Adiciona o indicador visual da página atual (bolinha no centro inferior)
         this.add.image(largura/2, 9*altura/10, 'bolinha-indicadora');
 
+        // Evento do botão próximo: avança para a segunda página do menu de matérias
         this.btNext.on('pointerdown', () => {
-            this.scene.start("MenuMaterias2")
-        })
+            this.scene.start("MenuMaterias2");
+        });
 
     }
 
     /**
      * @method update
-     * @description Método de atualização da cena (atualmente vazio).
+     * @description Método de atualização da cena, chamado a cada frame. Atualmente vazio pois o menu é estático.
      */
     update(){
-        
+        // Método vazio - não há animações ou lógica de atualização contínua nesta cena
     }
 }

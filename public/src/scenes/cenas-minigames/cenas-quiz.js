@@ -1,7 +1,12 @@
+// Arquivo: cenas-quiz.js
+// Descrição: Este arquivo contém as classes das cenas de quiz para o jogo educacional de geografia.
+// Cada cena representa uma pergunta de múltipla escolha com quatro opções, onde o jogador deve selecionar a resposta correta.
+// Todas as classes estendem BaseQuiz, que fornece a funcionalidade base para interações com quizzes.
+
 /**
  * @class MobilidadeSustentavel
  * @extends BaseQuiz
- * @description Cena do quiz de Espaço Urbano, pergunta 1: Mobilidade sustentável prioriza...
+ * @description Cena do quiz de Espaço Urbano, pergunta 1: Mobilidade sustentável prioriza transporte coletivo e meios não poluentes.
  */
 class MobilidadeSustentavel extends BaseQuiz {
 
@@ -10,6 +15,13 @@ class MobilidadeSustentavel extends BaseQuiz {
      * @description Inicializa o quiz 1 de Espaço Urbano com pergunta e respostas específicas.
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
+        // Chama o construtor da classe pai (BaseQuiz) com os parâmetros:
+        // - Chave da cena: "MobilidadeSustentavel"
+        // - Texto da pergunta: sobre mobilidade sustentável
+        // - Array de respostas: quatro opções de resposta
+        // - Índice da resposta correta: 0 (primeira opção)
+        // - Array de tamanhos: posições [x,y] para cada botão de resposta
+        // - Próxima cena: "CenaMacrocefalia"
         super(
             "MobilidadeSustentavel",
 
@@ -38,7 +50,7 @@ class MobilidadeSustentavel extends BaseQuiz {
 /**
  * @class CidadeGlobal
  * @extends BaseQuiz
- * @description Cena do quiz de Espaço Urbano, pergunta 2: Sanções econômicas são...
+ * @description Cena do quiz de Espaço Urbano, pergunta 2: Cidade global é aquela com forte influência econômica internacional.
  */
 class CidadeGlobal extends BaseQuiz {
 
@@ -47,6 +59,7 @@ class CidadeGlobal extends BaseQuiz {
      * @description Inicializa o quiz 2 de Espaço Urbano com pergunta e respostas específicas.
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
+        // Parâmetros para o quiz sobre cidade global
         super(
             "CidadeGlobal",
 
@@ -75,7 +88,7 @@ class CidadeGlobal extends BaseQuiz {
 /**
  * @class PlanejamentoUrbano
  * @extends BaseQuiz
- * @description Cena do quiz de Espaço Urbano, pergunta 3: A monocultura pode causar...
+ * @description Cena do quiz de Espaço Urbano, pergunta 3: Planejamento urbano busca organizar o crescimento da cidade.
  */
 class PlanejamentoUrbano extends BaseQuiz {
 
@@ -84,6 +97,7 @@ class PlanejamentoUrbano extends BaseQuiz {
      * @description Inicializa o quiz 3 de Espaço Urbano com pergunta e respostas específicas.
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
+        // Quiz sobre planejamento urbano
         super(
             "PlanejamentoUrbano",
 
@@ -112,7 +126,7 @@ class PlanejamentoUrbano extends BaseQuiz {
 /**
  * @class ClimaEquatorial
  * @extends BaseQuiz
- * @description Cena do quiz de Geofísica, pergunta 1: Clima equatorial apresenta...
+ * @description Cena do quiz de Geofísica, pergunta 1: Clima equatorial apresenta alta umidade e temperaturas.
  */
 class ClimaEquatorial extends BaseQuiz {
 
@@ -121,6 +135,7 @@ class ClimaEquatorial extends BaseQuiz {
      * @description Inicializa o quiz 1 de Geofísica com pergunta e respostas específicas.
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos, proximaFase){
+        // Quiz sobre clima equatorial
         super(
             "ClimaEquatorial",
 
@@ -149,7 +164,7 @@ class ClimaEquatorial extends BaseQuiz {
 /**
  * @class Desertos
  * @extends BaseQuiz
- * @description Cena do quiz de Geofísica, pergunta 2: Desertos são comuns em áreas de...
+ * @description Cena do quiz de Geofísica, pergunta 2: Desertos são comuns em áreas de alta pressão subtropical.
  */
 class Desertos extends BaseQuiz {
 
@@ -158,6 +173,7 @@ class Desertos extends BaseQuiz {
      * @description Inicializa o quiz 2 de Geofísica com pergunta e respostas específicas.
      */
     constructor(chaveCena, perguntaTexto, respostasTexto, respostaCorreta, tamanhos){
+        // Quiz sobre formação de desertos
         super(
             "Desertos",
 
@@ -186,7 +202,7 @@ class Desertos extends BaseQuiz {
 /**
  * @class CorrentesMaritimas
  * @extends BaseQuiz
- * @description Cena do quiz de Geofísica, pergunta 3: Correntes marítimas frias podem...
+ * @description Cena do quiz de Geofísica, pergunta 3: Correntes marítimas frias podem reduzir índices de chuva no litoral.
  */
 class CorrentesMaritimas extends BaseQuiz {
 
@@ -267,7 +283,7 @@ class GuerraFria extends BaseQuiz {
 /**
  * @class SancoesEconomicas
  * @extends BaseQuiz
- * @description Cena do quiz de Geopolítica, pergunta 2: Sanções econômicas são...
+ * @description Cena do quiz de Geopolítica, pergunta 2: Sanções econômicas são medidas punitivas.
  */
 class SancoesEconomicas extends BaseQuiz {
 
@@ -304,7 +320,7 @@ class SancoesEconomicas extends BaseQuiz {
 /**
  * @class Multipolaridade
  * @extends BaseQuiz
- * @description Cena do quiz de Geopolítica, pergunta 3: A monocultura pode causar...
+ * @description Cena do quiz de Geopolítica, pergunta 3: Multipolaridade indica vários centros de poder mundial.
  */
 class Multipolaridade extends BaseQuiz {
 
@@ -378,7 +394,7 @@ class DesconcentracaoIndustrial extends BaseQuiz {
 /**
  * @class TerceiraREvolucaoIndustrial
  * @extends BaseQuiz
- * @description Cena do quiz de Indústria, pergunta 2: Sanções econômicas são...
+ * @description Cena do quiz de Indústria, pergunta 2: A terceira revolução industrial relaciona-se à tecnologia digital e informática.
  */
 class TerceiraREvolucaoIndustrial extends BaseQuiz {
 
@@ -415,7 +431,7 @@ class TerceiraREvolucaoIndustrial extends BaseQuiz {
 /**
  * @class IndustriaBase
  * @extends BaseQuiz
- * @description Cena do quiz de Indústria, pergunta 3: A monocultura pode causar...
+ * @description Cena do quiz de Indústria, pergunta 3: A indústria de base produz insumos para outras indústrias.
  */
 class IndustriaBase extends BaseQuiz {
 
@@ -452,7 +468,7 @@ class IndustriaBase extends BaseQuiz {
 /**
  * @class Biodiversidade
  * @extends BaseQuiz
- * @description Cena do quiz de Meio Ambiente, pergunta 1: Quais eram os dois países mais envolvidos na Guerra Fria?
+ * @description Cena do quiz de Meio Ambiente, pergunta 1: A biodiversidade é importante porque mantém equilíbrio ecológico.
  */
 class Biodiversidade extends BaseQuiz {
 
@@ -489,7 +505,7 @@ class Biodiversidade extends BaseQuiz {
 /**
  * @class MudancasClimaticas
  * @extends BaseQuiz
- * @description Cena do quiz de Meio Ambiente, pergunta 2: Sanções econômicas são...
+ * @description Cena do quiz de Meio Ambiente, pergunta 2: Mudanças climáticas intensificam eventos climáticos extremos.
  */
 class MudancasClimaticas extends BaseQuiz {
 
@@ -526,7 +542,7 @@ class MudancasClimaticas extends BaseQuiz {
 /**
  * @class DesenvolvimentoSustentavel
  * @extends BaseQuiz
- * @description Cena do quiz de Meio Ambiente, pergunta 3: A monocultura pode causar...
+ * @description Cena do quiz de Meio Ambiente, pergunta 3: Desenvolvimento sustentável equilibra economia, sociedade e meio ambiente.
  */
 class DesenvolvimentoSustentavel extends BaseQuiz {
 
@@ -563,7 +579,7 @@ class DesenvolvimentoSustentavel extends BaseQuiz {
 /**
  * @class ReformaAgraria
  * @extends BaseQuiz
- * @description Cena do quiz de Agricultura, pergunta 1: Quais eram os dois países mais envolvidos na Guerra Fria?
+ * @description Cena do quiz de Agricultura, pergunta 1: A reforma agrária busca melhor distribuir propriedades rurais.
  */
 class ReformaAgraria extends BaseQuiz {
 
@@ -600,7 +616,7 @@ class ReformaAgraria extends BaseQuiz {
 /**
  * @class ExodoRural
  * @extends BaseQuiz
- * @description Cena do quiz de Agricultura, pergunta 2: Sanções econômicas são...
+ * @description Cena do quiz de Agricultura, pergunta 2: Êxodo rural significa migração do campo para a cidade.
  */
 class ExodoRural extends BaseQuiz {
 
@@ -637,7 +653,7 @@ class ExodoRural extends BaseQuiz {
 /**
  * @class Monocultura
  * @extends BaseQuiz
- * @description Cena do quiz de Agricultura, pergunta 3: A monocultura pode causar...
+ * @description Cena do quiz de Agricultura, pergunta 3: A monocultura pode causar desgaste do solo.
  */
 class Monocultura extends BaseQuiz {
 
@@ -674,7 +690,7 @@ class Monocultura extends BaseQuiz {
 /**
  * @class producaoEmMassa
  * @extends BaseQuiz
- * @description Cena do quiz de Agricultura, pergunta 3: A monocultura pode causar...
+ * @description Cena do quiz de Indústria, pergunta adicional: Modelo industrial pioneiro na utilização de esteiras é o fordismo.
  */
 class producaoEmMassa extends BaseQuiz {
 
@@ -739,6 +755,11 @@ class QuizIndustria4 extends BaseQuiz {
         );
     }
 }
+/**
+ * @class QuizMeioAmbiente4
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 4: O desenvolvimento sustentável busca equilibrar meio ambiente, economia e sociedade.
+ */
 class QuizMeioAmbiente4 extends BaseQuiz {
 
     /**
@@ -770,7 +791,11 @@ class QuizMeioAmbiente4 extends BaseQuiz {
         );
     }
 }
-
+/**
+ * @class QuizMeioAmbiente5
+ * @extends BaseQuiz
+ * @description Cena do quiz de Meio Ambiente, pergunta 5: Uma das principais fontes de poluição do ar é a queima de combustíveis fósseis.
+ */
 class QuizMeioAmbiente5 extends BaseQuiz {
 
     /**
