@@ -111,7 +111,7 @@ Por isso, nós desenvolvemos um jogo educativo no estilo “perguntas e resposta
 
 Os textos e botões interativos no jogo (botões), são de tamanho grande e de alto contraste de cores entre eles. Isso faz com que os elementos sejam fáceis de localizar e visualmente distinguidos na tela, para o usuário ser mais capaz de os identificar, e facilitar a interação com o eye tracker.
 
-O nosso jogo age como uma solução para o problema que queremos resolver, pois ele promove o aprendizado, a conveniência e a inclusão para os usuários-alvo; uma ótima ferramenta de ensino pedagógico para escolas e professores; e um projeto inovador e pertencente a um mercado inexplorado para os nossos parceiros e investidores.
+O nosso jogo age como uma solução para o problema que queremos resolver, pois, por causa do design que pensamos para o jogo, pele ossui uma usabilidade boa com o eye tracker: os botões são fáceis de selecionar (pelo seus tamanhos e simplicidade visual); os textos são facilmente legíveis (pelo tamanho das letras e uma fonte simples); e os elementos são muito distinguíveis na tela (pelo alto contraste de cores e bordas pretas contornando eles). Por conta disso, o nosso projeto promove o aprendizado, a conveniência e a inclusão para os usuários-alvo; uma ferramenta única de ensino pedagógico para escolas e professores; e um projeto inovador e pertencente a um mercado inexplorado para parceiros de projeto e investidores.
 
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
