@@ -1170,7 +1170,7 @@ A tela abaixo aparece ao fim de uma fase, ou da finalização de uma matéria. N
 <div align = "center">
 
 <sup>Tela de resultados do jogo.</sup>
-<img src = "assets\assets1\tela-resultados.png">
+<img src = "assets/assets1/tela-resultados.png">
 <sub>Fonte: Material produzido pelos autores (2026). </sub>
 </div>
 
@@ -1182,7 +1182,7 @@ Nota-se agora que a tela de fases acompanha três estrelas acima de cada uma das
 Além disso, devido a divisão de questões por dificuldade, pensamos na implementação de um sistema onde só é possível passar para a fase 2 caso receba 2 ou mais estrelas na fase 1, e assim por diante.
 
 <sup>Tela de fases com feedback de pontuação.</sup>
-<img src = "assets\assets1\fases-resultados.png">
+<img src = "assets/assets1/fases-resultados.png">
 <sub>Fonte: Material produzido pelos autores (2026). </sub>
 </div>
 
@@ -1275,6 +1275,19 @@ No entanto, os testes também evidenciaram um ponto que necessita de ajuste para
 	<img src ="assets/assets1/telaconfig.png">
  <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
 </div>
+
+   <div align = 'center'>
+<p align = 'center'> Página 1 do tutorial.</p>
+	<img src ="assets/assets1/tutorial1.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
+   <div align = 'center'>
+<p align = 'center'> Página 2 do tutorial.</p>
+	<img src ="assets/assets1/tutorial2.png">
+ <p align = 'center'>Fonte: material produzido pelos autores (2026).</p> <br><br>
+</div>
+
 
 
 
