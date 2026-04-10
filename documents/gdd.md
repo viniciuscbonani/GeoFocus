@@ -116,7 +116,56 @@ O nosso jogo age como uma solução para o problema que queremos resolver, pois,
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
-<img src="assets/assets1/matriz-de-risco.png">
+<img src="assets/assets1/matriz-risco.png">
+
+- 1- Risco-Pequenos bugs visuais: Refere-se a falhas estéticas na interface, como desalinhamento de elementos ou inconsistências visuais. Apesar
+de não impactar diretamente a funcionalidade, pode afetar a experiência do usuário. O impacto é baixo, pois não compromete a execução do
+jogo, mas deve ser corrigido ao longo das iterações.
+
+- 2-Risco- Falha no botão voltar: Relaciona-se à dificuldade ou erro na navegação ao tentar retornar entre telas. Esse risco impacta diretamente a
+usabilidade e autonomia do usuário, especialmente considerando o uso de eyetracker. Apesar de sua baixa probabilidade, sua correção é
+essencial para garantir fluidez no fluxo do jogo.
+
+- 3- Risco- Conteúdo desalinhado: Refere-se à possibilidade de o conteúdo apresentado não estar totalmente alinhado com o currículo escolar. O
+impacto é baixo, mas pode comprometer a efetividade pedagógica. A mitigação envolve validação com professores e revisão contínua do
+conteúdo.
+
+- 4- Risco- Falha no fluxo: Diz respeito a erros na navegação entre telas, como interrupções inesperadas ou ausência de continuidade (ex: tela
+branca). Esse risco impacta a experiência do usuário e pode comprometer a execução do jogo, exigindo testes constantes de fluxo.
+
+- 5- Risco- Baixo engajamento: Relaciona-se à possibilidade do jogo não manter o interesse do usuário ao longo do tempo. Esse risco pode afetar
+diretamente o aprendizado, já que reduz o tempo de uso. A mitigação envolve melhoria das mecânicas e da progressão do jogo.
+
+- 6- Risco-Interface não responsiva: Refere-se a atrasos ou lentidão na resposta do sistema após interações. Isso impacta negativamente a
+experiência, especialmente em interações com eyetracker, onde o tempo de resposta é crítico.
+
+- 7-Risco- Problemas de usabilidade: Relaciona-se à dificuldade do usuário em compreender ou interagir com a interface. Pode ser causado por
+excesso de elementos ou baixa clareza visual. Esse risco tem impacto alto, pois afeta diretamente a acessibilidade do jogo.
+
+- 8- Risco- Falha no Eyetracker: Refere-se à imprecisão na detecção do olhar ou erro na seleção de elementos. É um dos riscos mais críticos do
+projeto, pois compromete diretamente a principal forma de interação do usuário.
+
+- 9- Risco- Precisao do eyetracker insuficiente: Relacionado à necessidade de ajustes na calibração e sensibilidade do rastreamento
+ocular. Mesmo que o sistema funcione, baixa precisão pode gerar erros frequentes e frustração no uso.
+
+- 10- Risco- Fluxo contínuo: Refere-se à possibilidade de manter uma navegação fluida e sem interrupções entre telas e atividades. Um
+luxo contínuo melhora significativamente a experiência do usuário, reduzindo frustração e aumentando a autonomia, especialmente no
+uso com eyetracker.
+
+- 11- Risco- Melhorar o conteúdo:  Relaciona-se à possibilidade de expansão e refinamento do conteúdo pedagógico do jogo. A melhoria
+contínua dos conteúdos pode aumentar a qualidade do aprendizado e fortalecer o alinhamento com o currículo escolar.
+
+- 12-Risco- Botão bem executado: Refere-se à implementação adequada de elementos interativos, como botões com boa visibilidade,
+tamanho e precisão de seleção. Isso melhora a usabilidade e reduz erros de interação.
+
+- 13- Risco- Polimento da Interface: Diz respeito ao refinamento visual do jogo, incluindo organização dos elementos, consistência
+estética e clareza visual. Um bom polimento melhora a experiência do usuário e transmite maior qualidade do produto.
+
+- 14-Risco- Alto engajamento: Relaciona-se à capacidade do jogo de manter o interesse do usuário por meio de mecânicas interativas,
+progressão e feedback. Alto engajamento contribui diretamente para o aumento do tempo de uso e da efetividade do aprendizado.
+
+- 15- Risco- Interface responsiva: Refere-se à capacidade do sistema de responder rapidamente às interações do usuário. Uma interface
+responsiva melhora a fluidez da experiência, especialmente em interações com eyetracker, onde o tempo de resposta é essencial
 
 A Matriz de Riscos do projeto GeoFocus foi estruturada com o objetivo de identificar, analisar e tratar riscos críticos associados ao desenvolvimento do jogo, considerando dimensões tecnológicas, de usabilidade, pedagógicas, de engajamento e de relacionamento com stakeholders. Cada risco foi avaliado com base em sua probabilidade de ocorrência e impacto no projeto, permitindo sua classificação em níveis de criticidade e a definição de planos de resposta alinhados a uma abordagem iterativa de desenvolvimento, baseada em TAPI (Testar, Avaliar, Prototipar e Iterar).
 
