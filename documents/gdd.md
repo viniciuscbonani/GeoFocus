@@ -619,6 +619,8 @@ Segue abaixo a captura de tela do console do navegador validando as constantes (
 
 <img src="assets/assets1/terminal_matematica.png" width="900"></img> <br>
 
+O código fonte referente a esta implementação pode ser encontrado <a href="https://git.inteli.edu.br/graduacao/2026-1a/t27/g02/-/blob/9915a8f7c92d502f8d8ae3b03445a51b17a1d5f0/public/src/scenes/bases-minigames/resultados-base.js#L111">aqui</a>
+
 
 
 # 4. Desenvolvimento do Jogo <a id="c4"></a>
