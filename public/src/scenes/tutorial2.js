@@ -82,7 +82,7 @@ class CenaTutorial2 extends Phaser.Scene {
         // Botão que avança para a cena anterior do tutorial (CenaTutorial1).
         this.btAnt = this.add.image(larguraDaTela / 10, 9 * alturaDaTela / 10, 'btvoltar')
             .setScale(0.4)
-            .setFlip(true, false)
+            .setFlip(false, false)
             .setInteractive();
 
         this.btAnt.on('pointerdown', () => this.scene.start('CenaTutorial1'));
