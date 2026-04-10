@@ -1432,30 +1432,29 @@ Além dessas melhorias, o grupo identificou possibilidades de evolução do proj
 Dessa forma, embora o projeto já apresente resultados consistentes e alinhados aos seus objetivos, as melhorias identificadas indicam um caminho claro de evolução. A continuidade do desenvolvimento de forma iterativa permitirá aprimorar a qualidade da experiência, aumentar a acessibilidade e fortalecer a efetividade pedagógica do sistema.
 
 # 7. Referências (sprint 5) <a id="c7"></a>
-**Referências seção 1.1.1.1:**
 
-"The Five Forces:" https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
+BLOODPIXELHERO. Error.wav. 2021. Disponível em: https://freesound.org/s/572936/. Acesso em: 15 mar. 2026.
 
-"Porter's Five Forces Explained and How to Use the Model" disponível em: https://www.investopedia.com/terms/p/porter.asp
+BWG2020. Correct-2.wav. 2018. Disponível em: https://freesound.org/s/456162/. Acesso em: 15 mar. 2026.
 
-"Porter's Five Forces Explained and How to Use the Model:" https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy
+FIGMA. What is Human Computer Interaction? Disponível em: https://www.figma.com/resource-library/human-computer-interaction/. Acesso em: 1 abr. 2026.
 
-**Referências seção 1.1.6:**
+GOMES, Linda. Deficiência visual atinge cerca de 1,4 milhão de crianças no mundo. Portal Saúde no Ar, 2019. Disponível em: https://www.portalsaudenoar.com.br/deficiencia-visual-atinge-cerca-de-14-milhao-de-criancas-no-mundo/. Acesso em: 8 abr. 2026.
 
-"Risk Managment":https://www.pmi.org/learning/library/risk-management-9096
+HARVARD BUSINESS SCHOOL. The Five Forces. Institute for Strategy & Competitiveness. Disponível em: https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx. Acesso em: 19 mar. 2026.
 
-"O que é e como fazer gerenciamento de riscos" : https://sebrae.com.br/sites/PortalSebrae/o-que-e-e-como-fazer-gerenciamento-de-riscos,64a2c53a24187810VgnVCM1000001b00320aRCRD
+INVESTOPEDIA. Porter’s Five Forces Explained and How to Use the Model. Disponível em: https://www.investopedia.com/terms/p/porter.asp. Acesso em: 19 mar. 2026.
 
-"Iterative User Interface Design" : https://www.nngroup.com/articles/iterative-design/
+NIELSEN, J. Iterative User Interface Design. Nielsen Norman Group, 1993. Disponível em: https://www.nngroup.com/articles/iterative-design/. Acesso em: 2 abr. 2026.
 
-**Referências seção 1.1.7:**
+PORTER, M. E. The Five Competitive Forces That Shape Strategy. Harvard Business Review, 2008. Disponível em: https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy. Acesso em: 19 mar. 2026.
 
-"Metas SMART: entenda o que são e aprenda a definir as suas" disponível em: https://www.rdstation.com/blog/vendas/metas-smart/
+PROJECT MANAGEMENT INSTITUTE. Risk Management. Disponível em: https://www.pmi.org/learning/library/risk-management-9096. Acesso em: 25 mar. 2026.
 
-Human-Computer Interaction (campo teórico geral que sustenta métricas como tempo de tarefa, erro e eficiência): https://www.figma.com/resource-library/human-computer-interaction/
+RD STATION. Metas SMART: o que são, como definir e por que adotar. Disponível em: https://www.rdstation.com/blog/vendas/metas-smart/. Acesso em: 22 mar. 2026.
 
-"Guia definitivo sobre KPIs": https://www.totvs.com/blog/negocios/o-que-e-kpi/
+SOUSA, Gizele da Silveira. Tecnologias assistivas: as dificuldades de aprendizagem dos alunos com deficiência visual e baixa visão. Revista Científica Multidisciplinar Núcleo do Conhecimento, v. 16, p. 84–94, 2017. Disponível em: https://www.nucleodoconhecimento.com.br/educacao/alunos-com-deficiencia-visual. Acesso em: 8 abr. 2026.
 
-**Referências seção 3.3.5:**
-Som correto: https://freesound.org/s/456162/
-Som incorreto: https://freesound.org/s/572936/
+TOTVS. O que é KPI: tipos, principais e como criar na empresa. Disponível em: https://www.totvs.com/blog/negocios/o-que-e-kpi/. Acesso em: 2 abr. 2026.
+
+SEBRAE, O que é e como fazer gerenciamento de riscos. Disponível em: https://sebrae.com.br/sites/PortalSebrae/o-que-e-e-como-fazer-gerenciamento-de-riscos,64a2c53a24187810VgnVCM1000001b00320aRCRD. Acesso em: 25 mar. 2026.
