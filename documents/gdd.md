@@ -1319,6 +1319,7 @@ No entanto, os testes também evidenciaram um ponto que necessita de ajuste para
 
 Os testadores estão apresentados na tabela com nomes fictícios, para manter a privacidade das suas identidades.
 
+**Testes de guerrilha**
 
 Nome | Isadora Nassandra
 --- | ---
@@ -1422,6 +1423,9 @@ Após os playtests realizados por estudantes do INTELI não pertencentes ao noss
 Os elogios mais prevalentes que recebemos tratam-se da dinâmica geral do jogo (estrutura de fases, flow ou dinâmica das fases, por exemplo), dos conteúdos pedagógicos que abordamos (as 6 matérias de geografia) e da identidade visual (design minimalista e uso das cores).
 
 Já os pontos negativos foram diversos, porém quase todos eles apontam um mesmo problema em comum, que é a clareza e identificação de elementos do jogo. Isso se deu pela falta de indicações de onde alguns botões estão localizados na tela e a ausência de explicações sobre o propósito de alguns elementos, como o funcionamento da “lupa” e a mecânica de “arrastar” presente em fases que utilizam o mapa.
+
+**Testes com o público alvo**
+
 
 Nesse mesmo contexto, o grupo também desenvolveu um formulário no **Google Forms**, a pedido da docente de UX, que seria encaminhado a professores de estudantes pertencentes ao público-alvo do projeto, ou seja, usuários de eye tracker. O formulário contém o link jogável do jogo e tem como objetivo proporcionar ao aluno uma experiência real e inédita com o produto, permitindo que o(a) professor(a) observe a interação e registre seu feedback por meio de perguntas presentes no próprio formulário, tais como: “o aluno teve dificuldades em progredir?” e “o aluno considerou o jogo divertido?”, entre outras.
 
