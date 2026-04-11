@@ -1297,7 +1297,6 @@ No entanto, os testes também evidenciaram um ponto que necessita de ajuste para
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
 
-*Descreva nesta seção os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. Utilize tabelas para facilitar a organização.*
 
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
@@ -1423,6 +1422,8 @@ Após os playtests realizados por estudantes do INTELI não pertencentes ao noss
 Os elogios mais prevalentes que recebemos tratam-se da dinâmica geral do jogo (estrutura de fases, flow ou dinâmica das fases, por exemplo), dos conteúdos pedagógicos que abordamos (as 6 matérias de geografia) e da identidade visual (design minimalista e uso das cores).
 
 Já os pontos negativos foram diversos, porém quase todos eles apontam um mesmo problema em comum, que é a clareza e identificação de elementos do jogo. Isso se deu pela falta de indicações de onde alguns botões estão localizados na tela e a ausência de explicações sobre o propósito de alguns elementos, como o funcionamento da “lupa” e a mecânica de “arrastar” presente em fases que utilizam o mapa.
+
+Nós também criamos um *Google Forms* que seria enviado para professores de estuantes pertencentes ao nosso público-alvo. Ele tem o propósito de exigir que o(a) aluno(a) jogue o jogo para o(a) professor(a) adquirir e registrar seu feedback através de perguntas feitas no próprio formuário, como "o aluno teve dificulades em progredir?", ou "o aluno achou o jogo divertido?", por exemplo. Porém, isso infelismente não se tornou possível, pois o nosso prazo de tempo para a entrega final é uma grande inconveniência para isso ser realizado, porque ele é curto demais para nós recebermos algum feedback externo como o desse formulário.
 
 
 ### 5.2.2 Melhorias
