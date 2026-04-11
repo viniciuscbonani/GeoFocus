@@ -1,7 +1,7 @@
-class TelaConfiguracoes extends Phaser.Scene {
+class TelaConfiguracoesAudio extends Phaser.Scene {
     
     constructor() {
-        super("TelaConfiguracoes"); 
+        super("TelaConfiguracoesAudio"); 
     }
 
     preload () {
@@ -33,7 +33,7 @@ class TelaConfiguracoes extends Phaser.Scene {
         // Botão de voltar
         let btVoltar = this.add.image(180, 180, 'btvoltar').setScale(0.3).setInteractive();
         btVoltar.on('pointerdown', () => {
-            this.scene.start('WelcomeScene'); // Ajuste para o seu menu correto
+            this.scene.start('CenaConfiguracoes'); // Ajuste para o seu menu correto
         });
 
         // SISTEMA DE VOLUME
@@ -82,7 +82,7 @@ class TelaConfiguracoes extends Phaser.Scene {
 
         // 4. Lógica de clique no botão de MAIS
         btMais.on('pointerdown', () => {
-            volumeAtual += 0.1; // Aumenta 10%
+            volumeAtual += 0.25; // Aumenta 10%
             if (volumeAtual > 1) volumeAtual = 1; // Trava no máximo (1)
             
             this.sound.volume = volumeAtual; // Aplica o volume no jogo todo
@@ -94,7 +94,7 @@ class TelaConfiguracoes extends Phaser.Scene {
 
         // 5. Lógica de clique no botão de MENOS
         btMenos.on('pointerdown', () => {
-            volumeAtual -= 0.1; // Diminui 10%
+            volumeAtual -= 0.25; // Diminui 10%
             if (volumeAtual < 0) volumeAtual = 0; // Trava no mínimo (0)
             
             this.sound.volume = volumeAtual; // Aplica o volume no jogo todo

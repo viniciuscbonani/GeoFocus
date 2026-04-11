@@ -1,202 +1,190 @@
 /**
  * @class BaseMenuFases
  * @extends Phaser.Scene
- * @description Classe base para menus de seleção de fases, exibindo título, botões para diferentes quizzes, sistema de estrelas e lupa de acessibilidade.
+ * @description Classe base para menus de seleção de fases, exibindo título, botões para diferentes quizzes, sistema de estrelas.
  */
-
-// Variável global para controle da lupa no menu
-let lupaAtiva = false;
 
 class BaseMenuFases extends Phaser.Scene {
 
     /**
-     * @constructor
+     * Construtor da classe BaseMenuFases.
      * @param {string} chaveCena - A chave única da cena no Phaser.
      * @param {string} tipoMenu - O título do menu a ser exibido.
-     * @param {string} caminhoBt1 - Chave da cena para o botão 1.
-     * @param {string} caminhoBt2 - Chave da cena para o botão 2.
-     * @param {string} caminhoBt3 - Chave da cena para o botão 3.
-     * @param {number} [nPagina] - Número da página (opcional).
+     * @param {string} caminhoBt1 - Chave da cena para o botão 1 (fase 1).
+     * @param {string} caminhoBt2 - Chave da cena para o botão 2 (fase 2).
+     * @param {string} caminhoBt3 - Chave da cena para o botão 3 (fase 3).
+     * @param {number} [nPagina] - Número da página (opcional, para menus paginados).
      * @description Inicializa o menu base de fases com parâmetros específicos.
      */
     constructor(chaveCena, tipoMenu, caminhoBt1, caminhoBt2, caminhoBt3, nPagina) {
         super(chaveCena);
-        this.chaveCena = chaveCena
-        this.tipoMenu = tipoMenu;
-        this.caminhoBt1 = caminhoBt1;
-        this.caminhoBt2 = caminhoBt2;
-        this.caminhoBt3 = caminhoBt3;
-        this.nPagina = nPagina;
+        this.chaveCena = chaveCena; // Chave da cena atual
+        this.tipoMenu = tipoMenu; // Título do menu
+        this.caminhoBt1 = caminhoBt1; // Cena da fase 1
+        this.caminhoBt2 = caminhoBt2; // Cena da fase 2
+        this.caminhoBt3 = caminhoBt3; // Cena da fase 3
+        this.nPagina = nPagina; // Número da página (se aplicável)
     }
 
     /**
-     * @method preload
-     * @description Carrega as imagens dos botões, estrelas e lupa.
+     * Método preload: Carrega os assets necessários para o menu.
      */
     preload() {
-        this.load.image('bot1', 'assets/botoes/bot-1.png');
-        this.load.image('bot2', 'assets/botoes/bot-2.png');
-        this.load.image('bot3', 'assets/botoes/bot-3.png');
-        
-        // LUPA
-        this.load.image('lupa', 'assets/mapas/lupa.png');
-
-        // ESTRELAS
-        this.load.image('estrela', 'assets/estrelas/estrela.png'); 
-        this.load.image('estrela-vazia', 'assets/estrelas/estrela-vazia.png');
+        this.load.image('bot1', 'assets/botoes/bot-1.png'); // Botão da fase 1
+        this.load.image('bot2', 'assets/botoes/bot-2.png'); // Botão da fase 2
+        this.load.image('bot3', 'assets/botoes/bot-3.png'); // Botão da fase 3
+        this.load.image('estrela', 'assets/estrelas/estrela.png'); // Imagem de estrela preenchida
+        this.load.image('estrela-vazia', 'assets/estrelas/estrela-vazia.png'); // Imagem de estrela vazia
     }
 
     /**
-     * @method create
-     * @description Cria os elementos do menu, incluindo texto do título, botões, sistema de estrelas e lógica da lupa.
+     * Método create: Cria os elementos da cena do menu, configura botões, estrelas e lógica de desbloqueio.
      */
     create() {
-        const largura = this.cameras.main.width;
-        const altura = this.cameras.main.height;
+        const largura = this.cameras.main.width; // Largura da câmera/tela
+        const altura = this.cameras.main.height; // Altura da câmera/tela
 
+        // Define o estilo do texto para o título
+        // fontSize: 66px - tamanho fixo para boa legibilidade em resolução HD (1280x720)
+        // padding: 40px lateral e 30px vertical - espaço interno entre o texto e as bordas
+        // stroke: preto com thickness 2 para melhor contraste e visibilidade
         this.styleText = {
             fontFamily: 'Montserrat',
-            fontSize: '66px',
+            fontSize: '66px', // Altura do texto em pixels
             fontStyle: 'bold',
-            color: '#283b94',
-            stroke: '#000000',
-            strokeThickness: 2,
+            color: '#283b94', // Cor azul escura
+            stroke: '#000000', // Contorno preto para destaque
+            strokeThickness: 2, // Espessura do contorno em pixels
             fontWeight: '600',
             align: 'center',
-            padding: { left: 40, right: 40, top: 30, bottom: 30 }
-        }
+            padding: { left: 40, right: 40, top: 30, bottom: 30 } // Espaçamento interno do texto
+        };
 
         // --- ELEMENTOS E BOTÕES INTERATIVOS ---
+        // Adiciona o texto do título do menu
+        // X: largura/2 = centro horizontal da tela
+        // Y: altura/10 = posicionado no topo (10% da altura)
         this.tituloText = this.add.text(largura / 2, altura / 10, this.tipoMenu, this.styleText)
-            .setOrigin(0.5)
-            .setInteractive();
-            
+            .setOrigin(0.5) // Centraliza o texto em ambos os eixos
+            .setInteractive(); // Torna interativo (para possível leitura de voz)
+
+        // Adiciona botão de voltar
+        // X: largura/10 + 10 = posicionado no canto superior esquerdo (10% + offset)
+        // Y: altura/10 + 10 = topo da tela com pequeno offset
+        // setScale(0.3) = escala reduzida para 30% do tamanho original
         this.btVoltar = this.add.image(largura / 10 + 10, altura / 10 + 10, 'btvoltar')
-            .setScale(0.3)
-            .setInteractive();
+            .setScale(0.3) // Tamanho reduzido de 30% para não obstruir o título
+            .setInteractive(); // Torna clicável
 
-        const posBt1X = largura / 6;
-        const posBt2X = 3 * largura / 6;
-        const posBt3X = 5 * largura / 6;
-        const posBtsY = altura / 2;
+        // Define posições dos botões das fases
+        // Divisão em 3 colunas iguais:
+        // Botão 1: X = largura/6 (coluna esquerda, 1/6 da tela)
+        // Botão 2: X = 3*largura/6 = largura/2 (coluna central, centro da tela)
+        // Botão 3: X = 5*largura/6 (coluna direita, 5/6 da tela)
+        const posBt1X = largura / 6; // Posição X do botão 1 (esquerda)
+        const posBt2X = 3 * largura / 6; // Posição X do botão 2 (centro)
+        const posBt3X = 5 * largura / 6; // Posição X do botão 3 (direita)
+        const posBtsY = altura / 1.75; // Posição Y comum para todos os botões (aproximadamente no meio vertical)
 
+        // Adiciona os botões das fases
+        // setScale(0.8) = escala para 80% do tamanho original (ajuste responsivo)
         this.bt1 = this.add.image(posBt1X, posBtsY, 'bot1').setScale(0.8).setInteractive();
         this.bt2 = this.add.image(posBt2X, posBtsY, 'bot2').setScale(0.8).setInteractive();
         this.bt3 = this.add.image(posBt3X, posBtsY, 'bot3').setScale(0.8).setInteractive();
 
+        // --- VERIFICAÇÃO DE DESBLOQUEIO ---
+        // Obtém estrelas das fases anteriores do localStorage
+        const estrelasF1 = parseInt(localStorage.getItem(this.caminhoBt1)) || 0; // Estrelas da fase 1
+        const estrelasF2 = parseInt(localStorage.getItem(this.caminhoBt2)) || 0; // Estrelas da fase 2
+
+        // Lógica de bloqueio: fase 2 precisa de 2 estrelas na fase 1, fase 3 precisa de 2 em ambas
+        const fase2Bloqueada = estrelasF1 < 2; // Fase 2 bloqueada se menos de 2 estrelas na 1
+        const fase3Bloqueada = estrelasF1 < 2 || estrelasF2 < 2; // Fase 3 bloqueada se não cumprir requisitos
+
+        // Função para aplicar visual de bloqueio (escurece o botão)
+        const aplicarBloqueio = (botao, posX, posY, bloqueado) => {
+            if (bloqueado) {
+                // setTint(0x555555) = aplica tom cinza escuro (80, 80, 80 em RGB)
+                // Visual indica que a fase está bloqueada/indisponível
+                botao.setTint(0x555555); // Tom cinza para indicar bloqueio
+                // Nota: Emoji de cadeado removido para manter apenas visual simples
+            }
+        };
+
+        // Aplica bloqueio visual aos botões 2 e 3 se necessário
+        aplicarBloqueio(this.bt2, posBt2X, posBtsY, fase2Bloqueada);
+        aplicarBloqueio(this.bt3, posBt3X, posBtsY, fase3Bloqueada);
 
         // --- SISTEMA DE ESTRELAS ---
-        // Função interna para desenhar as estrelas embaixo de cada botão
+        // Função para desenhar estrelas acima de cada botão baseado no progresso salvo
         const desenharEstrelas = (x, y, idFase) => {
-            // Busca no navegador quantas estrelas tem salva para essa fase. Se não tiver, é 0.
-            const estrelasGanhas = parseInt(localStorage.getItem(idFase)) || 0;
-            
-            const espacamento = 150; // Distância horizontal entre uma estrela e outra
-            const inicioX = x - espacamento; // Ponto de partida para centralizar as 3
-            const posicaoYEstrelas = y - 200; // Distância das estrelas acima do botão
+            const estrelasGanhas = parseInt(localStorage.getItem(idFase)) || 0; // Número de estrelas ganhas na fase
 
+            // Espaçamento entre estrelas = 150px para boa distribuição visual
+            // Posição Y das estrelas = y - 200px (200px acima do botão)
+            const espacamento = 150; // Espaçamento entre estrelas
+            const inicioX = x - espacamento; // Posição inicial X das estrelas (centralizadas)
+            const posicaoYEstrelas = y - 200; // Posição Y das estrelas (acima do botão)
+
+            // Loop para criar até 3 estrelas
             for (let i = 0; i < 3; i++) {
-                // Se o índice da estrela for menor que as estrelas ganhas, ela é cheia. Senão, vazia.
+                // Define se a estrela é preenchida ou vazia
                 let tipoEstrela = (i < estrelasGanhas) ? 'estrela' : 'estrela-vazia';
-                
-                // Cria a imagem
+                // Adiciona a imagem da estrela
                 let imagemEstrela = this.add.image(inicioX + (i * espacamento), posicaoYEstrelas, tipoEstrela);
-                
-                // Ajusta o tamanho dependendo de qual for
+
+                // Ajusta escala: 
+                // Estrelas preenchidas: setScale(0.08) = 8% para padrão compacto
+                // Estrelas vazias: setScale(0.6) = 60% para destaque visual das não conquistadas
                 if (tipoEstrela === 'estrela') {
-                    imagemEstrela.setScale(0.08); // <-- AJUSTE AQUI SE AINDA FICAR GRANDE (0.2, 0.3, etc)
+                    imagemEstrela.setScale(0.08); // Pequenas para indicar conquista
                 } else {
-                    imagemEstrela.setScale(0.6); // Mantém a vazia no tamanho atual
+                    imagemEstrela.setScale(0.6); // Maiores para chamar atenção
                 }
             }
         };
 
-        // Chama a função para desenhar as estrelas debaixo de cada botão usando o caminho como ID de salvamento
+        // Desenha estrelas para cada fase
         desenharEstrelas(posBt1X, posBtsY, this.caminhoBt1);
         desenharEstrelas(posBt2X, posBtsY, this.caminhoBt2);
         desenharEstrelas(posBt3X, posBtsY, this.caminhoBt3);
 
-
-        // --- SISTEMA DE LUPA E ZOOM ---
-        const configurarZoomLupa = (objeto, escalaOriginal) => {
-            objeto.on('pointerover', () => {
-                if (lupaAtiva) {
-                    // Multiplica a escala original por 1.2 (aumento de 20%)
-                    objeto.setScale(escalaOriginal * 1.2); 
-                }
-            });
-
-            objeto.on('pointerout', () => {
-                // Quando o mouse sai, ou se a lupa for desligada, volta ao normal
-                objeto.setScale(escalaOriginal); 
-            });
-        };
-
-        // Aplica o efeito visual da lupa nos botões e título
-        configurarZoomLupa(this.bt1, 0.8);
-        configurarZoomLupa(this.bt2, 0.8);
-        configurarZoomLupa(this.bt3, 0.8);
-        configurarZoomLupa(this.btVoltar, 0.3);
-        configurarZoomLupa(this.tituloText, 1.0);
-
-
-        // --- CONTROLE DA LUPA E CLIQUES ---
-        let botaoLupa = this.add.image(1800, 140, 'lupa').setScale(0.4).setInteractive();
-
-        // Muda cor da lupa e estado quando clicada
-        botaoLupa.on('pointerdown', () => {
-            // inverte o estado da lupa on/off
-            lupaAtiva = !lupaAtiva; 
-    
-            if (lupaAtiva) {
-                botaoLupa.setAlpha(0.5); // Fica transparente para indicar que tá ligado
-            } else {
-                botaoLupa.setAlpha(1); // Volta ao normal
-                
-                // lupa desligada = volta tudo ao tamanho normal
-                this.bt1.setScale(0.8);
-                this.bt2.setScale(0.8);
-                this.bt3.setScale(0.8);
-                this.btVoltar.setScale(0.3);
-                this.tituloText.setScale(1.0);
-            }
-        });
-
-        // Eventos de clique para mudar de cena (bloqueados se a lupa estiver ativa)
+        // --- CLIQUES NOS BOTÕES ---
+        // Evento de clique no botão 1: sempre acessível
         this.bt1.on('pointerdown', () => {
-            if (!lupaAtiva) {
-                this.scene.start(this.caminhoBt1);
-            }
+            this.scene.start(this.caminhoBt1); // Inicia a cena da fase 1
         });
 
+        // Evento de clique no botão 2: só se desbloqueado
         this.bt2.on('pointerdown', () => {
-            if (!lupaAtiva) {
-                this.scene.start(this.caminhoBt2);
+            if (!fase2Bloqueada) { // Verifica se não está bloqueada
+                this.scene.start(this.caminhoBt2); // Inicia a cena da fase 2
             }
+            // Se bloqueada, não faz nada
         });
 
+        // Evento de clique no botão 3: só se desbloqueado
         this.bt3.on('pointerdown', () => {
-            if (!lupaAtiva) {
-                this.scene.start(this.caminhoBt3);
+            if (!fase3Bloqueada) { // Verifica se não está bloqueada
+                this.scene.start(this.caminhoBt3); // Inicia a cena da fase 3
             }
+            // Se bloqueada, não faz nada
         });
 
+        // Evento de clique no botão voltar: volta para o menu apropriado baseado na chave da cena
         this.btVoltar.on('pointerdown', () => {
-            if (!lupaAtiva) {
-                if (this.chaveCena === "menuGeoFisica" || this.chaveCena === "menuEspacoUrbano" || this.chaveCena === "menuGeopolitica") {
-                    this.scene.start("MenuMaterias1");
-                } else {
-                    this.scene.start("MenuMaterias2");
-                }
+            if (this.chaveCena === "menuGeoFisica" || this.chaveCena === "menuEspacoUrbano" || this.chaveCena === "menuGeopolitica") {
+                this.scene.start("MenuMaterias1"); // Volta para menu de matérias 1
+            } else {
+                this.scene.start("MenuMaterias2"); // Volta para menu de matérias 2
             }
-        });      
+        });
     }
 
     /**
-     * @method update
-     * @description Método de atualização da cena.
+     * Método update: Chamado a cada frame, mas vazio neste caso (não há lógica contínua).
      */
     update() {
-
+        // Método vazio, sem lógica de atualização contínua
     }
 }
