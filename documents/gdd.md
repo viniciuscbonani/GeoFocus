@@ -1423,7 +1423,9 @@ Os elogios mais prevalentes que recebemos tratam-se da dinâmica geral do jogo (
 
 Já os pontos negativos foram diversos, porém quase todos eles apontam um mesmo problema em comum, que é a clareza e identificação de elementos do jogo. Isso se deu pela falta de indicações de onde alguns botões estão localizados na tela e a ausência de explicações sobre o propósito de alguns elementos, como o funcionamento da “lupa” e a mecânica de “arrastar” presente em fases que utilizam o mapa.
 
-Nós também criamos um *Google Forms* que seria enviado para professores de estuantes pertencentes ao nosso público-alvo. Ele tem o propósito de exigir que o(a) aluno(a) jogue o jogo para o(a) professor(a) adquirir e registrar seu feedback através de perguntas feitas no próprio formuário, como "o aluno teve dificulades em progredir?", ou "o aluno achou o jogo divertido?", por exemplo. Porém, isso infelismente não se tornou possível, pois o nosso prazo de tempo para a entrega final é uma grande inconveniência para isso ser realizado, porque ele é curto demais para nós recebermos algum feedback externo como o desse formulário.
+Nesse mesmo contexto, o grupo também desenvolveu um formulário no **Google Forms**, a pedido da docente de UX, que seria encaminhado a professores de estudantes pertencentes ao público-alvo do projeto, ou seja, usuários de eye tracker. O formulário contém o link jogável do jogo e tem como objetivo proporcionar ao aluno uma experiência real e inédita com o produto, permitindo que o(a) professor(a) observe a interação e registre seu feedback por meio de perguntas presentes no próprio formulário, tais como: “o aluno teve dificuldades em progredir?” e “o aluno considerou o jogo divertido?”, entre outras.
+
+Entretanto, a aplicação desse instrumento não pôde ser concluída a tempo para inclusão na documentação final. Isso se deveu, principalmente, à limitação de prazo para entrega do projeto, o que inviabilizou o retorno das respostas em tempo suficiente, considerando que a realização dos testes com o público-alvo demanda um período maior para execução e coleta adequada dos dados.
 
 
 ### 5.2.2 Melhorias
